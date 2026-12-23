@@ -1,0 +1,47 @@
+{
+  "version": "B1",
+  "seeds": [
+    137,
+    419,
+    827
+  ],
+  "batch": 256,
+  "warmup": 500,
+  "plateau": 0.65,
+  "min_fraction": 0.06,
+  "clip": 2,
+  "decay": 0.01,
+  "betas": [
+    0.9,
+    0.98
+  ],
+  "init": "standard residual .02, same input x3 for main series; MT input conventional",
+  "micro": {
+    "two": 256,
+    "cont": 128,
+    "bank": 128,
+    "fixed": 128,
+    "alt": 128,
+    "mt": 128
+  },
+  "peak": {
+    "two": 0.0005,
+    "cont": 0.00035,
+    "bank": 0.00035,
+    "fixed": 0.00035,
+    "alt": 0.00035,
+    "mt": 0.0005
+  },
+  "steps": {
+    "two": 20000,
+    "cont": 12000,
+    "bank": 12000,
+    "fixed": 12000,
+    "alt": 12000,
+    "mt": 12000
+  },
+  "training": "Independent of earlier checkpoints. No parameter or label leakage. Same length sequence for each seed and all four-dimensional conditions. Step-matched final checkpoints for main comparisons, independent validation choice for E1. Use held validation at J=8. No test-based selection.",
+  "probes": "Predeclare J=8 and 16 for all fixed probes including 135/315 OOD support upper bound, J=8 primary for K4 ID. Dense library discernibility analysis on reference-only J=1,4,8,16,32,64,128,256; no model extrapolation beyond 16.",
+  "branch": "Uniform on dev outer strips. Compare seedwise model discrepancy vs dev-conditional mean to squared distance of dev mean and known angle, before final test. If larger for all seeds do matched layout comparison. Keep validation and test streams disjoint.",
+  "rationale": "Increase batch, extend high LR to step 13000 in 2D, decouple no-decay parameters, avoid suppressing residuals in shallow model, clip only above 2. Controlled bundle, not a causal attribution across changes."
+}

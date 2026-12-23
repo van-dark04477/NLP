@@ -1,0 +1,7 @@
+{
+  "linear": true,
+  "curved": true,
+  "numerical_max": 8.2596149676998e-16,
+  "closure_max": 1.717376241217039e-16,
+  "quad_mean_abs": 0.003899308828058812
+}

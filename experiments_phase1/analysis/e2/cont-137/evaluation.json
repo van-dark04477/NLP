@@ -1,0 +1,13 @@
+{
+  "model": "artifacts\\cont-137-B\\last.pt",
+  "fingerprint": "1bf617f92c37ee146392ea39b47004ae11aa6b4e090f9e1510f52efd6b18cb9d",
+  "files": 30,
+  "shared_prefix_checks": {
+    "bank_8": 4.76837158203125e-07,
+    "bank_16": 5.960464477539062e-07,
+    "cont_8": 4.76837158203125e-07,
+    "cont_16": 5.364418029785156e-07,
+    "ood_8": 6.258487701416016e-07,
+    "ood_16": 6.556510925292969e-07
+  }
+}

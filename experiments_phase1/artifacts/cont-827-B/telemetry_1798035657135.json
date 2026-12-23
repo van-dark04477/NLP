@@ -1,0 +1,11 @@
+{
+  "peak_GB": 2.839404544,
+  "allocated_GB": 0.766360576,
+  "reserved_GB": 1.98180864,
+  "util": 99.28151324858324,
+  "samples": 6529,
+  "started": 10135.156,
+  "duration_s": 305.73399999999856,
+  "status": "complete",
+  "micro": 128
+}

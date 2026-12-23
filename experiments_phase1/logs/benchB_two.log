@@ -1,0 +1,3 @@
+resume max parameter difference 0.0 loss/grad diff 0.0
+two 256 {'mean': 0.0045, 'throughput': 56855.79755, 'peak_GB': 1.07957, 'p50': 1.31553, 'p95': 3.44058, 'would_clip_1': 0.627, 'clip_frac': 0.303}
+two 128 {'mean': 0.00529, 'throughput': 48381.19544, 'peak_GB': 1.01455, 'p50': 1.188, 'p95': 3.62119, 'would_clip_1': 0.555, 'clip_frac': 0.245}

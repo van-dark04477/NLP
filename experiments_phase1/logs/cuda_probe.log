@@ -1,0 +1,5 @@
+3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)] ['D:\\RVC\\RVC20240604Nvidia50x0\\runtime\\python39.zip', 'D:\\RVC\\RVC20240604Nvidia50x0\\runtime', 'D:\\RVC\\RVC20240604Nvidia50x0\\runtime\\lib\\site-packages', 'D:\\RVC\\RVC20240604Nvidia50x0\\runtime\\lib\\site-packages\\ffmpy-0.0.3-py3.9.egg', 'D:\\RVC\\RVC20240604Nvidia50x0\\runtime\\lib\\site-packages\\future-0.18.2-py3.9.egg', 'D:\\RVC\\RVC20240604Nvidia50x0\\runtime\\lib\\site-packages\\win32', 'D:\\RVC\\RVC20240604Nvidia50x0\\runtime\\lib\\site-packages\\win32\\lib', 'D:\\RVC\\RVC20240604Nvidia50x0\\runtime\\lib\\site-packages\\Pythonwin']
+[True, True, True, False, True]
+2.8.0.dev20250318+cu128 True ['sm_50', 'sm_60', 'sm_61', 'sm_70', 'sm_75', 'sm_80', 'sm_86', 'sm_90', 'sm_100', 'sm_120']
+_CudaDeviceProperties(name='NVIDIA GeForce RTX 5060 Laptop GPU', major=12, minor=0, total_memory=8123MB, multi_processor_count=26, uuid=85975de7-b5c9-0348-1ba1-2f18f22c69c0, L2_cache_size=32MB) True
+247.6382293701172

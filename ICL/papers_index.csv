@@ -1,0 +1,9 @@
+﻿Paper,Main slides,Title,File,SHA256
+Brown2020,"2, 4",Language Models are Few-Shot Learners,papers/Brown2020.pdf,97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83
+Min2022,7-10,Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?,papers/Min2022.pdf,9ca76d9f11855b715ab871a8c50e15bbf21b6bbb294d9e8fccaa99770f4f4c71
+Wei2023,11-13,Larger Language Models Do In-Context Learning Differently,papers/Wei2023.pdf,de35fe36a9b673c015166ecf259cbee41a3dc7c020c65613478dadb4426f7121
+Garg2022,16-20,What Can Transformers Learn In-Context? A Case Study of Simple Function Classes,papers/Garg2022.pdf,707113511481d8b785cfcce90800c5856e54bc5feb0301de5846924e64fd5c25
+Zhang2025,23-24,Understanding the Generalization of In-Context Learning in Transformers: An Empirical Study,papers/Zhang2025.pdf,c986a44814a61413f3b1ac1f580e990adecb2e698858aaeff00ccd4baffb5a04
+Olsson2022,27-29,In-context Learning and Induction Heads,papers/Olsson2022.pdf,9fa4a667e559431efac5bf1d9463f3b0005633e0b78f3ebbacfb901e4ed36e50
+Chan2022,31-33,Data Distributional Properties Drive Emergent In-Context Learning in Transformers,papers/Chan2022.pdf,bba4dcf9e9a4897d70d0380a8e96c69d4a1ce70bfe9a5ceec3fad35879ad6083
+Singh2023,34-35,The Transient Nature of Emergent In-Context Learning in Transformers,papers/Singh2023.pdf,6d5565fb3509b0fd751c0878fb460135d2e29df37a3cf7da6625e19c934a05ed

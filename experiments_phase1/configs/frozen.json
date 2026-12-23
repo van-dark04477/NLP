@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "seed": [
+    137,
+    419,
+    827
+  ],
+  "streams": [
+    "quality",
+    "valid",
+    "calibration",
+    "dev",
+    "e1test",
+    "e2test",
+    "e3test",
+    "e4test",
+    "deep"
+  ],
+  "blind": "No selection on test outcomes. Fixed synthetic probes use independent histories per split.",
+  "B": 5000,
+  "precision": "BF16 train, FP32 (TF32 enabled during training validation) and FP64 posterior. Probe gap tolerance 0.0001.",
+  "testN": {
+    "two": 8192,
+    "main": 4096,
+    "other": 1536,
+    "probe": 2048,
+    "transfer_pairs": 512,
+    "targets_per_pair": 8,
+    "attribution": 1024
+  },
+  "E1": "J8 pooled risk ratio from analytic target-only predictions on paired data. Validation gate at 4000, automatic extensions 8000 and 16000. Best independent validation deviation. If test below .70 stop without tuning.",
+  "E2": "Matched primary 6000 updates/condition/seed; validation only. If continuous estimates underfit, extend all to 12000 then 24000. Fixed endpoint for comparisons. Primary probe 45 deg vs K=4. Secondary 22.5 K=8 and 11.25 K=16. OOD 135,315 vs training-support bound plus K=4, with finite and continuous groups. Conditional on a reference gap report relative squared gap reduction. OOD tests use uniform central arcs.",
+  "E3": "Calibrate with independent histories. Freeze winner by decrease in squared norm of centered response vs donor relative to recipient. Primary comparison against equal norm control, full swap diagnostic. Compare locations, heads, rank 2/4, random basis and distributed patches.",
+  "E4": "Use ID and OOD evaluation prior only for attribution. Preselect branch on J8 OOD dev prior before unsealing final test. Predeclared central windows in branch A, otherwise B. Compare projection prediction and empirical excess with interaction.",
+  "reporting": "95% cluster bootstrap conditional on trained models, paired seed-mean metrics plus per-seed outcomes. For families with multiple probes, show simultaneous Bonferroni bootstrap intervals as well as pointwise 95%. No inference from exploratory scans.",
+  "design": "First layer uses a causal within-task block mask, all later layers attend to the entire causal prefix. No history summary bottleneck. Shifted-token MT uses global causal attention throughout. AdamW (0.9,0.98), lr .00035 with warmup, gradient norm 1."
+}

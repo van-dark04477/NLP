@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "moments": "Before model tests. Except explicitly noted exploratory statistics, all final samples use keys separate from earlier checks. Shared samples are paired across arms and seeds. Task resampling is conditional on the three trained networks; independent seed estimates also reported.",
+  "test_keys": {
+    "e2risk": "random eval distribution, fresh task per angle and history. Draw central OOD from (120,150),(300,330). n=4096 at J=8, 1536 otherwise. Each row contains both hidden coordinates.",
+    "e2probe": "2048 histories at each fixed angle and J, separate from resolution study and risk evaluation. Each history tested with identical label across all model groups. Report 95% pointwise and Bonferroni-adjusted intervals for the 10 continuous group primary facet gaps.",
+    "e3": "Independent fixed count 512 pairs of donor and recipient histories each at J=8, sampled angles iid from bounded continuous distribution and evaluated additionally on OOD donor to ID recipient. 8 independent tasks per pair. Same draws across models and controls.",
+    "e4": "1024 independent environments with histories per cell. Normal quadrature independent from risk labels. Evaluate on central OOD and ID. Jointly preserve related labels per history in resampling."
+  },
+  "e2": {
+    "env": [
+      "fixed",
+      "bank",
+      "cont",
+      "mt"
+    ],
+    "risk_distributions": [
+      "fixed",
+      "bank",
+      "cont",
+      "ood"
+    ],
+    "history": [
+      0,
+      1,
+      4,
+      8,
+      16
+    ],
+    "probe_angles": [
+      45,
+      22.5,
+      11.25,
+      135,
+      315
+    ],
+    "probe_history": [
+      8,
+      16
+    ],
+    "metric": "Signed displacement and fraction>1e-4. Report test point closest admissible to reference versus model squared prediction error, unconditional and on reference-outside histories. Continuous reference for ID trained on arcs, full-circle finite for OOD support diagnostics. K=4 at 45 is primary. OOD also restricted and four-bank bounds separately. Report conditional-mean oracle with extra phi. Optional affine operator fit reports matrix projections and nonlinear residuals, not derivative convexity for target-aware selectors."
+  },
+  "e3": {
+    "basis": "Separate calibration data for fitting and choosing, both disjoint from final. Fit directions by SVD of cross moment with cos(phi),sin(phi),cos(2phi),sin(2phi) with 2 or 4 leading harmonics, per block of flattened keys plus values. Projection rank is global for each selected patch. Evaluate rank 2,4 independently of winner.",
+    "candidates": "All single layers, single heads, individual positions in selected layer, history-end-only, last task coordinate, multi-layer subsets, grouped heads or positions, low ranks. Select maximum centered-curve distance reduction on calibration; record intervention footprint. Full replacement excluded. For a positive localized claim require improvement vs random controls, compare equal-norm and random subspace.",
+    "controls": [
+      "identity",
+      "full cache",
+      "direct donor prefix recomputation",
+      "same environment fresh history",
+      "different environment unrelated history",
+      "permuted history task order",
+      "break u-v pairing",
+      "no history",
+      "random same-size head/layer/position",
+      "norm-matched perturbation",
+      "random subspace",
+      "multiple heads or positions"
+    ],
+    "statistic": "Distance to centered donor network curve decreases. Also compute distance to analytic donor, uncentered, centered slope matrix, and risk under donor vs recipient targets sharing y. Compare against same-size and matched-norm controls; boot over pairs, 8 targets grouped. No claiming local transfer from whole-prefix swap."
+  },
+  "e4": {
+    "selector": "Compute discrepancy to dev-conditional distribution mean and finite information loss, on independent dev histories, J=8. New layout only if all three discrepancies exceed information loss, decide before final OOD test; else history branch. No held-out-data retuning.",
+    "risk": "Compute d=2 per-coordinate. Population identity uses actual evaluation-distribution prior. Report cross terms with train and uniform prior. Project f onto 1,y by quadrature; check nonlinear residual and direction/magnitude. Verify with independent hidden targets and Monte Carlo mean risks. Conditional angle-bin means include interaction unless averaging under a matched conditional prior. Predict risk approx on independent labels per history."
+  },
+  "branch_A": "all three new layouts, same online budgets on equal support measure; paired uniform common OOD, 2 degree bins, centers 130-140 310-320, labeled 45 OOD on alternate. Compare phi=45 new support and new prior explicitly. No reclassification of primary ID/OOD.",
+  "branch_B": "nested histories with shared tasks and input masking of empty slots, estimate marginal improvements over J. Use unpadded attention equivalence and verify causal masking when utilizing unused trailing slots."
+}

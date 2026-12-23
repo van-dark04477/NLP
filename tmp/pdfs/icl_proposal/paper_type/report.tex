@@ -1,0 +1,185 @@
+\documentclass[UTF8,fontset=none,zihao=-4,a4paper]{ctexart}
+\usepackage[left=24mm,right=24mm,top=23.5mm,bottom=23.5mm,headheight=15pt,headsep=7mm,footskip=11mm]{geometry}
+\usepackage{amsmath,booktabs,tabularx,array,caption,fancyhdr,tikz,xcolor,enumitem}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={多任务上下文中的学习规则识别与迁移},pdfsubject={Paper 型课程项目开题报告},pdfkeywords={上下文学习,学习响应,多任务学习,Transformer},pdflang={zh-CN}}
+\definecolor{axisink}{HTML}{58636A}
+\definecolor{lineblue}{HTML}{31566A}
+\linespread{1}
+\setlength{\parindent}{24bp}
+\setlength{\parskip}{2.6pt}
+\raggedbottom
+\usepackage{unicode-math}
+\setmainfont[Path=C:/Windows/Fonts/,BoldFont=timesbd.ttf,ItalicFont=timesi.ttf,BoldItalicFont=timesbi.ttf]{times.ttf}
+\setsansfont[Path=C:/Windows/Fonts/,BoldFont=timesbd.ttf,ItalicFont=timesi.ttf,BoldItalicFont=timesbi.ttf]{times.ttf}
+\setmathfont{XITSMath-Regular.otf}
+\setCJKmainfont[Path=C:/Windows/Fonts/,FontIndex=0,BoldFont=simhei.ttf]{simsun.ttc}
+\setCJKsansfont[Path=C:/Windows/Fonts/,BoldFont=simhei.ttf]{simhei.ttf}
+\newCJKfontfamily\heiti[Path=C:/Windows/Fonts/,BoldFont=simhei.ttf]{simhei.ttf}
+\ctexset{section={format=\raggedright\sffamily\heiti\bfseries\fontsize{15bp}{20bp}\selectfont,aftername=\hspace{.65em},beforeskip=12pt,afterskip=6pt},
+subsection={format=\raggedright\sffamily\heiti\fontsize{12bp}{16bp}\selectfont,aftername=\hspace{.65em},beforeskip=7pt,afterskip=3pt}}
+\DeclareCaptionFont{papercaption}{\fontsize{10.5bp}{14bp}\selectfont}
+\captionsetup{hypcap=false,font=papercaption,labelfont=normalfont,labelsep=quad,justification=centering,skip=5pt}
+\captionsetup[table]{position=top}
+\captionsetup[figure]{position=bottom}
+\setlength{\heavyrulewidth}{0.9pt}
+\setlength{\lightrulewidth}{0.5pt}
+\clubpenalty=9000
+\widowpenalty=9000
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\fontsize{9pt}{11pt}\selectfont\color{axisink}多任务上下文中的学习规则识别与迁移}
+\fancyhead[R]{\fontsize{9pt}{11pt}\selectfont\color{axisink}开题报告}
+\fancyfoot[C]{\fontsize{10pt}{12pt}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\fancypagestyle{first}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyfoot[C]{\fontsize{10pt}{12pt}\selectfont\thepage}}
+\newcommand{\bodyfont}{\fontsize{12bp}{18.5bp}\selectfont}
+\newcommand{\lead}[1]{\textbf{#1}\hspace{.65em}}
+\newcommand{\runhead}[1]{\par\smallskip\noindent\lead{#1}}
+\newcommand{\tabfont}{\fontsize{10.5bp}{14.5bp}\selectfont}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\emergencystretch}{1em}
+\setcounter{secnumdepth}{2}
+\begin{document}
+\bodyfont
+\thispagestyle{first}
+\begin{center}
+{\sffamily\heiti\bfseries\fontsize{22bp}{30bp}\selectfont 多任务上下文中的学习规则识别与迁移\par}
+\vspace{5pt}
+{\fontsize{11pt}{16pt}\selectfont 开题报告\qquad 项目类别\enspace Paper\par}
+\end{center}
+\vspace{3pt}
+
+\noindent\lead{摘\quad 要}本课题研究多任务上下文中的历史观测如何改变模型利用新标签的方式。在模型参数、目标样本和查询均相同的条件下，分别提供由不同相关结构生成的历史任务，测量查询预测随目标标签变化的曲线。研究拟先在二维回归中识别响应方向，再在四维旋转任务中检验预先指定的有限规则库能否解释模型的预测。进一步通过目标任务出现前的内部状态移植，考察响应能否迁移到独立任务，并分析其偏差与泛化误差的定量关系。
+\par\smallskip
+\noindent\lead{关键词}上下文学习\quad 多任务回归\quad 学习响应\quad 内部状态移植
+
+\section{研究背景与问题}
+考虑一组二维线性回归任务。每个任务有两个系数，历史任务同时给出两个坐标方向的带噪观测，新任务仅给出第一个方向的观测值 \(y\)，要求预测第二个方向的系数。若同一环境中两个系数通常同向变化，则 \(y\) 增大时对第二个系数的预测应上升。相关方向相反时，预测应下降。两种环境下 \(y\) 的边缘分布相同，模型只能从历史任务的成对观测中推断相关方向。
+
+固定历史任务、目标输入和查询后，查询预测随目标标签变化的关系称为\textbf{学习响应}。在本研究的高斯回归模型中，设两个系数的方差均为 1，相关系数为 \(s\rho\)，其中 \(s\in\{-1,+1\}\) 表示方向，\(\rho\) 表示强度。若观测噪声的标准差为 \(\sigma\)，相关方向已知时，第二个系数的条件均值为
+\begin{equation}\label{eq:conditional}
+  \widehat{w}_2(y\mid s)=\frac{s\rho}{1+\sigma^2}\,y .
+\end{equation}
+由式~\eqref{eq:conditional} 可得图~\ref{fig:response} 的两条响应曲线。两种规则在 \(y=0\) 处均预测零。将 \(y\) 增至 1，预测分别变为 \(0.64\) 和 \(-0.64\)。查询均方误差衡量预测质量，配对响应曲线则揭示历史如何改变模型使用标签的方向与幅度。
+
+\begin{center}
+\begin{tikzpicture}[x=1.58cm,y=1.23cm,every node/.style={font=\fontsize{8.7pt}{11pt}\selectfont}]
+\draw[gray!20,line width=.35pt] (-2,-1) -- (2,-1) (-2,1) -- (2,1);
+\draw[axisink,->,thin] (-2.18,0)--(2.38,0);
+\draw[axisink,->,thin] (0,-1.52)--(0,1.53);
+\foreach \x in {-2,-1,1,2}{\draw[axisink] (\x,0)--(\x,-.05); \node[below,fill=white,inner sep=.7pt] at (\x,-.065) {\(\x\)};}
+\foreach \yy in {-1,1}{\draw[axisink] (-.033,\yy)--(.033,\yy); \node[left,fill=white,inner sep=1pt] at (-.03,\yy) {\(\yy\)};}
+\node[below left,inner sep=1.4pt] at (0,0) {\(0\)};
+\draw[lineblue,line width=1.1pt] (-2,-1.28)--(2,1.28);
+\draw[black!78,densely dashed,line width=1.0pt] (-2,1.28)--(2,-1.28);
+\node[anchor=west,text=lineblue] at (2.02,1.24) {正相关};
+\node[anchor=west] at (2.02,-1.24) {负相关};
+\node[anchor=west,text=axisink] at (2.36,0) {目标标签 \(y\)};
+\node[anchor=west,text=axisink] at (.08,1.5) {查询预测};
+\end{tikzpicture}
+\captionof{figure}{已知相关方向时的理论响应（相关强度 \(0.8\)，观测噪声标准差 \(0.5\)）}
+\label{fig:response}
+\end{center}
+
+上述例子给出了识别学习规则的起点。本课题将进一步考察，当相关方向连续变化时，模型的响应能否由一组预先指定的规则加权得到，以及在目标任务出现前形成的内部状态能否改变模型对另一项任务中标签的利用。
+
+\newpage
+\section{相关工作}
+\runhead{函数学习与算法选择。}Garg 等\cite{garg} 在合成函数族上训练 Transformer，发现其在未见线性函数上的预测性能可以接近最小二乘估计。Bai 等\cite{bai} 进一步给出 Transformer 根据输入序列选择基础算法的构造，并在实验中观察到相应行为。因此，一组任务上较低的预测误差可能兼容多种规则。本课题预先指定候选规则，选择其预测可与连续参考解区分的测试点，直接检验候选解释。
+
+\runhead{多任务历史与先验推断。}Zhu 等\cite{zhu} 将多组历史数据作为上下文前缀，使 Transformer 能够从历史任务推断先验信息，并据此调整对新任务的预测。本课题将相同的目标示例分别接在不同历史之后，再系统改变目标标签。这种配对设计可以量化同一目标标签在不同历史条件下对预测的影响。
+
+\runhead{任务向量与内部状态干预。}Hendel 等\cite{hendel} 发现，示例中的任务信息可以压缩到影响后续输出的任务向量中。Todd 等\cite{todd} 从注意力头的激活中提取函数向量，并通过注入向量在其他上下文中诱发相应任务行为。本课题在模型接触目标样本前提取历史状态，以多个独立任务上的整条标签响应曲线衡量迁移效果。
+
+\section{研究设计}
+\subsection{任务生成与观测条件}
+给定同一环境，各历史任务与目标任务的回归系数独立采样。二维校准中，环境决定两个系数的相关方向。四维主实验将系数分为两个二维向量，用旋转角度 \(\phi\) 控制两组之间的关联方向。历史任务展示四个坐标，新任务仅展示前两个坐标的带噪标签，用于预测后两个坐标中指定的一个。各角度下的相关强度、噪声水平、目标可见标签的分布和协方差矩阵的特征值保持相同。
+
+\subsection{模型配置与训练}
+表~\ref{tab:model} 列出两种模型的配置。两者均从头训练。将输入及其观测值编码为数值向量，在任务之间插入边界标记，以查询预测的均方误差（MSE）为训练目标。推理时冻结参数。四维实验分别使用固定角度、有限个角度和连续角度训练。各组匹配样本数、更新次数、模型容量和上下文长度。
+
+\begin{center}
+\captionof{table}{因果 Transformer 的预定配置}\label{tab:model}
+{\tabfont\renewcommand{\arraystretch}{1.27}
+\begin{tabular*}{.95\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+实验用途 & 层数 & 隐层宽度 & 约参数量 & 初始序列上限 \\
+\midrule
+二维校准 & 4 & 128 & 80 万 & 128 个 token \\
+四维主实验 & 6 & 256 & 480 万 & 256 个 token \\
+\bottomrule
+\end{tabular*}}
+\end{center}
+
+两项任务均以相同可见数据下的有限历史贝叶斯预测为统计参考。对训练未覆盖的角度，分别计算训练先验与全圆均匀先验下的参考预测。已知真实环境时的理论误差给出额外参照，用于估计仅凭有限历史推断环境所付出的误差代价。
+
+\newpage
+\section{实验方案}
+\subsection{正负相关历史下的标签响应}
+分别给定无历史、同规则历史、打乱坐标配对的历史及相反规则历史，改变历史任务数并测量查询 MSE。测量响应时，在正负相关历史下扫描同一组目标标签，保持查询不变，比较曲线方向、斜率和形状。测试错误历史造成的损失时，保持目标隐藏真值不变。
+
+\subsection{未见角度上的泛化与有限规则库检验}
+分别测试训练角度范围内的新任务和训练未覆盖的角度。在每个固定标签和查询上，计算候选规则预测的最小值和最大值。检验模型能否在多个独立任务上越过该区间，同时接近连续参考预测。随后加密候选角度，考察上述判据对规则库密度的敏感性。
+
+\subsection{内部状态移植与学习响应迁移}
+同一冻结模型分别读取环境 A 和环境 B 的历史，形成供体与受体状态。在校准集上选择层、注意力头或历史位置，在任何目标数据出现前将供体状态移入受体。随后输入独立目标，对多组标签测量受体响应与供体响应的距离。比较跨规则移植、同规则移植、等范数随机扰动及整段历史缓存替换，检验局部移植是否稳定缩小该距离。
+
+\subsection{学习响应偏差与泛化误差}
+在相同测试任务上，测量响应偏差和额外 MSE，后者为模型 MSE 减去相同先验、相同历史长度下的贝叶斯参考 MSE。二维响应为过原点的直线时，额外 MSE 等于标签方差乘以斜率误差的均方。比较模型与参考斜率的符号和绝对值，可区分方向错误与响应偏弱。存在截距或非线性时，直接比较整条曲线。有限历史参考与已知环境参考的风险差用于估计历史信息不足造成的损失。
+
+\section{前期基础}
+四维任务的 CPU 校验采用 \(45^\circ\) 作为真实角度。候选库包含 \(0^\circ\)、\(90^\circ\)、\(180^\circ\) 和 \(270^\circ\) 四个角度。在目标标签固定为 \((1,1)/\sqrt{2}\)、查询第三个坐标时，四种规则预测的任何加权平均均不超过最大候选值（权重非负且和为 1）。连续参考假设角度在全圆上均匀分布，并根据历史观测更新关联方向的估计。结果见表~\ref{tab:cpu}。
+
+\begin{center}
+\captionof{table}{45° 测试中连续参考预测高于全部四个候选预测的比例（CPU 统计参考校验）}\label{tab:cpu}
+{\tabfont\renewcommand{\arraystretch}{1.21}
+\begin{tabular*}{.95\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+历史任务数 & 1 & 4 & 8 & 16\\
+\midrule
+超出候选上界的历史比例 & 20.5\% & 74.7\% & 94.3\% & 99.7\%\\
+\bottomrule
+\end{tabular*}}
+\end{center}
+
+每种历史长度模拟 20\,000 次。随着历史增多，能够区分连续参考与四规则混合的测试样例增多。后续将固定上述测试条件，另行抽取独立历史，比对 Transformer 与两种参考解的预测。
+
+\newpage
+\section{研究进度与预期贡献}
+\subsection{八周研究安排}
+研究按单卡条件分四个阶段实施，具体安排见表~\ref{tab:schedule}。第 1 周实测训练速度与峰值显存，以确定主实验预算。关键比较使用至少三个独立训练种子，干预位置和超参数由校准集确定。对来自同一任务的多个查询，以任务为单位配对重采样，报告效应大小及置信区间。
+
+\begin{center}
+\captionof{table}{八周研究进度与阶段成果}\label{tab:schedule}
+{\tabfont\renewcommand{\arraystretch}{1.28}
+\begin{tabularx}{\linewidth}{@{}p{19mm}Y p{53mm}@{}}
+\toprule
+时间 & 主要工作 & 阶段产出\\
+\midrule
+第 1--2 周 & 梳理相关文献，复核生成器与参考解，训练二维校准模型。 & 数据生成及校验程序、配对响应曲线。\\
+第 3--4 周 & 训练四维模型，测试未覆盖角度，逐步加密候选规则。 & 预测范围、越界比例及模型对照结果。\\
+第 5 周 & 在校准集选定干预位置，开展独立目标任务上的状态移植。 & 移植前后响应曲线及干预对照。\\
+第 6--8 周 & 分析误差来源，针对稳定出现的失败原因开展等预算修复检验。 & 泛化误差分析、复现材料与研究结论。\\
+\bottomrule
+\end{tabularx}}
+\end{center}
+
+\subsection{预期贡献}
+\noindent\textbf{学习规则的识别。}通过固定目标数据的配对检验，确定哪些训练条件下模型会随历史调整标签响应，并测定预先指定的有限规则库能够解释模型响应的角度范围。\par
+\noindent\textbf{内部状态的迁移。}通过目标任务出现前的干预，检验哪些历史状态能够在独立任务上改变响应，并用多个目标标签上的效应大小刻画迁移程度。\par
+\noindent\textbf{泛化误差的解释。}量化响应方向和幅度偏差对额外预测误差的贡献，区分模型使用历史不充分与历史本身信息有限的情形，明确结论适用的任务条件。
+
+\begingroup
+\fontsize{10.5bp}{13.8bp}\selectfont
+\setlength{\parskip}{0pt}
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2.2pt}
+\setlength{\parsep}{0pt}
+\bibitem{garg} Garg S, Tsipras D, Liang P S, Valiant G. \href{https://doi.org/10.52202/068431-2217}{What Can Transformers Learn In-Context? A Case Study of Simple Function Classes} [C]//Advances in Neural Information Processing Systems. 2022, 35: 30583--30598.
+\bibitem{bai} Bai Y, Chen F, Wang H, Xiong C, Mei S. \href{https://doi.org/10.52202/075280-2498}{Transformers as Statisticians: Provable In-Context Learning with In-Context Algorithm Selection} [C]//Advances in Neural Information Processing Systems. 2023, 36: 57125--57211.
+\bibitem{zhu} Zhu Q, Oermann E K, Cho K. \href{https://proceedings.mlr.press/v306/zhu26aj.html}{Multi-Task Bayesian In-Context Learning} [C]//Proceedings of the 43rd International Conference on Machine Learning. PMLR, 2026, 306: 167564--167583.
+\bibitem{hendel} Hendel R, Geva M, Globerson A. \href{https://doi.org/10.18653/v1/2023.findings-emnlp.624}{In-Context Learning Creates Task Vectors} [C]//Findings of the Association for Computational Linguistics: EMNLP 2023. ACL, 2023: 9318--9333.
+\bibitem{todd} Todd E, Li M L, Sen Sharma A, Mueller A, Wallace B C, Bau D. \href{https://proceedings.iclr.cc/paper_files/paper/2024/hash/4ae163cb8788970e53b4fd9578141139-Abstract-Conference.html}{Function Vectors in Large Language Models} [C]//International Conference on Learning Representations. 2024: 17282--17333.
+\end{thebibliography}
+\endgroup
+\end{document}

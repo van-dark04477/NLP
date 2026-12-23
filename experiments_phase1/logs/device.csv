@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB], memory.free [MiB], compute_cap, power.limit [W]
+NVIDIA GeForce RTX 5060 Laptop GPU, 616.56, 8151 MiB, 7409 MiB, 12.0, [N/A]

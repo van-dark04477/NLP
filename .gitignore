@@ -1,0 +1,37 @@
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binary weights, intermediate tensor shards & temporary files
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.tmp
+*.partial
+*.partial.*
+*.pending
+
+# Experiment local caches & vendored runtime deps
+experiments_phase1/cache/
+experiments_phase1/deps/
+
+# Temporary slide/PDF build artifacts (keep only the proposal LaTeX source)
+.chart-data-*/
+tmp/*
+!tmp/pdfs/
+tmp/pdfs/*
+!tmp/pdfs/icl_proposal/
+tmp/pdfs/icl_proposal/*
+!tmp/pdfs/icl_proposal/paper_type/
+tmp/pdfs/icl_proposal/paper_type/*
+!tmp/pdfs/icl_proposal/paper_type/report.tex
+
+# Exclude third-party published paper PDFs from public repository (keep index & notes)
+ICL/**/*.pdf
+ICL/*.pdf

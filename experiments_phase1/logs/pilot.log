@@ -1,0 +1,108 @@
+two 137 500 risk=0.9725 ref=0.5230 eta=-0.0033 deviation=0.45567 ms=3.04 peak=1.254
+two 137 1000 risk=0.9698 ref=0.5230 eta=0.0029 deviation=0.45009 ms=2.11 peak=1.254
+two 137 1500 risk=0.9725 ref=0.5230 eta=-0.0032 deviation=0.45021 ms=2.12 peak=1.254
+cont 137 500 risk=1.0068 ref=0.5499 eta=-0.0047 deviation=0.46206 ms=8.56 peak=2.022
+two 137 2000 risk=0.9737 ref=0.5230 eta=-0.0059 deviation=0.45088 ms=3.09 peak=1.212
+two 137 2500 risk=0.9754 ref=0.5230 eta=-0.0097 deviation=0.45193 ms=2.12 peak=1.263
+two 137 3000 risk=0.9705 ref=0.5230 eta=0.0014 deviation=0.44952 ms=2.14 peak=1.263
+two 137 3500 risk=0.9713 ref=0.5230 eta=-0.0004 deviation=0.44967 ms=2.13 peak=1.263
+two 137 4000 risk=0.9731 ref=0.5230 eta=-0.0046 deviation=0.45053 ms=2.14 peak=1.263
+two 419 500 risk=0.9724 ref=0.5230 eta=-0.003 deviation=0.45087 ms=2.90 peak=1.256
+two 419 1000 risk=0.9704 ref=0.5230 eta=0.0016 deviation=0.44952 ms=2.12 peak=1.256
+two 419 1500 risk=0.9724 ref=0.5230 eta=-0.0029 deviation=0.45015 ms=2.17 peak=1.256
+two 419 2000 risk=0.9711 ref=0.5230 eta=-0.0001 deviation=0.44964 ms=2.16 peak=1.256
+two 419 2500 risk=0.9699 ref=0.5230 eta=0.0026 deviation=0.44971 ms=2.12 peak=1.256
+two 419 3000 risk=0.9717 ref=0.5230 eta=-0.0013 deviation=0.44983 ms=2.16 peak=1.256
+two 419 3500 risk=0.9726 ref=0.5230 eta=-0.0034 deviation=0.45016 ms=2.11 peak=1.256
+two 419 4000 risk=0.8275 ref=0.5230 eta=0.3204 deviation=0.30970 ms=2.18 peak=1.256
+two 827 500 risk=0.9702 ref=0.5230 eta=0.0019 deviation=0.44955 ms=2.89 peak=1.256
+two 827 1000 risk=0.9703 ref=0.5230 eta=0.0018 deviation=0.44953 ms=2.19 peak=1.256
+two 827 1500 risk=0.9745 ref=0.5230 eta=-0.0075 deviation=0.45131 ms=2.14 peak=1.256
+two 827 2000 risk=0.9732 ref=0.5230 eta=-0.0047 deviation=0.45056 ms=2.12 peak=1.256
+two 827 2500 risk=0.9701 ref=0.5230 eta=0.0022 deviation=0.44959 ms=2.16 peak=1.256
+two 827 3000 risk=0.9704 ref=0.5230 eta=0.0016 deviation=0.44952 ms=2.14 peak=1.256
+two 827 3500 risk=0.9716 ref=0.5230 eta=-0.0011 deviation=0.44979 ms=2.17 peak=1.256
+two 827 4000 risk=0.9707 ref=0.5230 eta=0.0009 deviation=0.44953 ms=2.10 peak=1.256
+two 137 4500 risk=0.9698 ref=0.5230 eta=0.0029 deviation=0.45014 ms=2.92 peak=1.263
+two 137 5000 risk=0.9712 ref=0.5230 eta=-0.0002 deviation=0.44965 ms=2.13 peak=1.263
+two 137 5500 risk=0.9731 ref=0.5230 eta=-0.0045 deviation=0.45051 ms=2.18 peak=1.263
+two 137 6000 risk=0.9714 ref=0.5230 eta=-0.0008 deviation=0.44973 ms=2.17 peak=1.263
+two 137 6500 risk=0.9721 ref=0.5230 eta=-0.0023 deviation=0.45002 ms=2.16 peak=1.263
+two 137 7000 risk=0.9716 ref=0.5230 eta=-0.0011 deviation=0.44979 ms=2.15 peak=1.263
+two 137 7500 risk=0.9704 ref=0.5230 eta=0.0015 deviation=0.44952 ms=2.16 peak=1.263
+two 137 8000 risk=0.9712 ref=0.5230 eta=-0.0003 deviation=0.44965 ms=2.19 peak=1.263
+two 419 4500 risk=0.7763 ref=0.5230 eta=0.4348 deviation=0.24912 ms=3.06 peak=1.263
+two 419 5000 risk=0.7501 ref=0.5230 eta=0.4932 deviation=0.21730 ms=2.15 peak=1.263
+two 419 5500 risk=0.7258 ref=0.5230 eta=0.5475 deviation=0.20245 ms=2.18 peak=1.263
+two 419 6000 risk=0.7335 ref=0.5230 eta=0.5302 deviation=0.20730 ms=2.16 peak=1.263
+two 419 6500 risk=0.6540 ref=0.5230 eta=0.7076 deviation=0.12048 ms=2.18 peak=1.263
+two 419 7000 risk=0.6481 ref=0.5230 eta=0.7208 deviation=0.11637 ms=2.17 peak=1.263
+two 419 7500 risk=0.6097 ref=0.5230 eta=0.8064 deviation=0.08690 ms=2.16 peak=1.263
+two 419 8000 risk=0.5847 ref=0.5230 eta=0.8622 deviation=0.07009 ms=2.18 peak=1.263
+two 827 4500 risk=0.9717 ref=0.5230 eta=-0.0014 deviation=0.44983 ms=2.96 peak=1.263
+two 827 5000 risk=0.9707 ref=0.5230 eta=0.0008 deviation=0.44954 ms=2.14 peak=1.263
+two 827 5500 risk=0.9698 ref=0.5230 eta=0.0029 deviation=0.45019 ms=2.13 peak=1.263
+two 827 6000 risk=0.9707 ref=0.5230 eta=0.0009 deviation=0.44954 ms=2.13 peak=1.263
+two 827 6500 risk=0.9707 ref=0.5230 eta=0.0009 deviation=0.44954 ms=2.11 peak=1.263
+two 827 7000 risk=0.9712 ref=0.5230 eta=-0.0003 deviation=0.44966 ms=2.14 peak=1.263
+two 827 7500 risk=0.9720 ref=0.5230 eta=-0.0019 deviation=0.44994 ms=2.15 peak=1.263
+two 827 8000 risk=0.9710 ref=0.5230 eta=0.0002 deviation=0.44960 ms=2.14 peak=1.263
+two 137 8500 risk=0.9719 ref=0.5230 eta=-0.0019 deviation=0.44993 ms=3.12 peak=1.263
+two 137 9000 risk=0.9709 ref=0.5230 eta=0.0005 deviation=0.44956 ms=2.16 peak=1.263
+two 137 9500 risk=0.9725 ref=0.5230 eta=-0.0032 deviation=0.45021 ms=2.15 peak=1.263
+two 137 10000 risk=0.9720 ref=0.5230 eta=-0.002 deviation=0.44994 ms=2.19 peak=1.263
+two 137 10500 risk=0.9703 ref=0.5230 eta=0.0018 deviation=0.44954 ms=2.15 peak=1.263
+two 137 11000 risk=0.9706 ref=0.5230 eta=0.001 deviation=0.44953 ms=2.17 peak=1.263
+two 137 11500 risk=0.9714 ref=0.5230 eta=-0.0008 deviation=0.44974 ms=2.14 peak=1.263
+two 137 12000 risk=0.9702 ref=0.5230 eta=0.002 deviation=0.44956 ms=2.18 peak=1.263
+two 137 12500 risk=0.9713 ref=0.5230 eta=-0.0005 deviation=0.44969 ms=2.15 peak=1.263
+two 137 13000 risk=0.9717 ref=0.5230 eta=-0.0014 deviation=0.44985 ms=2.17 peak=1.263
+two 137 13500 risk=0.9714 ref=0.5230 eta=-0.0008 deviation=0.44973 ms=2.19 peak=1.263
+two 137 14000 risk=0.9708 ref=0.5230 eta=0.0006 deviation=0.44955 ms=2.16 peak=1.263
+two 137 14500 risk=0.9725 ref=0.5230 eta=-0.0032 deviation=0.45022 ms=2.14 peak=1.263
+two 137 15000 risk=0.9715 ref=0.5230 eta=-0.0009 deviation=0.44975 ms=2.16 peak=1.263
+two 137 15500 risk=0.9715 ref=0.5230 eta=-0.0008 deviation=0.44974 ms=2.15 peak=1.263
+two 137 16000 risk=0.9710 ref=0.5230 eta=0.0002 deviation=0.44960 ms=2.15 peak=1.263
+two 419 8500 risk=0.5922 ref=0.5230 eta=0.8456 deviation=0.05617 ms=3.06 peak=1.263
+two 419 9000 risk=0.5451 ref=0.5230 eta=0.9507 deviation=0.02444 ms=2.15 peak=1.263
+two 419 9500 risk=0.5599 ref=0.5230 eta=0.9175 deviation=0.03357 ms=2.13 peak=1.263
+two 419 10000 risk=0.5603 ref=0.5230 eta=0.9167 deviation=0.03368 ms=2.16 peak=1.263
+two 419 10500 risk=0.5314 ref=0.5230 eta=0.9811 deviation=0.01367 ms=2.17 peak=1.263
+two 419 11000 risk=0.5443 ref=0.5230 eta=0.9523 deviation=0.01196 ms=2.17 peak=1.263
+two 419 11500 risk=0.5667 ref=0.5230 eta=0.9025 deviation=0.04088 ms=2.20 peak=1.263
+two 419 12000 risk=0.5301 ref=0.5230 eta=0.984 deviation=0.00761 ms=2.19 peak=1.263
+two 419 12500 risk=0.5322 ref=0.5230 eta=0.9795 deviation=0.01191 ms=2.14 peak=1.263
+two 419 13000 risk=0.5316 ref=0.5230 eta=0.9808 deviation=0.01028 ms=2.13 peak=1.263
+two 419 13500 risk=0.5320 ref=0.5230 eta=0.9798 deviation=0.01148 ms=2.17 peak=1.263
+two 419 14000 risk=0.5289 ref=0.5230 eta=0.9867 deviation=0.00747 ms=2.15 peak=1.263
+two 419 14500 risk=0.5436 ref=0.5230 eta=0.954 deviation=0.01403 ms=2.19 peak=1.263
+two 419 15000 risk=0.5431 ref=0.5230 eta=0.955 deviation=0.01384 ms=2.18 peak=1.263
+two 419 15500 risk=0.5282 ref=0.5230 eta=0.9883 deviation=0.01230 ms=2.17 peak=1.263
+two 419 16000 risk=0.5359 ref=0.5230 eta=0.9712 deviation=0.01486 ms=2.15 peak=1.263
+two 827 8500 risk=0.9729 ref=0.5230 eta=-0.0041 deviation=0.45042 ms=3.04 peak=1.263
+two 827 9000 risk=0.9714 ref=0.5230 eta=-0.0006 deviation=0.44971 ms=2.14 peak=1.263
+two 827 9500 risk=0.9712 ref=0.5230 eta=-0.0002 deviation=0.44964 ms=2.16 peak=1.263
+two 827 10000 risk=0.9706 ref=0.5230 eta=0.0011 deviation=0.44953 ms=2.18 peak=1.263
+two 827 10500 risk=0.9715 ref=0.5230 eta=-0.001 deviation=0.44976 ms=2.17 peak=1.263
+two 827 11000 risk=0.9705 ref=0.5230 eta=0.0013 deviation=0.44952 ms=2.11 peak=1.263
+two 827 11500 risk=0.9706 ref=0.5230 eta=0.0012 deviation=0.44952 ms=2.16 peak=1.263
+two 827 12000 risk=0.9711 ref=0.5230 eta=0.0001 deviation=0.44961 ms=2.15 peak=1.263
+two 827 12500 risk=0.9722 ref=0.5230 eta=-0.0025 deviation=0.45005 ms=2.16 peak=1.263
+two 827 13000 risk=0.9703 ref=0.5230 eta=0.0017 deviation=0.44953 ms=2.18 peak=1.263
+two 827 13500 risk=0.9708 ref=0.5230 eta=0.0007 deviation=0.44955 ms=2.18 peak=1.263
+two 827 14000 risk=0.9703 ref=0.5230 eta=0.0018 deviation=0.44953 ms=2.19 peak=1.263
+two 827 14500 risk=0.9704 ref=0.5230 eta=0.0016 deviation=0.44953 ms=2.19 peak=1.263
+two 827 15000 risk=0.9698 ref=0.5230 eta=0.0028 deviation=0.44988 ms=2.17 peak=1.263
+two 827 15500 risk=0.9709 ref=0.5230 eta=0.0004 deviation=0.44958 ms=2.19 peak=1.263
+two 827 16000 risk=0.9698 ref=0.5230 eta=0.0028 deviation=0.44988 ms=2.17 peak=1.263
+Traceback (most recent call last):
+  File "D:\NLP\experiments_phase1\src\start.py", line 14, in <module>
+    runpy.run_path(str(root/'src'/sys.argv[0]),run_name='__main__')
+  File "runpy.py", line 288, in run_path
+  File "runpy.py", line 97, in _run_module_code
+  File "runpy.py", line 87, in _run_code
+  File "D:\NLP\experiments_phase1\src\train.py", line 117, in <module>
+    if sys.argv[1]=='pilot':pilot()
+  File "D:\NLP\experiments_phase1\src\train.py", line 114, in pilot
+    if ratio<.7:raise RuntimeError('e1 gate')
+RuntimeError: e1 gate

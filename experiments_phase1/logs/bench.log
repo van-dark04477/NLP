@@ -1,0 +1,21 @@
+two_single_16_0_8_0_0 ms 3.888, 16460/s, 1.01 GB, util 18.2%
+two_single_32_0_8_0_0 ms 2.972, 21536/s, 1.02 GB, util 99.5%
+two_single_64_0_8_0_0 ms 2.241, 28557/s, 1.03 GB, util 8.0%
+two_double_16_0_8_0_0 ms 4.732, 13526/s, 1.01 GB, util 51.6%
+two_double_32_0_8_0_0 ms 3.529, 18137/s, 1.03 GB, util 16.0%
+two_double_64_0_8_0_0 ms 2.729, 23449/s, 1.05 GB, util 98.0%
+two_single_64_0_8_1_0 ms 2.220, 28826/s, 1.03 GB, util 99.0%
+two_single_64_128_8_1_0 ms 5.228, 12243/s, 1.17 GB, util 99.3%
+cont_single_16_0_8_0_0 ms 11.527, 5552/s, 1.12 GB, util 97.3%
+cont_single_32_0_8_0_0 ms 9.006, 7106/s, 1.15 GB, util 92.3%
+cont_single_64_0_8_0_0 ms 8.135, 7868/s, 1.25 GB, util 99.0%
+cont_double_16_0_8_0_0 ms 17.074, 3748/s, 1.16 GB, util 99.8%
+cont_double_32_0_8_0_0 ms 14.277, 4483/s, 1.24 GB, util 99.4%
+cont_double_64_0_8_0_0 ms 13.326, 4803/s, 1.36 GB, util 99.4%
+cont_single_64_0_8_1_0 ms 8.139, 7863/s, 1.25 GB, util 99.9%
+cont_single_64_256_8_1_0 ms 37.935, 1687/s, 2.09 GB, util 100.0%
+mt_shift_16_0_8_0_0 ms 11.203, 5713/s, 1.06 GB, util 96.7%
+mt_shift_32_0_8_0_0 ms 8.073, 7927/s, 1.08 GB, util 92.2%
+mt_shift_64_0_8_0_0 ms 6.294, 10168/s, 1.14 GB, util 77.3%
+mt_shift_64_0_8_1_0 ms 6.296, 10164/s, 1.14 GB, util 99.8%
+REPORT reports\00c_Benchmark.md

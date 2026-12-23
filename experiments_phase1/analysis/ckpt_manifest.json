@@ -1,0 +1,107 @@
+[
+  {
+    "path": "artifacts/cont-137/best.pt",
+    "step": 500,
+    "seed": 137,
+    "sha256": "0b82379e8afe0593be53b0cb42042c9483b2446388dd2f6716ebcd77ef78f9f9",
+    "size": 19304439
+  },
+  {
+    "path": "artifacts/cont-137/last.pt",
+    "step": 500,
+    "seed": 137,
+    "sha256": "d1bf5b6142f5955ff5195c87fb02e24d290678ca2e5bf6605fbf290ee6469b55",
+    "size": 57930674
+  },
+  {
+    "path": "artifacts/cont-137/pilot.pt",
+    "step": 500,
+    "seed": 137,
+    "sha256": "502975fdd2b9055d517d060f6cd365222104aff86850838192490f394cad1b4b",
+    "size": 19304524
+  },
+  {
+    "path": "artifacts/two-137/best.pt",
+    "step": 3000,
+    "seed": 137,
+    "sha256": "801fe4638982b2c92f87c63994e104b34052be9e066bda6df1a515be42c7b586",
+    "size": 3353351
+  },
+  {
+    "path": "artifacts/two-137/last.pt",
+    "step": 16000,
+    "seed": 137,
+    "sha256": "6299c0b4470945555b9b2e6f392352e4c2f95c99907c215709e87a4d66ac8022",
+    "size": 10079122
+  },
+  {
+    "path": "artifacts/two-137-stable/best.pt",
+    "step": 14500,
+    "seed": 137,
+    "sha256": "6dc993015adcf4f826694860772ec177addfc986bc0d099d98ef5b17945ec5fd",
+    "size": 3358535
+  },
+  {
+    "path": "artifacts/two-137-stable/last.pt",
+    "step": 16000,
+    "seed": 137,
+    "sha256": "9632da5f0b2667ed5861fbccd0cd02ddb446fa22f32f97c981984eacaa0dbd75",
+    "size": 10078610
+  },
+  {
+    "path": "artifacts/two-419/best.pt",
+    "step": 14000,
+    "seed": 419,
+    "sha256": "88375ebd6851cdad2e716a9d6c4c1ff923e6e071d7ad0c6ca78d5d1d47713a27",
+    "size": 3358599
+  },
+  {
+    "path": "artifacts/two-419/last.pt",
+    "step": 16000,
+    "seed": 419,
+    "sha256": "0cb0042b164dbb003fb9cbcf2edda7f3cd5bd69f03858baac1f34208424b6ce1",
+    "size": 10078930
+  },
+  {
+    "path": "artifacts/two-419-stable/best.pt",
+    "step": 15500,
+    "seed": 419,
+    "sha256": "4991dcd5ce5ab7f942d55591cc21ba6602a6e54c41e52f0db4a1bf362e9f3a88",
+    "size": 3358919
+  },
+  {
+    "path": "artifacts/two-419-stable/last.pt",
+    "step": 16000,
+    "seed": 419,
+    "sha256": "42931fefbbf9010483b0071b403e0710a9145294b62dda37eca4134621b6a366",
+    "size": 10078610
+  },
+  {
+    "path": "artifacts/two-827/best.pt",
+    "step": 11000,
+    "seed": 827,
+    "sha256": "578542112bfc1c58058f94969eb66027e3b6f826b60509276807d703ab67c98f",
+    "size": 3357383
+  },
+  {
+    "path": "artifacts/two-827/last.pt",
+    "step": 16000,
+    "seed": 827,
+    "sha256": "2f907cdfe3b438572ab7a26278dd748820657e8181386443ac92a9ad144756e4",
+    "size": 10078930
+  },
+  {
+    "path": "artifacts/two-827-stable/best.pt",
+    "step": 12000,
+    "seed": 827,
+    "sha256": "0f1266512379049dda93f4ce38c7e33278593431f1fdf11bbaf5bfba1222d190",
+    "size": 3357511
+  },
+  {
+    "path": "artifacts/two-827-stable/last.pt",
+    "step": 16000,
+    "seed": 827,
+    "sha256": "161f4b6965cc90f83e633e86edf7c74fec4e654b5da228ec172ed4a4f4ad8cc8",
+    "size": 10078610
+  }
+]

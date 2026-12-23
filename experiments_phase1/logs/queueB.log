@@ -1,0 +1,17 @@
+22:04:38 optimization start
+22:04:38 exp1B start
+22:04:40 optimization complete
+22:04:52 exp1B complete
+22:04:52 benchB_cont start
+22:05:33 benchB_cont complete
+22:05:33 trainB_cont start
+22:20:57 trainB_cont complete
+22:20:57 trainB_bank start
+22:36:26 trainB_bank complete
+22:36:26 trainB_fixed start
+22:51:49 trainB_fixed complete
+22:51:49 benchB_mt start
+22:52:14 benchB_mt complete
+22:52:14 trainB_mt start
+23:03:28 trainB_mt complete
+23:03:28 training conditions completed

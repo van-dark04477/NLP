@@ -1,0 +1,76 @@
+{
+  "status": "CPU synthetic analytic-baseline validation; no Transformer training and no RTX 5060 timing",
+  "seed": 20261111,
+  "episodes_per_setting": 100000,
+  "rho": 0.8,
+  "observation_noise_sd": 0.5,
+  "target_query_noise_sd": 0,
+  "target_only_MSE_empirical": 1.002591284716175,
+  "target_only_MSE_theory": 1.0,
+  "known_environment_oracle_MSE_empirical": 0.486788324090807,
+  "known_environment_oracle_MSE_theory": 0.4879999999999999,
+  "known_wrong_environment_MSE_empirical": 2.5380069343103573,
+  "known_wrong_environment_MSE_theory": 2.5360000000000005,
+  "operator_risk_identity_check_J8": {
+    "monte_carlo": 0.03550994156271311,
+    "conditional_expectation": 0.03476023908920121
+  },
+  "rows": [
+    {
+      "history_tasks": 0,
+      "hierarchical_bayes_MSE": 1.002591284716175,
+      "SE": 0.004478874293758653,
+      "hard_two_rule_selector_MSE": 1.002591284716175,
+      "flipped_history_MSE": 1.002591284716175,
+      "operator_sign_accuracy": null
+    },
+    {
+      "history_tasks": 1,
+      "hierarchical_bayes_MSE": 0.8407337676570471,
+      "SE": 0.004257218999006487,
+      "hard_two_rule_selector_MSE": 1.0612509692372065,
+      "flipped_history_MSE": 1.487925538564729,
+      "operator_sign_accuracy": 0.72063
+    },
+    {
+      "history_tasks": 2,
+      "hierarchical_bayes_MSE": 0.7332744895055363,
+      "SE": 0.0038913297218473937,
+      "hard_two_rule_selector_MSE": 0.8610994474690122,
+      "flipped_history_MSE": 1.8077874896491786,
+      "operator_sign_accuracy": 0.8209
+    },
+    {
+      "history_tasks": 4,
+      "hierarchical_bayes_MSE": 0.6107247302624216,
+      "SE": 0.003254720280353572,
+      "hard_two_rule_selector_MSE": 0.660252448041489,
+      "flipped_history_MSE": 2.1711577595590037,
+      "operator_sign_accuracy": 0.91419
+    },
+    {
+      "history_tasks": 8,
+      "hierarchical_bayes_MSE": 0.5222814654120163,
+      "SE": 0.0025743124206307317,
+      "hard_two_rule_selector_MSE": 0.5338155982873112,
+      "flipped_history_MSE": 2.431357549381198,
+      "operator_sign_accuracy": 0.9772
+    },
+    {
+      "history_tasks": 16,
+      "hierarchical_bayes_MSE": 0.4896274331542226,
+      "SE": 0.002206629281724194,
+      "hard_two_rule_selector_MSE": 0.490677433041218,
+      "flipped_history_MSE": 2.5285571129237097,
+      "operator_sign_accuracy": 0.99798
+    },
+    {
+      "history_tasks": 32,
+      "hierarchical_bayes_MSE": 0.48682160261626545,
+      "SE": 0.002175140675309657,
+      "hard_two_rule_selector_MSE": 0.4868245080587615,
+      "flipped_history_MSE": 2.537918374100352,
+      "operator_sign_accuracy": 0.99998
+    }
+  ]
+}

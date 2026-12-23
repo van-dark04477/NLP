@@ -1,0 +1,17 @@
+{"time": 1798034678.76548, "job": "optimization", "status": "start", "cmd": ["optimization.py"], "cpu": true}
+{"time": 1798034678.765612, "job": "exp1B", "status": "start", "cmd": ["exp1B.py"], "cpu": false}
+{"time": 1798034680.3567314, "job": "optimization", "status": "complete", "seconds": 1.5908700999989378}
+{"time": 1798034692.8629868, "job": "exp1B", "status": "complete", "seconds": 14.097081300000355}
+{"time": 1798034692.8636138, "job": "benchB_cont", "status": "start", "cmd": ["roundb.py", "cont"], "cpu": false}
+{"time": 1798034733.618397, "job": "benchB_cont", "status": "complete", "seconds": 40.75460949999979}
+{"time": 1798034733.6186535, "job": "trainB_cont", "status": "start", "cmd": ["trainB.py", "cont"], "cpu": false}
+{"time": 1798035657.630612, "job": "trainB_cont", "status": "complete", "seconds": 924.010888499999}
+{"time": 1798035657.6365952, "job": "trainB_bank", "status": "start", "cmd": ["trainB.py", "bank"], "cpu": false}
+{"time": 1798036586.0578403, "job": "trainB_bank", "status": "complete", "seconds": 928.4208328999994}
+{"time": 1798036586.0582738, "job": "trainB_fixed", "status": "start", "cmd": ["trainB.py", "fixed"], "cpu": false}
+{"time": 1798037509.7668843, "job": "trainB_fixed", "status": "complete", "seconds": 923.7082893000006}
+{"time": 1798037509.7672377, "job": "benchB_mt", "status": "start", "cmd": ["roundb.py", "mt"], "cpu": false}
+{"time": 1798037534.8305264, "job": "benchB_mt", "status": "complete", "seconds": 25.062893299998905}
+{"time": 1798037534.8311698, "job": "trainB_mt", "status": "start", "cmd": ["trainB.py", "mt"], "cpu": false}
+{"time": 1798038208.7190278, "job": "trainB_mt", "status": "complete", "seconds": 673.8873977000003}
+{"time": 1798038208.719288, "job": "training conditions", "status": "completed"}

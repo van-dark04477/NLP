@@ -1,0 +1,2 @@
+cont 128 {'mean': 0.02654, 'throughput': 9646.43506, 'peak_GB': 1.37526, 'p50': 1.70641, 'p95': 5.30654, 'would_clip_1': 0.698, 'clip_frac': 0.411}
+cont 256 {'mean': 0.02332, 'throughput': 10978.92655, 'peak_GB': 1.74856, 'p50': 2.20873, 'p95': 6.28653, 'would_clip_1': 0.775, 'clip_frac': 0.555}

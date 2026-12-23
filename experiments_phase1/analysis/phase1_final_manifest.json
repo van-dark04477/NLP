@@ -1,0 +1,168 @@
+{
+  "gpu_seconds_roundB_onward": 5729.576181799998,
+  "gpu_hours_roundB_onward": 1.5915489393888884,
+  "models": [
+    {
+      "env": "two",
+      "seed": 137,
+      "step": 20000,
+      "params": 834049,
+      "last_val": 0.522366741565157,
+      "last_eta": 1.0013413071852548,
+      "sha256": "abaecac3597256303e24417760f6616e78db1b8719a32d060bf7a77cc2078490"
+    },
+    {
+      "env": "two",
+      "seed": 419,
+      "step": 20000,
+      "params": 834049,
+      "last_val": 0.5233898560916859,
+      "last_eta": 0.9990581780964681,
+      "sha256": "673fad3380c05cc598b33b3ca1a5eedbdbe1bb531916bbe22772983081e8e032"
+    },
+    {
+      "env": "two",
+      "seed": 827,
+      "step": 20000,
+      "params": 834049,
+      "last_val": 0.5233414423900178,
+      "last_eta": 0.9991662155914974,
+      "sha256": "565cafa87df1484e45e22e142772efe4c2709967455ab635355103271af8b6f0"
+    },
+    {
+      "env": "cont",
+      "seed": 137,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.584882398612506,
+      "last_eta": 0.9231267216756613,
+      "sha256": "1bf617f92c37ee146392ea39b47004ae11aa6b4e090f9e1510f52efd6b18cb9d"
+    },
+    {
+      "env": "cont",
+      "seed": 419,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5505906941507267,
+      "last_eta": 0.998535376035742,
+      "sha256": "3f82be82f8cf2ab7c4a71306738ad188332c68ebbdeaf090a5a9306bb61bc5da"
+    },
+    {
+      "env": "cont",
+      "seed": 827,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5537911510081901,
+      "last_eta": 0.9914974597598741,
+      "sha256": "20ca28af17060072a2082cd84f3cb2570db4de179a7fc47f27cd0aec7b82c7e1"
+    },
+    {
+      "env": "bank",
+      "seed": 137,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5620583145072691,
+      "last_eta": 0.9223764793462655,
+      "sha256": "40dee4eafed7a466f7b221922220347105f00198254a3b81a61c8a267506e0b0"
+    },
+    {
+      "env": "bank",
+      "seed": 419,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5437994205470175,
+      "last_eta": 0.9607384289845246,
+      "sha256": "f2e16510e9f4432f840f217b1377df2cae40aa94940027f6b4616014ca5e427c"
+    },
+    {
+      "env": "bank",
+      "seed": 827,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5355895008583123,
+      "last_eta": 0.97798747628815,
+      "sha256": "69aa936e0528a26d56aa80309881a74763c9362ea34d7bf24ed1c61507b5b72e"
+    },
+    {
+      "env": "fixed",
+      "seed": 137,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5044848803962387,
+      "last_eta": null,
+      "sha256": "4ab647aa80fd4d425626765bb1887ad13ccee1fdf725d5de4b4c76964ac2036d"
+    },
+    {
+      "env": "fixed",
+      "seed": 419,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5044704779490533,
+      "last_eta": null,
+      "sha256": "3a3383ee4c1a3a372ba60b05875154e75ad792e5ed459c849c1776e6c4e560a8"
+    },
+    {
+      "env": "fixed",
+      "seed": 827,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5044053747422113,
+      "last_eta": null,
+      "sha256": "4aa15378c364805d9dad93f42ca89fe446dd7e37ada242c11d7d32f47b13aabf"
+    },
+    {
+      "env": "mt",
+      "seed": 137,
+      "step": 12000,
+      "params": 1588866,
+      "last_val": 1.0300494859003901,
+      "last_eta": -3.823415613570944e-05,
+      "sha256": "baaa47be15211f62866352242193e64d3923c975883942e29f053705ff6bc827"
+    },
+    {
+      "env": "mt",
+      "seed": 419,
+      "step": 12000,
+      "params": 1588866,
+      "last_val": 1.0300044066321834,
+      "last_eta": 5.463244081857299e-05,
+      "sha256": "ae1aba92bcfc00d7ecb297f5af527aaaf767029df2ea1e116dd517a50e7dd6cc"
+    },
+    {
+      "env": "mt",
+      "seed": 827,
+      "step": 12000,
+      "params": 1588866,
+      "last_val": 1.0302170756356506,
+      "last_eta": -0.0003834812956129895,
+      "sha256": "9e0d83c224c8e99eefb7fa5b5b04320d2909125fff3d587e3c1c2ffbb0f2f361"
+    },
+    {
+      "env": "alt",
+      "seed": 137,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5670052980329324,
+      "last_eta": 0.9736337307037565,
+      "sha256": "07c773852255006bac2fe83970a2821f8f7a8a6a6f6f0f003951feff759c24e1"
+    },
+    {
+      "env": "alt",
+      "seed": 419,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5604490845471977,
+      "last_eta": 0.9881377252150098,
+      "sha256": "c86b4d110776fb77f0889a84c99ff57161201e2db782d65bb4fb7a3aa385fb74"
+    },
+    {
+      "env": "alt",
+      "seed": 827,
+      "step": 12000,
+      "params": 4820481,
+      "last_val": 0.5820112961342055,
+      "last_eta": 0.9404366857066242,
+      "sha256": "4b5da49c26af7c18bc083db64a55a87aa976641e89a370d67078d9e2c9e2b85f"
+    }
+  ]
+}

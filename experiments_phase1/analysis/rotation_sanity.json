@@ -1,0 +1,41 @@
+{
+  "status": "CPU reference-only validation; no neural model",
+  "episodes": 20000,
+  "rho": 0.8,
+  "noise_sd": 0.5,
+  "test_angle": 0.7853981633974483,
+  "candidate_angles": [
+    0.0,
+    1.5707963267948966,
+    3.141592653589793,
+    4.71238898038469
+  ],
+  "known_environment_MSE_theory_per_coordinate": 0.4879999999999999,
+  "reference_prior": "uniform full circle; known extra modeling assumption",
+  "rows": [
+    {
+      "history_tasks": 1,
+      "continuous_uniform_prior_reference_MSE": 0.8114514332860033,
+      "four_angle_bank_posterior_MSE": 0.8291223313641701,
+      "fraction_reference_above_all_bank_predictions_at_probe": 0.2053
+    },
+    {
+      "history_tasks": 4,
+      "continuous_uniform_prior_reference_MSE": 0.6038234096652054,
+      "four_angle_bank_posterior_MSE": 0.6995063120212882,
+      "fraction_reference_above_all_bank_predictions_at_probe": 0.7473
+    },
+    {
+      "history_tasks": 8,
+      "continuous_uniform_prior_reference_MSE": 0.5342237814220614,
+      "four_angle_bank_posterior_MSE": 0.6941252648451927,
+      "fraction_reference_above_all_bank_predictions_at_probe": 0.94305
+    },
+    {
+      "history_tasks": 16,
+      "continuous_uniform_prior_reference_MSE": 0.5048262599734351,
+      "four_angle_bank_posterior_MSE": 0.7172032234999891,
+      "fraction_reference_above_all_bank_predictions_at_probe": 0.99655
+    }
+  ]
+}

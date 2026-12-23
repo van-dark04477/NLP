@@ -1,0 +1,6 @@
+{'env': 'two', 'enc': 'single', 'seq': 27, 'params': 834049, 'prefix': 0.0, 'cache': 3.2782554626464844e-07}
+{'env': 'two', 'enc': 'double', 'seq': 44, 'params': 834049, 'prefix': 0.0, 'cache': 2.980232238769531e-07}
+{'env': 'cont', 'enc': 'single', 'seq': 44, 'params': 4820481, 'prefix': 0.0, 'cache': 5.885958671569824e-07}
+{'env': 'cont', 'enc': 'double', 'seq': 78, 'params': 4820481, 'prefix': 0.0, 'cache': 0.0}
+{'env': 'mt', 'enc': 'shift', 'seq': 44, 'params': 1588866, 'prefix': 0.0, 'cache': None}
+REPORT reports\00b_Isolation.md
