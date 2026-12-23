@@ -429,9 +429,9 @@ out={
     "target_only_MSE_empirical":float(np.mean(w2*w2)),
     "target_only_MSE_theory":1.,
     "known_environment_oracle_MSE_empirical":float(np.mean((known-w2)**2)),
-    "known_environment_oracle_MSE_theory":1-rho*rho/v,
+    "known_environment_oracle_MSE_theory":float(1-rho*rho/v),
     "known_wrong_environment_MSE_empirical":float(np.mean((-known-w2)**2)),
-    "known_wrong_environment_MSE_theory":1+3*rho*rho/v,
+    "known_wrong_environment_MSE_theory":float(1+3*rho*rho/v),
     "operator_risk_identity_check_J8":identity,
     "rows":rows
 }
