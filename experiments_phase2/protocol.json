@@ -1,0 +1,29 @@
+{
+  "version": "history-paths-v1",
+  "seeds": [137, 419, 827],
+  "domains": ["cont", "ood"],
+  "tasks": 8,
+  "targets": 8,
+  "block": 32,
+  "pilot_groups": 64,
+  "test_groups": 1024,
+  "bootstrap": 5000,
+  "alpha": 0.05,
+  "confirmatory_domain": "cont",
+  "confirmatory": [
+    "local.first.skill",
+    "local.last.skill",
+    "local.interaction.skill",
+    "local_minus_broken.interaction.skill",
+    "relay.first.slope",
+    "relay_minus_broken.first.slope"
+  ],
+  "max_output_error": 0.0002,
+  "max_cache_error": 0.00002,
+  "max_statistic_error": 1e-10,
+  "weights": {
+    "137": "1bf617f92c37ee146392ea39b47004ae11aa6b4e090f9e1510f52efd6b18cb9d",
+    "419": "3f82be82f8cf2ab7c4a71306738ad188332c68ebbdeaf090a5a9306bb61bc5da",
+    "827": "20ca28af17060072a2082cd84f3cb2570db4de179a7fc47f27cd0aec7b82c7e1"
+  }
+}
