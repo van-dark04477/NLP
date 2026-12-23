@@ -1,0 +1,35 @@
+{
+  "device": "cuda",
+  "groups": 1024,
+  "numpy": "1.23.5",
+  "pytorch": "2.8.0.dev20250318+cu128",
+  "radii": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "runs": {
+    "cont-137.csv.gz": {
+      "seconds": 5.401,
+      "sha256": "97dab959c0c0e24c17f25fb979b17bdaaa2158302421306b503bcb62deb7aecf",
+      "weight": "1bf617f92c37ee146392ea39b47004ae11aa6b4e090f9e1510f52efd6b18cb9d"
+    },
+    "cont-419.csv.gz": {
+      "seconds": 5.123,
+      "sha256": "f76a74d866ef94994224e720d93e8caaf97c44e1d103ee172033b0edd1138842",
+      "weight": "3f82be82f8cf2ab7c4a71306738ad188332c68ebbdeaf090a5a9306bb61bc5da"
+    },
+    "cont-827.csv.gz": {
+      "seconds": 5.123,
+      "sha256": "d8504200227e608fabeb44ba9b5a2db6fcf0ab76f092d8a9039fc09c60e21b26",
+      "weight": "20ca28af17060072a2082cd84f3cb2570db4de179a7fc47f27cd0aec7b82c7e1"
+    }
+  },
+  "sources": {
+    "design.py": "0c28dc4d226e299649e4553bcd80bd760d4298933da1ed0169fe77fbb764f8f3",
+    "direction.py": "7a1ccbad48ad82ad443840898fe695090e1cc4951d040fb31d772ae572d06c0f",
+    "isolation.py": "512e200faaa73e6f6eb1dc434ca0f7b72ea397663b8faa5bac17f6f93e1e7055",
+    "run.py": "f5f1b8528e6175777258bbc9aeb17074652a0ebb519a660180eadde4870a1765"
+  },
+  "version": "secant-angle-v1"
+}

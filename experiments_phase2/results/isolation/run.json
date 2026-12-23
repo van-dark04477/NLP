@@ -1,0 +1,155 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "groups": 1024,
+  "max_allocated_mib": 468.26,
+  "numpy": "1.23.5",
+  "pytorch": "2.8.0.dev20250318+cu128",
+  "runs": {
+    "alt-137.csv.gz": {
+      "max_errors": {
+        "cut_tail": 0.0,
+        "order23_direction": 0.0024288776624356023,
+        "order23_mse": 0.001996978808280314,
+        "order23_residual": 0.0010877268853523303,
+        "order23_scale": 0.001010126566630687,
+        "order9_direction": 0.009087759310897336,
+        "order9_mse": 0.008129910878218904,
+        "order9_residual": 0.0029117841675668776,
+        "order9_scale": 0.002767868279867469,
+        "prefill": 0.0,
+        "private_end": 0.0,
+        "private_tail": 0.0,
+        "rotation": 1.0658141036401503e-14,
+        "same_layer1": 0.0,
+        "unaffected_prefix": 0.0
+      },
+      "seconds": 123.617,
+      "sha256": "632da189c20863279e096d4c6aff8fd7d4c13a122de153e2f701c9424974e766",
+      "weight": "07c773852255006bac2fe83970a2821f8f7a8a6a6f6f0f003951feff759c24e1"
+    },
+    "alt-419.csv.gz": {
+      "max_errors": {
+        "cut_tail": 0.0,
+        "order23_direction": 0.0033502256533182173,
+        "order23_mse": 0.0027674393929992824,
+        "order23_residual": 0.0007989069669216333,
+        "order23_scale": 0.0015332596550511335,
+        "order9_direction": 0.009455152423243351,
+        "order9_mse": 0.00834830032160827,
+        "order9_residual": 0.0020049005785976806,
+        "order9_scale": 0.002975167087512942,
+        "prefill": 0.0,
+        "private_end": 0.0,
+        "private_tail": 0.0,
+        "rotation": 1.0658141036401503e-14,
+        "same_layer1": 0.0,
+        "unaffected_prefix": 0.0
+      },
+      "seconds": 114.179,
+      "sha256": "a1b5ed5fb445ed722658196d53334e5945c0ee2bced72b9e7ce4004336cdd166",
+      "weight": "c86b4d110776fb77f0889a84c99ff57161201e2db782d65bb4fb7a3aa385fb74"
+    },
+    "alt-827.csv.gz": {
+      "max_errors": {
+        "cut_tail": 0.0,
+        "order23_direction": 0.004419155964166643,
+        "order23_mse": 0.004671221801545888,
+        "order23_residual": 0.0035456991268869587,
+        "order23_scale": 0.0012533412148140466,
+        "order9_direction": 0.02057726801589288,
+        "order9_mse": 0.020576795456731745,
+        "order9_residual": 0.00492322912403402,
+        "order9_scale": 0.004318107115026643,
+        "prefill": 0.0,
+        "private_end": 0.0,
+        "private_tail": 0.0,
+        "rotation": 1.0658141036401503e-14,
+        "same_layer1": 0.0,
+        "unaffected_prefix": 0.0
+      },
+      "seconds": 114.124,
+      "sha256": "842ea9da11e586daabb03870e7dfb9bb27c36187b66be61936cd62518516a64a",
+      "weight": "4b5da49c26af7c18bc083db64a55a87aa976641e89a370d67078d9e2c9e2b85f"
+    },
+    "cont-137.csv.gz": {
+      "max_errors": {
+        "cut_tail": 0.0,
+        "order23_direction": 0.011766303165149816,
+        "order23_mse": 0.011279527864654249,
+        "order23_residual": 0.0044165911746705255,
+        "order23_scale": 0.002960242010048464,
+        "order9_direction": 0.05850189844689879,
+        "order9_mse": 0.0658430536447625,
+        "order9_residual": 0.023858692336414106,
+        "order9_scale": 0.01584467899242885,
+        "prefill": 0.0,
+        "private_end": 0.0,
+        "private_tail": 0.0,
+        "rotation": 1.0658141036401503e-14,
+        "same_layer1": 0.0,
+        "unaffected_prefix": 0.0
+      },
+      "seconds": 114.271,
+      "sha256": "6e912c131f8c7412b045fc50001c2c08027e95a484200d549450d33eece23da6",
+      "weight": "1bf617f92c37ee146392ea39b47004ae11aa6b4e090f9e1510f52efd6b18cb9d"
+    },
+    "cont-419.csv.gz": {
+      "max_errors": {
+        "cut_tail": 0.0,
+        "order23_direction": 0.0020031091682604085,
+        "order23_mse": 0.0015775297302904612,
+        "order23_residual": 0.00029460616685065416,
+        "order23_scale": 0.00043136905170339246,
+        "order9_direction": 0.006148132174446763,
+        "order9_mse": 0.004863754593980918,
+        "order9_residual": 0.0016681553729683135,
+        "order9_scale": 0.001660408520096919,
+        "prefill": 0.0,
+        "private_end": 0.0,
+        "private_tail": 0.0,
+        "rotation": 1.0658141036401503e-14,
+        "same_layer1": 0.0,
+        "unaffected_prefix": 0.0
+      },
+      "seconds": 114.175,
+      "sha256": "99b1c01aef6a77e6cf06aaaf6022eddbff357e8b3f31c933ab4f95226d001629",
+      "weight": "3f82be82f8cf2ab7c4a71306738ad188332c68ebbdeaf090a5a9306bb61bc5da"
+    },
+    "cont-827.csv.gz": {
+      "max_errors": {
+        "cut_tail": 0.0,
+        "order23_direction": 0.00024149038009579904,
+        "order23_mse": 0.00023477380879333154,
+        "order23_residual": 6.116297829615223e-05,
+        "order23_scale": 4.9995457546359034e-05,
+        "order9_direction": 0.0018713091313824481,
+        "order9_mse": 0.0015102347745896694,
+        "order9_residual": 0.00026268658918960144,
+        "order9_scale": 0.0003515258935725407,
+        "prefill": 0.0,
+        "private_end": 0.0,
+        "private_tail": 0.0,
+        "rotation": 1.0658141036401503e-14,
+        "same_layer1": 0.0,
+        "unaffected_prefix": 0.0
+      },
+      "seconds": 114.068,
+      "sha256": "feda52bf0718e4c17d1a1d628c800697b45d85c98c080dacaad8dd813129716a",
+      "weight": "20ca28af17060072a2082cd84f3cb2570db4de179a7fc47f27cd0aec7b82c7e1"
+    }
+  },
+  "sources": {
+    "FOLLOWUP.md": "0283f9926047b814580c63487b2f5aafafc033fb6a77c1a01baaf69b8bc14cd4",
+    "design.py": "0c28dc4d226e299649e4553bcd80bd760d4298933da1ed0169fe77fbb764f8f3",
+    "isolation.py": "512e200faaa73e6f6eb1dc434ca0f7b72ea397663b8faa5bac17f6f93e1e7055",
+    "many.py": "43e333b9ee1bc472165643695df4f07fa07c78a4cc69285b24d08d4c6cfb8883",
+    "net.py": "a9ff350cdc5e0c02610e2985d77230b37768f03827fb0821b15176a7914bc5fa",
+    "protocol.json": "ef45feaa789972b304c1bfc7ff8cf1c4ad5c003915a55ecb6d455b8a3dffbad9",
+    "run.py": "f5f1b8528e6175777258bbc9aeb17074652a0ebb519a660180eadde4870a1765",
+    "stats_core.py": "e80395e0bb9f83f8531ad773d40b78bbb5d7792c8d4b989582cb34351f99c200",
+    "task.py": "fcefff123832a1368bb4385261f21c9ad147baf296f33df30960a5606a6fcca1"
+  },
+  "stage": "test",
+  "version": "isolated-prefix-v1"
+}
