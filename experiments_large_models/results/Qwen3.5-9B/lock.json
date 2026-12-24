@@ -1,0 +1,114 @@
+{
+  "spec": {
+    "index": 0,
+    "key": "Qwen3.5-9B",
+    "weights_repo": "unsloth/Qwen3.5-9B-GGUF",
+    "weights_rev": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "file": "Qwen3.5-9B-Q4_K_M.gguf",
+    "size": 5680522464,
+    "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+    "original": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "files": {
+      "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+    },
+    "prefix": "<|im_start|>user\n",
+    "suffix": "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "a": 32,
+    "b": 33
+  },
+  "config": {
+    "gpu_layers": 999,
+    "ubatch": 512,
+    "threads": 16,
+    "slots": 2,
+    "ctx_per_seq": 1024,
+    "formal_batch": 1,
+    "thinking": false
+  },
+  "proof": {
+    "experiments_large_models/configs/models.json": "fef97692238818a6a3dee0e603a14651ba18c44e4cb0f64149a1ee014e94a520",
+    "experiments_large_models/src/score.py": "823336eb2a6d4ed9f21d460a2b7f8cdb769a3771f16c383dda226a7c4fb9fc07",
+    "experiments_large_models/src/backend.py": "8437be3187fb2d5c6c027f708d0bcd5acb00e534f255d435396c907290ca3f73",
+    "experiments_large_models/configs/protocol.md": "f950b69d9c0f5d7af20f51f57fe38202772b3a7bdd1ed1e35968e546da9a39b9",
+    "experiments_new_models/configs/freeze.json": "f34980e99654710e3b7f3825e66d1db7eaa637a74b15c23f162c02799dee4cd5",
+    "experiments_new_models/src/analyze.py": "a1794a79da7faba714e3e7a6800ea6685cd4bb27ad8ed4db3d1e40ec5f9252ef"
+  },
+  "dev": {
+    "key": "Qwen3.5-9B",
+    "checked": 208,
+    "throughput": {
+      "gate1": {
+        "checked": 64,
+        "timed": 32,
+        "max_tokens": 108,
+        "questions_per_minute": 1117.588
+      },
+      "gate2": {
+        "checked": 128,
+        "timed": 9,
+        "max_tokens": 172,
+        "questions_per_minute": 739.281
+      },
+      "dev_stage3": {
+        "checked": 16,
+        "timed": 3,
+        "max_tokens": 484,
+        "questions_per_minute": 306.191
+      }
+    },
+    "comparisons": [
+      {
+        "id": "dev-p000-opos",
+        "abs_gap_difference": 0.08189010620117188,
+        "same_decision": true
+      },
+      {
+        "id": "dev-s3-d4-aA",
+        "abs_gap_difference": 0.033023834228515625,
+        "same_decision": true
+      },
+      {
+        "id": "dev-s3-d3-aA",
+        "abs_gap_difference": 0.01800537109375,
+        "same_decision": true
+      },
+      {
+        "id": "dev-p001-opos",
+        "abs_gap_difference": 0.01218414306640625,
+        "same_decision": true
+      },
+      {
+        "id": "dev-p002-opos",
+        "abs_gap_difference": 0.14675140380859375,
+        "same_decision": true
+      },
+      {
+        "id": "dev-p028-aA-spos",
+        "abs_gap_difference": 0.021665573120117188,
+        "same_decision": true
+      }
+    ],
+    "comparison_batch": 2,
+    "letter_ids": [
+      32,
+      33
+    ],
+    "layers": 32,
+    "vocabulary": 248320,
+    "at": "2026-12-24T17:41:40+00:00",
+    "start": "2026-12-24T17:41:32+00:00",
+    "end": "2026-12-24T17:41:40+00:00",
+    "resources": {
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "driver": "616.56",
+      "gpu_initial_mib": 647,
+      "gpu_device_peak_mib": 6292,
+      "process_peak_mib": 5605,
+      "min_free_ram_mib": 7420,
+      "samples": 38
+    }
+  }
+}

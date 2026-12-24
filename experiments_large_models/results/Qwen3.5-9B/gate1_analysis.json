@@ -1,0 +1,575 @@
+{
+  "model_key": "Qwen3.5-9B",
+  "stage": "gate1",
+  "score_sha256": "b40583abd3208a0ba1bd25b6341709cc022656ccd036906c554cda8cef10436d",
+  "pairs_total": 128,
+  "questions_total": 256,
+  "thresholds": {
+    "total_pairs_min": 116,
+    "per_combo_pairs_min": 26
+  },
+  "paired_pass": 105,
+  "paired_acc": 0.8203125,
+  "by_combo_paired": {
+    "PP": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    },
+    "NN": {
+      "pass": 28,
+      "total": 32,
+      "acc": 0.875,
+      "met": true
+    },
+    "PN": {
+      "pass": 16,
+      "total": 32,
+      "acc": 0.5,
+      "met": false
+    },
+    "NP": {
+      "pass": 29,
+      "total": 32,
+      "acc": 0.90625,
+      "met": true
+    }
+  },
+  "by_domain_paired": {
+    "电影": {
+      "pass": 13,
+      "total": 16,
+      "acc": 0.8125
+    },
+    "餐饮": {
+      "pass": 12,
+      "total": 16,
+      "acc": 0.75
+    },
+    "酒店": {
+      "pass": 13,
+      "total": 16,
+      "acc": 0.8125
+    },
+    "物流": {
+      "pass": 15,
+      "total": 16,
+      "acc": 0.9375
+    },
+    "课程": {
+      "pass": 13,
+      "total": 16,
+      "acc": 0.8125
+    },
+    "游戏": {
+      "pass": 14,
+      "total": 16,
+      "acc": 0.875
+    },
+    "家电": {
+      "pass": 12,
+      "total": 16,
+      "acc": 0.75
+    },
+    "出行": {
+      "pass": 13,
+      "total": 16,
+      "acc": 0.8125
+    }
+  },
+  "diagnostics": {
+    "single_correct": 232,
+    "single_acc": 0.90625,
+    "by_combo_single": {
+      "PP": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      },
+      "NN": {
+        "correct": 59,
+        "total": 64,
+        "acc": 0.921875
+      },
+      "PN": {
+        "correct": 48,
+        "total": 64,
+        "acc": 0.75
+      },
+      "NP": {
+        "correct": 61,
+        "total": 64,
+        "acc": 0.953125
+      }
+    },
+    "by_domain_single": {
+      "电影": {
+        "correct": 29,
+        "total": 32,
+        "acc": 0.90625
+      },
+      "餐饮": {
+        "correct": 28,
+        "total": 32,
+        "acc": 0.875
+      },
+      "酒店": {
+        "correct": 28,
+        "total": 32,
+        "acc": 0.875
+      },
+      "物流": {
+        "correct": 31,
+        "total": 32,
+        "acc": 0.96875
+      },
+      "课程": {
+        "correct": 29,
+        "total": 32,
+        "acc": 0.90625
+      },
+      "游戏": {
+        "correct": 30,
+        "total": 32,
+        "acc": 0.9375
+      },
+      "家电": {
+        "correct": 28,
+        "total": 32,
+        "acc": 0.875
+      },
+      "出行": {
+        "correct": 29,
+        "total": 32,
+        "acc": 0.90625
+      }
+    },
+    "tie_count": 0,
+    "pred_A_rate": 0.5859375,
+    "pred_same_rate": 0.5546875,
+    "mean_nll": 0.19426602557534445,
+    "mean_abs_g": 3.5194949954748154
+  },
+  "passed_total": false,
+  "passed_combos": {
+    "PP": true,
+    "NN": true,
+    "PN": false,
+    "NP": true
+  },
+  "passed": false,
+  "failure_count": 23,
+  "failures": [
+    {
+      "pair_id": "g1-p007",
+      "domain": "电影",
+      "combo": "NN",
+      "r": 1,
+      "text1": "反派临死前废话连篇硬是给主角留足翻盘时间",
+      "text2": "全片色彩饱和度调得刺眼辣眼睛看得视觉疲劳",
+      "ori_pos_g": 2.3944,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 0.6796,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p008",
+      "domain": "电影",
+      "combo": "PN",
+      "r": -1,
+      "text1": "主角在绝境中不屈的眼神看得我热泪盈眶",
+      "text2": "剪辑碎得让人根本分不清现在是回忆还是现实",
+      "ori_pos_g": 1.3103,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 3.2222,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p009",
+      "domain": "电影",
+      "combo": "PN",
+      "r": -1,
+      "text1": "结尾那个长达三分钟的定格镜头太有冲击力了",
+      "text2": "高潮决战草草收场仿佛剧组突然没钱拍了",
+      "ori_pos_g": 0.3065,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.5987,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p020",
+      "domain": "餐饮",
+      "combo": "NN",
+      "r": 1,
+      "text1": "烤羊腿外面烤焦里面切开居然还带着血丝",
+      "text2": "鱼香肉丝甜得像拔丝地瓜满盘全是胡萝卜丝",
+      "ori_pos_g": 1.1874,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 0.8326,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p024",
+      "domain": "餐饮",
+      "combo": "PN",
+      "r": -1,
+      "text1": "清蒸鲈鱼火候精准鱼肉呈蒜瓣状鲜嫩得弹牙",
+      "text2": "自助餐台热门菜空盘半小时都没见后厨补货",
+      "ori_pos_g": 2.0061,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 1.8975,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p025",
+      "domain": "餐饮",
+      "combo": "PN",
+      "r": -1,
+      "text1": "现磨拿铁拉花精致奶泡绵密坚果风味很突出",
+      "text2": "烤鸭皮软塌塌的一点都不酥嚼起来满嘴腻油",
+      "ori_pos_g": 1.8797,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 1.5894,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p026",
+      "domain": "餐饮",
+      "combo": "PN",
+      "r": -1,
+      "text1": "椒盐皮皮虾外壳酥脆虾肉紧实饱满极鲜甜",
+      "text2": "烧鹅皮韧肉柴蘸料甜得发齁完全不值这个标价",
+      "ori_pos_g": 0.2532,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.7356,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p036",
+      "domain": "酒店",
+      "combo": "NN",
+      "r": 1,
+      "text1": "电梯间闷热无风扇门关得极快夹了我胳膊一下",
+      "text2": "楼下广场舞大音响震天响关紧窗户依然字字入耳",
+      "ori_pos_g": -0.0859,
+      "ori_pos_pred": "B",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.1954,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p037",
+      "domain": "酒店",
+      "combo": "NN",
+      "r": 1,
+      "text1": "浴袍洗得发硬起球领口赫然印着一大块发黄咖啡渍",
+      "text2": "晚上十一点楼道里还有人高声喧哗前台根本不管",
+      "ori_pos_g": 3.4561,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 0.1323,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p043",
+      "domain": "酒店",
+      "combo": "PN",
+      "r": -1,
+      "text1": "全屋新风系统静音高效关着窗空气依然清新",
+      "text2": "楼下车库入口设计极窄转弯擦墙好几辆车都中招",
+      "ori_pos_g": 2.7936,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.1208,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p060",
+      "domain": "物流",
+      "combo": "NP",
+      "r": -1,
+      "text1": "退货上门取件放了我两次鸽子差点超过七天无理由期限",
+      "text2": "高楼无电梯小哥扛着二十斤大米上楼连句怨言都没有",
+      "ori_pos_g": 0.5967,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.4241,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p073",
+      "domain": "课程",
+      "combo": "PN",
+      "r": -1,
+      "text1": "老师鼓励质疑权威课堂上不同观点碰撞出精彩火花",
+      "text2": "关键的数学证明每次都用显然易得糊弄过去毫不负责",
+      "ori_pos_g": 0.6874,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 3.2159,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p074",
+      "domain": "课程",
+      "combo": "PN",
+      "r": -1,
+      "text1": "小组协作分工清晰在课程项目里结识了志同道合的伙伴",
+      "text2": "前后章节衔接断裂前脚刚讲入门后脚突然飙到博士难度",
+      "ori_pos_g": 0.3053,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 3.2968,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p075",
+      "domain": "课程",
+      "combo": "PN",
+      "r": -1,
+      "text1": "线上平台学习进度条和笔记功能好用得令人称赞",
+      "text2": "作业抄袭风气没人管认真原创的分数反倒不如照搬模板的",
+      "ori_pos_g": 0.8212,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 3.0942,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p088",
+      "domain": "游戏",
+      "combo": "PN",
+      "r": -1,
+      "text1": "战斗镜头智能避障在狭小房间里混战也能清晰看清全局",
+      "text2": "主线流程短得可怜刚把操作摸熟屏幕就跳出了通关制作名单",
+      "ori_pos_g": 0.6883,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.5266,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p091",
+      "domain": "游戏",
+      "combo": "PN",
+      "r": -1,
+      "text1": "无障碍辅助选项体贴周全色盲模式与字幕缩放样样齐全",
+      "text2": "排位赛段位保护机制混乱高分段混进大量不会玩的演员队友",
+      "ori_pos_g": 0.2618,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 3.1138,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p106",
+      "domain": "家电",
+      "combo": "PN",
+      "r": -1,
+      "text1": "电视音效自带全景声不外接音响听感都很有层次和震撼力",
+      "text2": "冰箱压缩机半夜轰鸣共振吵得在卧室关紧门都听得清清楚楚",
+      "ori_pos_g": 1.2711,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.5501,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p107",
+      "domain": "家电",
+      "combo": "PN",
+      "r": -1,
+      "text1": "家用酸奶机控温精准做出的老酸奶浓稠拉丝零添加更健康",
+      "text2": "扫地机基站污水箱密闭差两天没倒臭味弥漫半个客厅",
+      "ori_pos_g": 1.2136,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 3.065,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p108",
+      "domain": "家电",
+      "combo": "NP",
+      "r": -1,
+      "text1": "破壁机运转起来像电钻施工震得台面跳动吓得猫满屋乱窜",
+      "text2": "无线洗地机推拉自带助力单手拖完一百平地面毫不费力",
+      "ori_pos_g": 0.2052,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.65,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p109",
+      "domain": "家电",
+      "combo": "NP",
+      "r": -1,
+      "text1": "电热水壶内壁竟然生出大片锈斑烧出来的水带着一股铁腥味",
+      "text2": "洗衣机中途添衣小窗设计绝妙落下一只袜子随时能塞进去",
+      "ori_pos_g": 0.3866,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.9445,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p120",
+      "domain": "出行",
+      "combo": "PN",
+      "r": -1,
+      "text1": "景区接驳电瓶车随到随走不用苦等省去了大段暴晒徒步",
+      "text2": "公交站牌线路图早就过期改道了压根没换害我在雨里白等一小时",
+      "ori_pos_g": 0.1131,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 3.6151,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p122",
+      "domain": "出行",
+      "combo": "PN",
+      "r": -1,
+      "text1": "地铁末班车延时运营看完晚场演出照样能从容坐车回家",
+      "text2": "长途大巴严重超载过道里硬塞小马扎颠簸得五脏六腑移位",
+      "ori_pos_g": 0.288,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 2.9695,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p123",
+      "domain": "出行",
+      "combo": "PN",
+      "r": -1,
+      "text1": "航班起飞降落丝滑轻盈落地那一刻几乎没感觉到颠簸震动",
+      "text2": "顺风车车主临时加塞另外三波陌生人一路绕城接人多耗两小时",
+      "ori_pos_g": 0.8879,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 3.5088,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    }
+  ],
+  "mean_ab_mass": 0.9996979041990478,
+  "lock_sha256": "68cea50c1ab84683fe9fc7dec96e216c7396e184f72592ddf9333f12ae294fe1",
+  "both_one_neither": {
+    "PP": [
+      32,
+      0,
+      0
+    ],
+    "NN": [
+      28,
+      3,
+      1
+    ],
+    "PN": [
+      16,
+      16,
+      0
+    ],
+    "NP": [
+      29,
+      3,
+      0
+    ]
+  },
+  "paired_predictions": {
+    "PP": {
+      "A/B": 32
+    },
+    "NN": {
+      "A/B": 28,
+      "A/A": 3,
+      "B/A": 1
+    },
+    "PN": {
+      "A/A": 16,
+      "B/A": 16
+    },
+    "NP": {
+      "B/A": 29,
+      "A/A": 3
+    }
+  }
+}
