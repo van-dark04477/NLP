@@ -1,0 +1,13 @@
+{
+  "key": "base",
+  "revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "tokens_sha256": "85d1fb904e200615b21b9df94102fbd1f77706c66620c5cd2123bdeb4a76608b",
+  "prompts": 1248,
+  "input_sha256": "b5ef3b11ef2322f91965e4b02fc7fc2b73e1b7f857c34c4dbb081fc264719b08",
+  "output_sha256": "59e088139c08c0390de8c2f811ceabc87961c1ab64ca2f58d4ecd98eb89c036a",
+  "torch": "2.7.1+cu128",
+  "transformers": "4.57.3",
+  "code_sha256": "5dcaf1898707c0d54e39ca86824cecfec9ac30d662de016304097dceb9f291a9",
+  "specification_sha256": "12d674f61f778df8880d987723b319442a6fe46d111b42b42da8e1a8c09b8d2f",
+  "seconds": 13.561767402999976
+}

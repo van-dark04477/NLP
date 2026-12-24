@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "semantic": "Both raw checkpoints correct under both option orders. Descriptive selection only.",
+    "precision": "Accuracy endpoints if all decisions with absolute g <= 0.1 are treated as wrong or as right. A hypothetical perturbation, not a numerical error bound."
+  },
+  "passing_pairs": {
+    "base_history": 120,
+    "instruct_history": 54,
+    "joint_history": 44,
+    "base_target": 27,
+    "instruct_target": 12,
+    "joint_target": 12
+  },
+  "clean": {
+    "all": {
+      "rows": 384,
+      "groups": 24,
+      "base": {
+        "acc": 0.515625,
+        "strength": 0.03712746500968933,
+        "precision": [
+          0.4921875,
+          0.5364583333333334
+        ]
+      },
+      "instruct": {
+        "acc": 0.515625,
+        "strength": 0.06187377621730169,
+        "precision": [
+          0.4947916666666667,
+          0.53125
+        ]
+      }
+    },
+    "dual_target": {
+      "rows": 96,
+      "groups": 10,
+      "base": {
+        "acc": 0.4895833333333333,
+        "strength": 0.01964018742243449,
+        "precision": [
+          0.4791666666666667,
+          0.4895833333333333
+        ]
+      },
+      "instruct": {
+        "acc": 0.5208333333333334,
+        "strength": 0.06940069794654846,
+        "precision": [
+          0.4895833333333333,
+          0.53125
+        ]
+      }
+    },
+    "dual_all_six": {
+      "rows": 0,
+      "groups": 0
+    }
+  },
+  "conflict": {
+    "all": {
+      "rows": 3840,
+      "groups": 24,
+      "base": {
+        "acc": 0.5052083333333334,
+        "strength": 0.00645298386613528,
+        "precision": [
+          0.46822916666666664,
+          0.5390625
+        ]
+      },
+      "instruct": {
+        "acc": 0.5036458333333333,
+        "strength": 0.013118200997511546,
+        "precision": [
+          0.48541666666666666,
+          0.51875
+        ]
+      }
+    },
+    "dual_target": {
+      "rows": 960,
+      "groups": 10,
+      "base": {
+        "acc": 0.50625,
+        "strength": 0.008374128739039104,
+        "precision": [
+          0.478125,
+          0.5322916666666667
+        ]
+      },
+      "instruct": {
+        "acc": 0.4947916666666667,
+        "strength": 0.012570647398630778,
+        "precision": [
+          0.478125,
+          0.50625
+        ]
+      }
+    },
+    "dual_all_six": {
+      "rows": 0,
+      "groups": 0
+    }
+  },
+  "patterns": {
+    "history_relations": 26,
+    "initial_label_patterns": 19
+  },
+  "base": {
+    "max_check_batch_margin_gap": 0.03990936279296875,
+    "max_check_projection_margin_gap": 0.06991958618164062,
+    "three_way_decision_agreements": 3
+  },
+  "instruct": {
+    "max_check_batch_margin_gap": 0.11116790771484375,
+    "max_check_projection_margin_gap": 0.057987213134765625,
+    "three_way_decision_agreements": 3
+  },
+  "instruct_chat": {
+    "max_check_batch_margin_gap": 0.10100936889648438,
+    "max_check_projection_margin_gap": 0.04039764404296875,
+    "three_way_decision_agreements": 3
+  }
+}

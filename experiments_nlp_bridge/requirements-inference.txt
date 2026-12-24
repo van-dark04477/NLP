@@ -1,0 +1,8 @@
+# WSL2 Ubuntu, Python 3.10.22. Install torch from the CUDA wheel index as in README.
+torch==2.7.1+cu128
+transformers==4.57.3
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==0.36.2
+numpy==2.2.6
+jinja2==3.1.6

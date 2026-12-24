@@ -1,0 +1,1514 @@
+[
+  {
+    "group": 0,
+    "domain": "网课",
+    "text": [
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "耳机充电触点老是接触不良",
+        "same": "高音刺耳听着很累",
+        "opposite": "耳塞的尺寸选择很贴心"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "店员很耐心地介绍菜品",
+        "same": "两个人吃这份套餐太划算了",
+        "opposite": "服务员把我们的单漏了"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "刷了整晚只掉落一堆垃圾",
+        "same": "角色走路经常卡进墙里",
+        "opposite": "打败最终首领特别有满足感"
+      },
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "包裹外面的封条被撕开了",
+        "same": "地址写得很清楚还送错楼",
+        "opposite": "送件大姐说话特别和气"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "一场演唱会竟然停电两次",
+        "same": "票面标错入口害我错过了开场",
+        "opposite": "舞美和歌曲的意境特别搭"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "错题讲解帮我理清了思路",
+        "same": "项目案例给了我很多启发",
+        "opposite": "课程大纲承诺的内容缺了一半"
+      }
+    ],
+    "initial": [
+      -1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "relation": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "corrupted": "--++-"
+  },
+  {
+    "group": 1,
+    "domain": "演唱会",
+    "text": [
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "专门为我做了少盐菜很贴心",
+        "same": "牛油锅底越煮越香",
+        "opposite": "杯沿还留着上一桌的口红印"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "客服很快帮我找到了包裹",
+        "same": "改收货地址很快就办好了",
+        "opposite": "显示已送达却到处找不到"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "客房电话一直打不通",
+        "same": "地毯积灰踩上去直冒尘",
+        "opposite": "浴巾柔软还带着清香"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "跑图时间长得让人想睡觉",
+        "same": "打到最后一关突然闪退",
+        "opposite": "战斗动画帅得让人眼前一亮"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "充电盒小巧又方便携带",
+        "same": "打开盒盖立刻就能连上",
+        "opposite": "人声闷得像隔着一层布"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "音响破音严重听着刺耳",
+        "same": "现场混音听起来乱成一团",
+        "opposite": "出场疏散安排得很有序"
+      }
+    ],
+    "initial": [
+      1,
+      1,
+      1,
+      1,
+      -1
+    ],
+    "relation": [
+      -1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    "corrupted": "++--+"
+  },
+  {
+    "group": 2,
+    "domain": "游戏",
+    "text": [
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "凉拌黄瓜脆得恰到好处",
+        "same": "点的每一道菜都很满意",
+        "opposite": "隔壁桌的油溅到了我身上"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "快递柜取件操作真方便",
+        "same": "派送前先打电话很贴心",
+        "opposite": "取件员临时加价让人气愤"
+      },
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "两个小时看得我坐立难安",
+        "same": "每个角色都像纸片人",
+        "opposite": "每句对白都耐人寻味"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "遮光窗帘挡光效果很好",
+        "same": "洗衣房设备齐全又好用",
+        "opposite": "毛巾拆开还有几根头发"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "左右两边的音量差得明显",
+        "same": "通透模式下有刺耳的啸叫",
+        "opposite": "古典乐的层次感相当棒"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "这款游戏的美术风格太惊艳",
+        "same": "新手教程讲得清楚易懂",
+        "opposite": "队友挂机也没人管"
+      }
+    ],
+    "initial": [
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "relation": [
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "corrupted": "+-+-+"
+  },
+  {
+    "group": 3,
+    "domain": "快递",
+    "text": [
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "炒饭粒粒分明特别香",
+        "same": "蒸排骨嫩得让人惊喜",
+        "opposite": "店员催着我们赶紧吃完"
+      },
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "片尾硬塞的彩蛋很无聊",
+        "same": "主角的演技太僵硬了",
+        "opposite": "色彩搭配实在太漂亮"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "电梯频繁停运太耽误事",
+        "same": "酒店早餐的面包都硬了",
+        "opposite": "空调制冷快还很安静"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "风大的时候收音依然清晰",
+        "same": "耳罩包裹感很舒服",
+        "opposite": "骑车时风噪盖过了音乐"
+      },
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "助教回复总是答非所问",
+        "same": "实操课竟然连演示都没有",
+        "opposite": "老师总能把枯燥的概念讲活"
+      },
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "等加急件等得我错过了报名",
+        "same": "追问赔偿一直没人回应",
+        "opposite": "节假日还能这么快真给力"
+      }
+    ],
+    "initial": [
+      -1,
+      -1,
+      1,
+      1,
+      -1
+    ],
+    "relation": [
+      -1,
+      -1,
+      -1,
+      -1,
+      1
+    ],
+    "corrupted": "-+++-"
+  },
+  {
+    "group": 4,
+    "domain": "餐厅",
+    "text": [
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "通话时对方听得特别清楚",
+        "same": "切换设备的过程很顺畅",
+        "opposite": "刚过保修期转轴就断了"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "低音震得耳朵生疼",
+        "same": "安保人员态度很粗暴",
+        "opposite": "开场第一首就唱得我热血沸腾"
+      },
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "恐怖桥段全靠突然的巨响",
+        "same": "结局收得实在太仓促",
+        "opposite": "长镜头用得恰到好处"
+      },
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "课堂上花了半天推销新课",
+        "same": "自动字幕错得离谱",
+        "opposite": "结课后做题明显顺手多了"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "被套上有一大块污渍",
+        "same": "热水洗到一半突然变冷",
+        "opposite": "书桌旁的插座很够用"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "米饭夹生得咽不下去",
+        "same": "牛排硬得像块木头",
+        "opposite": "饭后送的水果格外甜"
+      }
+    ],
+    "initial": [
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "relation": [
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "corrupted": "++---"
+  },
+  {
+    "group": 5,
+    "domain": "耳机",
+    "text": [
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "直播频繁卡顿影响听课",
+        "same": "买了课才发现回放早已过期",
+        "opposite": "老师纠正了我多年的误解"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "退房手续一分钟就办好了",
+        "same": "房间采光好又通风",
+        "opposite": "房里蚊子多得让人崩溃"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "主线剧情让我玩得很投入",
+        "same": "队友匹配速度真快",
+        "opposite": "关卡难度突然高得离谱"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "主唱的声音比唱片里还动人",
+        "same": "串场脱口秀逗得大家哈哈笑",
+        "opposite": "伴奏大得听不到人声"
+      },
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "广告植入生硬又频繁",
+        "same": "这片子白白浪费了好演员",
+        "opposite": "改编保留了原著的精髓"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "人声清澈得像在耳边唱",
+        "same": "充几分钟就能听上好久",
+        "opposite": "耳机隔几分钟就断连"
+      }
+    ],
+    "initial": [
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "relation": [
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    "corrupted": "-+-+-"
+  },
+  {
+    "group": 6,
+    "domain": "酒店",
+    "text": [
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "关键步骤总是一带而过",
+        "same": "讲课语速快得跟不上",
+        "opposite": "课后练习紧扣课堂内容"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "乐队的即兴演奏非常精彩",
+        "same": "舞台升起来的一刻很震撼",
+        "opposite": "号称三小时的演出早早就结束"
+      },
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "那段旁白实在多余",
+        "same": "原著最精彩的情节被删光了",
+        "opposite": "整部片子看完心里暖暖的"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "游戏画面糊得看不清敌人",
+        "same": "抽卡概率低得让人绝望",
+        "opposite": "解开谜题那一刻很有成就感"
+      },
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "快递盒淋得湿透了",
+        "same": "这次寄件体验太差了",
+        "opposite": "退货取件全程都很顺利"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "押金拖了好久才退回来",
+        "same": "浴室地漏堵得水漫出来",
+        "opposite": "前台推荐的路线特别实用"
+      }
+    ],
+    "initial": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relation": [
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "corrupted": "-+-++"
+  },
+  {
+    "group": 7,
+    "domain": "电影",
+    "text": [
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "生鲜到手已经发臭了",
+        "same": "单号查了三天都没记录",
+        "opposite": "丢件理赔处理得很爽快"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "安可多唱了好几首真惊喜",
+        "same": "舞台灯光美得让人惊叹",
+        "opposite": "花高价买的座位视野很差"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "更新后帧率掉得厉害",
+        "same": "开局动画竟然每次都要重看",
+        "opposite": "跟朋友联机欢乐加倍"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "老师回答问题总能切中要害",
+        "same": "板书工整看着很舒服",
+        "opposite": "老师的麦克风杂音太大"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "这家的面条筋道爽滑",
+        "same": "羊肉串烤得焦香四溢",
+        "opposite": "打包盒漏汤弄脏了我的衣服"
+      },
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "那场雨戏感染力十足",
+        "same": "最后一幕让我回味了好久",
+        "opposite": "反派的动机完全说不通"
+      }
+    ],
+    "initial": [
+      -1,
+      1,
+      1,
+      -1,
+      1
+    ],
+    "relation": [
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "corrupted": "--+++"
+  },
+  {
+    "group": 8,
+    "domain": "电影",
+    "text": [
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "充值弹窗多得让人烦躁",
+        "same": "教程粗糙得连按键都没讲清",
+        "opposite": "战斗打击感特别爽快"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "入住时收到了暖心的欢迎卡",
+        "same": "窗外的湖景美得像画",
+        "opposite": "酒店定位害我绕了一大圈"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "易碎品包得严严实实",
+        "same": "上门取件真的省了好多事",
+        "opposite": "取件点离家实在太远"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "助教答疑特别耐心",
+        "same": "这门课让我重新爱上了数学",
+        "opposite": "案例陈旧得早就用不上了"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "菜单上的辣度标得很准",
+        "same": "服务员添茶特别及时",
+        "opposite": "叫了好几次都没人理"
+      },
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "这部喜剧让我笑出了眼泪",
+        "same": "画面构图有种独特的美",
+        "opposite": "打斗场面剪得乱七八糟"
+      }
+    ],
+    "initial": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "relation": [
+      1,
+      -1,
+      1,
+      1,
+      -1
+    ],
+    "corrupted": "+-++-"
+  },
+  {
+    "group": 9,
+    "domain": "酒店",
+    "text": [
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "小菜清爽开胃很合口味",
+        "same": "上菜比预想的快多了",
+        "opposite": "这顿饭吃得太憋屈了"
+      },
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "退课申请被反复推诿",
+        "same": "连着上了几节还是一头雾水",
+        "opposite": "章节小测帮我查出了薄弱点"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "现场回声重得听不清歌词",
+        "same": "整场演出大半时间都在放广告",
+        "opposite": "现场吉他声清亮又迷人"
+      },
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "快递员把箱子扔在了路边",
+        "same": "派件电话响一声就挂断了",
+        "opposite": "签收时还提醒我先验货"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "开放世界探索起来太有趣了",
+        "same": "每个支线故事都值得细看",
+        "opposite": "配音和角色性格完全不搭"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "前台对投诉态度很敷衍",
+        "same": "床板一翻身就咯吱响",
+        "opposite": "床单洁白平整让人安心"
+      }
+    ],
+    "initial": [
+      1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "relation": [
+      1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "corrupted": "+--++"
+  },
+  {
+    "group": 10,
+    "domain": "游戏",
+    "text": [
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "老师跳着讲让我越听越糊涂",
+        "same": "学完发现根本不值这个价",
+        "opposite": "短课时设计很适合通勤学习"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "演出从头到尾气氛都很热烈",
+        "same": "现场音响层次分明",
+        "opposite": "进场排队混乱得让人着急"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "烤串上全是肥肉",
+        "same": "炸鸡外焦里生太糟糕",
+        "opposite": "炖牛肉软烂又入味"
+      },
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "打包时把我的物品刮花了",
+        "same": "没问我就擅自签收了",
+        "opposite": "快递袋防水效果真不错"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "触控反应灵敏又准确",
+        "same": "低音饱满又有弹性",
+        "opposite": "花这个价钱真有点后悔"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "装备系统给了玩家很多选择",
+        "same": "角色技能搭配很有深度",
+        "opposite": "结局敷衍得让人火大"
+      }
+    ],
+    "initial": [
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "relation": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "corrupted": "---++"
+  },
+  {
+    "group": 11,
+    "domain": "餐厅",
+    "text": [
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "人物成长写得很扎实",
+        "same": "配角也个个有血有肉",
+        "opposite": "男主念台词像在背课文"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "歌手频繁让观众代唱太敷衍",
+        "same": "歌单缩水得太厉害了",
+        "opposite": "两位歌手的和声美妙极了"
+      },
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "明明有人却被标成拒收",
+        "same": "派送员态度特别恶劣",
+        "opposite": "放好包裹还拍照发我确认"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "老师现场演示的技巧很好用",
+        "same": "每周的复习计划特别实用",
+        "opposite": "示范操作连老师都做错了"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "耳塞一走路就往下掉",
+        "same": "音量开大一点就破音",
+        "opposite": "耳机做工精细手感很好"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "蔬菜叶子都已经发黄",
+        "same": "汤端上桌时已经凉透了",
+        "opposite": "刚落座就送来了热毛巾"
+      }
+    ],
+    "initial": [
+      1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "relation": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "corrupted": "--+-+"
+  },
+  {
+    "group": 12,
+    "domain": "快递",
+    "text": [
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "灯光一直直射眼睛很难受",
+        "same": "舞台布景简陋得让人失望",
+        "opposite": "歌手和观众互动特别真诚"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "酒店接站司机准时又热情",
+        "same": "儿童拖鞋准备得特别周到",
+        "opposite": "房间比照片上狭小太多"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "课程字幕准确又清楚",
+        "same": "老师把难点讲得很透彻",
+        "opposite": "承诺的小班课挤了几百人"
+      },
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "开场追车戏拍得真过瘾",
+        "same": "女主的眼神特别有戏",
+        "opposite": "镜头晃得我头晕"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "蓝牙走到隔壁房也很稳",
+        "same": "续航撑过长途飞行还有余量",
+        "opposite": "右耳戴了几天就没声了"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "帮我重新封箱特别细心",
+        "same": "寄重要文件用这家很放心",
+        "opposite": "玻璃杯到手全碎了"
+      }
+    ],
+    "initial": [
+      -1,
+      1,
+      1,
+      1,
+      -1
+    ],
+    "relation": [
+      1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "corrupted": "+-+--"
+  },
+  {
+    "group": 13,
+    "domain": "网课",
+    "text": [
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "后半段的反转毫无逻辑",
+        "same": "正片远比预告片乏味",
+        "opposite": "布景精致得令人惊叹"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "泳池的水清澈又干净",
+        "same": "枕头高度正合我意",
+        "opposite": "预订的接机服务竟然爽约"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "摘下耳机自动暂停很方便",
+        "same": "连上电脑后信号特别稳定",
+        "opposite": "这副耳机漏音实在太严重"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "伴舞整齐又有力量",
+        "same": "听到最爱的歌觉得值了",
+        "opposite": "主唱好几首歌都明显跑调"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "每场对战都充满了变数",
+        "same": "通关后还舍不得卸载",
+        "opposite": "免费装备弱得根本打不动怪"
+      },
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "讲到难点就让我们自己查",
+        "same": "网课平台三天两头崩溃",
+        "opposite": "学习群里的讨论很有收获"
+      }
+    ],
+    "initial": [
+      1,
+      -1,
+      1,
+      -1,
+      -1
+    ],
+    "relation": [
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "corrupted": "-+-+-"
+  },
+  {
+    "group": 14,
+    "domain": "演唱会",
+    "text": [
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "主线故事越玩越无聊",
+        "same": "剧情对话又臭又长",
+        "opposite": "休闲模式很适合下班放松"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "听歌时底噪大得烦人",
+        "same": "打电话时杂音特别严重",
+        "opposite": "佩戴轻盈几乎忘了它的存在"
+      },
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "笑料全是过时的老梗",
+        "same": "最重要的线索竟然烂尾了",
+        "opposite": "两个主演的默契真绝"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "枕头塌得脖子都睡疼了",
+        "same": "屋里一股散不掉的烟味",
+        "opposite": "地下车库宽敞好停车"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "海鲜吃起来有股怪味",
+        "same": "菜单图片和实物差得太远",
+        "opposite": "下次聚餐还想来这里"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "嘉宾登场带来了意外惊喜",
+        "same": "连换装间隙的短片都很用心",
+        "opposite": "这张门票买得太后悔了"
+      }
+    ],
+    "initial": [
+      1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "relation": [
+      -1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "corrupted": "++---"
+  },
+  {
+    "group": 15,
+    "domain": "耳机",
+    "text": [
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "免费送的皮肤也很精致",
+        "same": "角色配音生动又贴脸",
+        "opposite": "满屏特效挡住了视线"
+      },
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "连片头动画都很有创意",
+        "same": "伏笔埋得相当巧妙",
+        "opposite": "看完只觉得票钱花得冤"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "老板还贴心备了儿童餐具",
+        "same": "这顿饭分量足又实惠",
+        "opposite": "标着微辣却辣得难以下咽"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "窗户关不严一直漏风",
+        "same": "夜里走廊吵得根本没法睡",
+        "opposite": "大堂的花香淡淡的很好闻"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "临时改派小哥答应得很痛快",
+        "same": "寄出去的鲜花依然水灵",
+        "opposite": "两个包裹竟然寄丢了一个"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "提示音响得吓我一跳",
+        "same": "降噪开了还是满耳的轰鸣声",
+        "opposite": "线材柔软收纳起来很省心"
+      }
+    ],
+    "initial": [
+      1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "relation": [
+      1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "corrupted": "+--+-"
+  },
+  {
+    "group": 16,
+    "domain": "快递",
+    "text": [
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "戴上半小时耳廓就被夹疼",
+        "same": "低音轰得我脑袋疼",
+        "opposite": "连接手机的步骤特别简单"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "大屏特写抓住了好多精彩瞬间",
+        "same": "工作人员引导座位很细致",
+        "opposite": "歌手忘词的次数多得尴尬"
+      },
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "字幕错得让人摸不着头脑",
+        "same": "剧情漏洞多得离谱",
+        "opposite": "故事紧凑又充满惊喜"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "客房阿姨把衣服叠得很整齐",
+        "same": "预约的叫醒服务很准时",
+        "opposite": "入住排队足足等了一个小时"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "收集材料的过程意外好玩",
+        "same": "关卡设计每一章都有新意",
+        "opposite": "背包格子少得可怜"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "生鲜送到时冰袋还是冻着的",
+        "same": "快递员冒雨送货很负责",
+        "opposite": "更改派送时间后还是送早了"
+      }
+    ],
+    "initial": [
+      -1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "relation": [
+      -1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "corrupted": "-++--"
+  },
+  {
+    "group": 17,
+    "domain": "酒店",
+    "text": [
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "经典曲目都只唱了几句",
+        "same": "观众席挤得连坐下都困难",
+        "opposite": "歌手的体力好到令人佩服"
+      },
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "方言台词听着真亲切",
+        "same": "导演把节奏拿捏得很好",
+        "opposite": "人物关系交代得一团糟"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "蓝牙配对反复失败",
+        "same": "一开麦游戏声音就变得模糊",
+        "opposite": "高音明亮听起来很通透"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "瞄准时镜头乱飘很难受",
+        "same": "联机总是掉线太扫兴",
+        "opposite": "地图里藏了好多有趣的彩蛋"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "单元总结一看就抓住了重点",
+        "same": "课程安排很适合零基础",
+        "opposite": "录播剪掉了最关键的推导"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "前台帮忙免费升级了房型",
+        "same": "房间隔音好得出乎意料",
+        "opposite": "隔壁说句话都听得一清二楚"
+      }
+    ],
+    "initial": [
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "relation": [
+      1,
+      -1,
+      1,
+      1,
+      -1
+    ],
+    "corrupted": "-+--+"
+  },
+  {
+    "group": 18,
+    "domain": "游戏",
+    "text": [
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "音量调节按键很好找",
+        "same": "这副耳机的隔音很出色",
+        "opposite": "追剧时声音总比画面慢"
+      },
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "武打动作看着特别利落",
+        "same": "结尾的反转太精彩了",
+        "opposite": "特效粗糙得让人出戏"
+      },
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "作业交了两周还没批改",
+        "same": "练习题和课程内容完全脱节",
+        "opposite": "配套讲义整理得非常用心"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "吃到一半菜里发现了头发",
+        "same": "桌面黏糊糊的真倒胃口",
+        "opposite": "鱼肉细嫩还带着鲜甜"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "前排灯牌把视线遮得严严实实",
+        "same": "舞台被前面的柱子挡住了",
+        "opposite": "舞台延伸到看台前太棒了"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "场景换个颜色就当新地图",
+        "same": "新出的角色强得破坏平衡",
+        "opposite": "剧情分支让我很想再玩一次"
+      }
+    ],
+    "initial": [
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "relation": [
+      -1,
+      1,
+      1,
+      1,
+      -1
+    ],
+    "corrupted": "++-+-"
+  },
+  {
+    "group": 19,
+    "domain": "电影",
+    "text": [
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "坐在后排也能看清大屏",
+        "same": "鼓手独奏精彩得让人叫绝",
+        "opposite": "散场时出口堵得水泄不通"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "凉菜咸得让人直喝水",
+        "same": "清蒸鱼有股刺鼻的腥味",
+        "opposite": "窗边的座位坐着很惬意"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "老师的语速听着刚刚好",
+        "same": "跟着实操真的学会了",
+        "opposite": "课后资料链接全都失效"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "耳塞的硅胶味刺鼻",
+        "same": "耳罩不到一个月就开始掉皮",
+        "opposite": "听弦乐的细节很丰富"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "物流进度更新得很及时",
+        "same": "预约取件分秒不差",
+        "opposite": "物流卡在中转站整整一周"
+      },
+      {
+        "domain": "电影",
+        "first_pol": -1,
+        "first": "色调灰暗得看着费劲",
+        "same": "感情戏拍得像流水账",
+        "opposite": "镜头切换流畅得很"
+      }
+    ],
+    "initial": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "relation": [
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "corrupted": "-++-+"
+  },
+  {
+    "group": 20,
+    "domain": "演唱会",
+    "text": [
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "床垫软硬适中睡得很香",
+        "same": "夜里安安静静一觉到天亮",
+        "opposite": "连住几天都没人来打扫"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "面条煮得都成糊了",
+        "same": "店里油烟味呛得人直咳嗽",
+        "opposite": "甜品酸甜平衡得很好"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": 1,
+        "first": "打游戏能准确听出脚步方位",
+        "same": "通透模式过马路很实用",
+        "opposite": "续航比宣传的短了一大半"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "加急件比预计还早到了半天",
+        "same": "包裹完好连边角都很平整",
+        "opposite": "寄件时被多收了一笔费用"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "课件下载起来很顺畅",
+        "same": "例子贴近生活一听就懂",
+        "opposite": "作业反馈只有一句套话"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": 1,
+        "first": "散场后还沉浸在快乐里",
+        "same": "现场秩序井然进场很顺利",
+        "opposite": "导播总在精彩时刻切走画面"
+      }
+    ],
+    "initial": [
+      -1,
+      -1,
+      -1,
+      1,
+      -1
+    ],
+    "relation": [
+      -1,
+      -1,
+      1,
+      -1,
+      -1
+    ],
+    "corrupted": "+---+"
+  },
+  {
+    "group": 21,
+    "domain": "耳机",
+    "text": [
+      {
+        "domain": "网课",
+        "first_pol": -1,
+        "first": "视频模糊得连公式都看不清",
+        "same": "答疑群里一个老师都找不到",
+        "opposite": "回放可以随时看很方便"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": 1,
+        "first": "泡澡的浴缸又大又舒服",
+        "same": "这间套房的空间真宽敞",
+        "opposite": "这个房价实在对不起设施"
+      },
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "背景音乐听多久都很享受",
+        "same": "宠物的动作可爱极了",
+        "opposite": "服务器维护一拖再拖"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "鸡翅里面居然是冰的",
+        "same": "椅子摇摇晃晃坐着难受",
+        "opposite": "烤肉的火候刚刚好"
+      },
+      {
+        "domain": "快递",
+        "first_pol": 1,
+        "first": "小哥主动帮我把重箱子搬上楼",
+        "same": "寄件运费算得很透明",
+        "opposite": "快递送到隔壁小区去了"
+      },
+      {
+        "domain": "耳机",
+        "first_pol": -1,
+        "first": "轻轻碰一下就误切了歌",
+        "same": "耳机线稍微一动就有电流声",
+        "opposite": "跑步时耳塞戴得很稳"
+      }
+    ],
+    "initial": [
+      1,
+      -1,
+      -1,
+      -1,
+      1
+    ],
+    "relation": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "corrupted": "--+++"
+  },
+  {
+    "group": 22,
+    "domain": "网课",
+    "text": [
+      {
+        "domain": "游戏",
+        "first_pol": -1,
+        "first": "匹配半天都进不了对局",
+        "same": "存档丢了几十小时全白玩",
+        "opposite": "建造玩法让我尽情发挥创意"
+      },
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "客服只会重复让我耐心等待",
+        "same": "我的文件被折得全是褶子",
+        "opposite": "派件时间安排得很合理"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": -1,
+        "first": "明明备注了忌口还是放了香菜",
+        "same": "甜点腻得我只吃了一口",
+        "opposite": "招牌烤鸭外酥里嫩"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "前台弄错了我的预订",
+        "same": "半夜有人刷开了我的房门",
+        "opposite": "房间里的咖啡每天都补足"
+      },
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "笑点密集又毫不尴尬",
+        "same": "悬念一直抓着我的心",
+        "opposite": "配音跟口型差得太远"
+      },
+      {
+        "domain": "网课",
+        "first_pol": 1,
+        "first": "这笔学费花得真值",
+        "same": "每节课的重点都很清晰",
+        "opposite": "考试题目有好几处错误"
+      }
+    ],
+    "initial": [
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "relation": [
+      1,
+      1,
+      -1,
+      1,
+      1
+    ],
+    "corrupted": "+++--"
+  },
+  {
+    "group": 23,
+    "domain": "餐厅",
+    "text": [
+      {
+        "domain": "游戏",
+        "first_pol": 1,
+        "first": "操作手感丝滑流畅",
+        "same": "赛车过弯的反馈相当真实",
+        "opposite": "任务提示总把我带到死路"
+      },
+      {
+        "domain": "快递",
+        "first_pol": -1,
+        "first": "箱子里连张缓冲纸都没有",
+        "same": "约好取件却让我白等一天",
+        "opposite": "纸箱里填的缓冲材料很充足"
+      },
+      {
+        "domain": "电影",
+        "first_pol": 1,
+        "first": "看完还想约朋友再刷一遍",
+        "same": "配乐一响我就入戏了",
+        "opposite": "配乐吵得听不清对白"
+      },
+      {
+        "domain": "演唱会",
+        "first_pol": -1,
+        "first": "演出中途麦克风突然没声",
+        "same": "开场迟到了整整一个小时",
+        "opposite": "这次歌单全是我的心头好"
+      },
+      {
+        "domain": "酒店",
+        "first_pol": -1,
+        "first": "走廊灯坏了黑得吓人",
+        "same": "客房的门锁居然坏了",
+        "opposite": "浴室的热水来得很快"
+      },
+      {
+        "domain": "餐厅",
+        "first_pol": 1,
+        "first": "这碗鸡汤喝着真舒服",
+        "same": "食材新鲜吃得很放心",
+        "opposite": "碗底竟然还有洗洁精味"
+      }
+    ],
+    "initial": [
+      1,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "relation": [
+      -1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "corrupted": "+-+-+"
+  }
+]
