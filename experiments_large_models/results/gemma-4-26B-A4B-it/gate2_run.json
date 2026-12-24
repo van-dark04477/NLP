@@ -1,0 +1,18 @@
+{
+  "forward_seconds": 338.761,
+  "resumed": 0,
+  "count": 512,
+  "max_tokens": 192,
+  "questions_per_minute": 90.683,
+  "start": "2026-12-24T18:33:46+00:00",
+  "end": "2026-12-24T18:39:29+00:00",
+  "resources": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": "616.56",
+    "gpu_initial_mib": 586,
+    "gpu_device_peak_mib": 7614,
+    "process_peak_mib": 14565,
+    "min_free_ram_mib": 2369,
+    "samples": 1677
+  }
+}
