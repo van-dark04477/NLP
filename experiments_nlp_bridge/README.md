@@ -1,10 +1,55 @@
-# 实验 5A ｜ 从中文评论学习标签规则
+# Qwen2.5-1.5B ｜ 中文评论中的规则切换与历史示例
+
+本目录使用冻结的 Base 和 Instruct 权重。可以直接用逐题分数离线复算，无需下载权重。下文用 5A 指原版规则切换任务，用 5B 指本分支的纯历史示例实验。冻结方案中后者沿用“5A 补充”的名称。原研究计划中的 KV Cache 移植尚未实施。
+
+## 实验 5A　甲乙评论与规则切换
 
 [中文结果与判断](reports/05A_结果分析.md) · [主结果图](reports/overview.pdf) · [按正确操作拆分](reports/behavior.pdf) · [预先确定的实验方案](configs/protocol.md) · [补充检查说明](configs/supplement.md)
 
-本目录独立于 `experiments_phase1`。两个模型均为冻结权重的真实推理。原始文本和逐题分数均已保存，可以在没有 GPU 或模型权重的机器上复算分析。未实施 5B。
+## 实验 5B　只给历史示例
 
-## 文件说明
+[实验结果与示例](reports/05B_history.md) · [折线图](reports/history_figures/5B_lines.pdf) · [折线图数据](reports/history_figures/5B_lines.csv) · [推理前方案](configs/history_protocol.md) · [逐题输入](data/history.jsonl) · [汇总](results/history/analysis.json)
+
+单句分类中，给 10 条已标注示例、不加规则说明时，Base 和 Instruct 分别答对 310 和 318 题，各有 320 题。固定字母序列、交换评论时，Base 在 160 对测试中有 150 对能按两套相反的映射分别答对。
+
+[Base 扰动补测](reports/history_figures/base_history_notes.md)包含 4,800 条新增输入，分别固定历史字母或固定评论，比较不同历史长度及扰动比例。[合并图](reports/history_figures/base_history_controls.png) · [三张矢量图](reports/history_figures/base_history_all.pdf) · [逐点统计](reports/history_figures/base_history.csv) · [输入](data/base_sweep.jsonl) · [输出](results/history/base_sweep.jsonl)
+
+### 分组堆叠图
+
+[主图](reports/history.pdf) · [六张图的矢量 PDF](reports/history_figures.pdf) · [作图数据](reports/history_figures/values.csv)
+
+实验图沿用 Phase I 分组堆叠图的设置，见 [样式模块](src/figure_style.py) 和 [绘图脚本](src/history_plot.py)。单图在 `reports/history_figures/` 中，提供 PNG、PDF 和 SVG。每个图中的色块表示对总正确率的贡献。CSV 每个色块一行，同一根柱的总值与区间重复记录，只对 `contribution_pp` 求和。绘图输入文件哈希和软件版本见 [manifest.json](reports/history_figures/manifest.json)。
+
+### 数据与复现
+
+单句任务使用原实验留出的 80 条评论做测试。历史依次保留末尾的 0、1、5、10、20 条。双句任务保留原题并删去整段说明，比较 0、1、5、10 对，另在相同环境重跑原版五对。推理输出按 id 连接，`top` 为全词表中分数最高的首个 token，`ab_mass` 为字母 A 和 B 的概率之和。新增材料在 `data/history_extra.json` 和 `src/history_pairs.py` 中。区间数组依次给出点估计及下、上界。
+
+另外两项探索性分析包括[统一历史标法](configs/history_alignment.md)与 Instruct 对话版的实际续写。前者保留原五对题的评论和目标，成对切换历史标签。后者对单句 1、5、10、20 条及双句 5、10 对各题最多贪心生成 40 个 token，回复见 `results/history/chat_replies.jsonl`。
+
+从本目录用 Python 3.12 复核材料和成绩。依赖见 [requirements-analysis.txt](requirements-analysis.txt)。前两条只需标准库，分析使用 NumPy。图中使用 Matplotlib 自带的 DejaVu Sans，可直接用保存好的结果重画。
+
+```sh
+python -B src/history_design.py
+python -B src/history_audit.py
+python -B src/history_analysis.py
+python -B src/history_alignment_analysis.py
+python -B src/history_chat.py
+python -B src/history_plot.py
+python -B src/history_control_lines.py
+python -B src/base_history_plot.py
+python -B src/history_view.py history.html
+```
+
+要重新推理，在下文说明的 GPU 环境中使用相同的两个检查点。运行会写入 `results/history/`，如要保留原始结果，请在副本运行。若需重新计算所有分数，请使用没有 `scores` 缓存的模型父目录。运行完成后再次执行上方分析和绘图脚本。
+
+```sh
+python -B src/history_run.py --models ../../.icl-runtime/models --batch 24
+python -B src/history_alignment.py --models ../../.icl-runtime/models --batch 16
+python -B src/history_chat.py --models ../../.icl-runtime/models --batch 24
+python -B src/base_history_sweep.py --models ../../.icl-runtime/models --batch 24
+```
+
+## 5A 文件说明
 
 | 文件 | 用途 |
 |---|---|

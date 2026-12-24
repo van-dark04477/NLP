@@ -1,0 +1,123 @@
+panel,category,condition,series,component,contribution_pp,accuracy_pct,lower95_pct,upper95_pct,decisions,material_blocks
+single,1,clean_1,Base,Both correct,44.375,49.375,47.8125,50.9375,320,40
+single,1,clean_1,Base,Forward only,2.812500000000001,49.375,47.8125,50.9375,320,40
+single,1,clean_1,Base,Reverse only,2.1875000000000004,49.375,47.8125,50.9375,320,40
+single,1,clean_1,Instruct,Both correct,35.0,53.75,50.9375,56.56250000000001,320,40
+single,1,clean_1,Instruct,Forward only,14.687500000000004,53.75,50.9375,56.56250000000001,320,40
+single,1,clean_1,Instruct,Reverse only,4.062500000000002,53.75,50.9375,56.56250000000001,320,40
+single,5,clean_5,Base,Both correct,75.0,83.75,79.6875,87.8125,320,40
+single,5,clean_5,Base,Forward only,7.187500000000002,83.75,79.6875,87.8125,320,40
+single,5,clean_5,Base,Reverse only,1.5625,83.75,79.6875,87.8125,320,40
+single,5,clean_5,Instruct,Both correct,83.125,89.375,85.3125,93.125,320,40
+single,5,clean_5,Instruct,Forward only,4.374999999999996,89.375,85.3125,93.125,320,40
+single,5,clean_5,Instruct,Reverse only,1.874999999999999,89.375,85.3125,93.125,320,40
+single,10,clean_10,Base,Both correct,95.625,96.875,94.0625,99.375,320,40
+single,10,clean_10,Base,Forward only,1.2499999999999956,96.875,94.0625,99.375,320,40
+single,10,clean_10,Base,Reverse only,0.0,96.875,94.0625,99.375,320,40
+single,10,clean_10,Instruct,Both correct,98.75,99.375,98.4375,100.0,320,40
+single,10,clean_10,Instruct,Forward only,0.6249999999999978,99.375,98.4375,100.0,320,40
+single,10,clean_10,Instruct,Reverse only,0.0,99.375,98.4375,100.0,320,40
+single,20,clean_20,Base,Both correct,98.75,99.375,98.4375,100.0,320,40
+single,20,clean_20,Base,Forward only,0.0,99.375,98.4375,100.0,320,40
+single,20,clean_20,Base,Reverse only,0.6249999999999978,99.375,98.4375,100.0,320,40
+single,20,clean_20,Instruct,Both correct,98.75,99.0625,97.8125,100.0,320,40
+single,20,clean_20,Instruct,Forward only,0.0,99.0625,97.8125,100.0,320,40
+single,20,clean_20,Instruct,Reverse only,0.3124999999999989,99.0625,97.8125,100.0,320,40
+paired,1,clean_1,Base,Both correct,46.35416666666667,50.0,48.95833333333333,51.041666666666664,384,24
+paired,1,clean_1,Base,Forward only,3.1249999999999973,50.0,48.95833333333333,51.041666666666664,384,24
+paired,1,clean_1,Base,Reverse only,0.5208333333333315,50.0,48.95833333333333,51.041666666666664,384,24
+paired,1,clean_1,Instruct,Both correct,46.35416666666667,52.34375,51.041666666666664,53.645833333333336,384,24
+paired,1,clean_1,Instruct,Forward only,4.427083333333334,52.34375,51.041666666666664,53.645833333333336,384,24
+paired,1,clean_1,Instruct,Reverse only,1.5625,52.34375,51.041666666666664,53.645833333333336,384,24
+paired,5,clean_5,Base,Both correct,29.6875,52.864583333333336,50.260416666666664,55.46875,384,24
+paired,5,clean_5,Base,Forward only,13.28125,52.864583333333336,50.260416666666664,55.46875,384,24
+paired,5,clean_5,Base,Reverse only,9.895833333333334,52.864583333333336,50.260416666666664,55.46875,384,24
+paired,5,clean_5,Instruct,Both correct,22.395833333333336,51.041666666666664,48.4375,53.645833333333336,384,24
+paired,5,clean_5,Instruct,Forward only,15.625,51.041666666666664,48.4375,53.645833333333336,384,24
+paired,5,clean_5,Instruct,Reverse only,13.020833333333332,51.041666666666664,48.4375,53.645833333333336,384,24
+paired,10,clean_10,Base,Both correct,26.041666666666668,49.21875,46.35416666666667,52.083333333333336,384,24
+paired,10,clean_10,Base,Forward only,14.062499999999996,49.21875,46.35416666666667,52.083333333333336,384,24
+paired,10,clean_10,Base,Reverse only,9.114583333333332,49.21875,46.35416666666667,52.083333333333336,384,24
+paired,10,clean_10,Instruct,Both correct,24.479166666666664,50.520833333333336,47.91666666666667,53.125,384,24
+paired,10,clean_10,Instruct,Forward only,14.84375,50.520833333333336,47.91666666666667,53.125,384,24
+paired,10,clean_10,Instruct,Reverse only,11.197916666666668,50.520833333333336,47.91666666666667,53.125,384,24
+fixed_letters,1,clean_1,Base,Both correct,1.875,49.375,47.8125,50.9375,320,40
+fixed_letters,1,clean_1,Base,Forward only,24.0625,49.375,47.8125,50.9375,320,40
+fixed_letters,1,clean_1,Base,Reverse only,23.4375,49.375,47.8125,50.9375,320,40
+fixed_letters,1,clean_1,Instruct,Both correct,19.375,53.75,50.9375,56.56250000000001,320,40
+fixed_letters,1,clean_1,Instruct,Forward only,22.500000000000004,53.75,50.9375,56.56250000000001,320,40
+fixed_letters,1,clean_1,Instruct,Reverse only,11.875,53.75,50.9375,56.56250000000001,320,40
+fixed_letters,5,clean_5,Base,Both correct,67.5,83.75,79.6875,87.8125,320,40
+fixed_letters,5,clean_5,Base,Forward only,10.9375,83.75,79.6875,87.8125,320,40
+fixed_letters,5,clean_5,Base,Reverse only,5.312499999999998,83.75,79.6875,87.8125,320,40
+fixed_letters,5,clean_5,Instruct,Both correct,78.75,89.375,85.3125,93.125,320,40
+fixed_letters,5,clean_5,Instruct,Forward only,6.562499999999999,89.375,85.3125,93.125,320,40
+fixed_letters,5,clean_5,Instruct,Reverse only,4.062500000000002,89.375,85.3125,93.125,320,40
+fixed_letters,10,clean_10,Base,Both correct,93.75,96.875,94.0625,99.375,320,40
+fixed_letters,10,clean_10,Base,Forward only,2.187499999999998,96.875,94.0625,99.375,320,40
+fixed_letters,10,clean_10,Base,Reverse only,0.9375000000000022,96.875,94.0625,99.375,320,40
+fixed_letters,10,clean_10,Instruct,Both correct,98.75,99.375,98.4375,100.0,320,40
+fixed_letters,10,clean_10,Instruct,Forward only,0.6249999999999978,99.375,98.4375,100.0,320,40
+fixed_letters,10,clean_10,Instruct,Reverse only,0.0,99.375,98.4375,100.0,320,40
+fixed_letters,20,clean_20,Base,Both correct,98.75,99.375,98.4375,100.0,320,40
+fixed_letters,20,clean_20,Base,Forward only,0.0,99.375,98.4375,100.0,320,40
+fixed_letters,20,clean_20,Base,Reverse only,0.6249999999999978,99.375,98.4375,100.0,320,40
+fixed_letters,20,clean_20,Instruct,Both correct,98.125,99.0625,97.8125,100.0,320,40
+fixed_letters,20,clean_20,Instruct,Forward only,0.31250000000000444,99.0625,97.8125,100.0,320,40
+fixed_letters,20,clean_20,Instruct,Reverse only,0.6250000000000033,99.0625,97.8125,100.0,320,40
+label_noise,None,clean_10,Base,Both correct,95.625,96.875,94.0625,99.375,320,40
+label_noise,None,clean_10,Base,Forward only,1.2499999999999956,96.875,94.0625,99.375,320,40
+label_noise,None,clean_10,Base,Reverse only,0.0,96.875,94.0625,99.375,320,40
+label_noise,None,clean_10,Instruct,Both correct,98.75,99.375,98.4375,100.0,320,40
+label_noise,None,clean_10,Instruct,Forward only,0.6249999999999978,99.375,98.4375,100.0,320,40
+label_noise,None,clean_10,Instruct,Reverse only,0.0,99.375,98.4375,100.0,320,40
+label_noise,Last only,last_wrong_10,Base,Both correct,90.625,94.0625,91.25,96.875,320,40
+label_noise,Last only,last_wrong_10,Base,Forward only,1.874999999999999,94.0625,91.25,96.875,320,40
+label_noise,Last only,last_wrong_10,Base,Reverse only,1.5625,94.0625,91.25,96.875,320,40
+label_noise,Last only,last_wrong_10,Instruct,Both correct,96.25,97.1875,95.0,99.0625,320,40
+label_noise,Last only,last_wrong_10,Instruct,Forward only,0.3124999999999989,97.1875,95.0,99.0625,320,40
+label_noise,Last only,last_wrong_10,Instruct,Reverse only,0.6249999999999978,97.1875,95.0,99.0625,320,40
+label_noise,Four earlier,mixed4_10,Base,Both correct,46.875,59.68750000000001,54.0625,65.3125,320,40
+label_noise,Four earlier,mixed4_10,Base,Forward only,11.562499999999998,59.68750000000001,54.0625,65.3125,320,40
+label_noise,Four earlier,mixed4_10,Base,Reverse only,1.250000000000001,59.68750000000001,54.0625,65.3125,320,40
+label_noise,Four earlier,mixed4_10,Instruct,Both correct,53.75,62.18749999999999,55.93749999999999,68.125,320,40
+label_noise,Four earlier,mixed4_10,Instruct,Forward only,5.625000000000002,62.18749999999999,55.93749999999999,68.125,320,40
+label_noise,Four earlier,mixed4_10,Instruct,Reverse only,2.812500000000001,62.18749999999999,55.93749999999999,68.125,320,40
+label_noise,Six earlier,mixed6_10,Base,Both correct,20.0,32.1875,26.25,38.4375,320,40
+label_noise,Six earlier,mixed6_10,Base,Forward only,10.0,32.1875,26.25,38.4375,320,40
+label_noise,Six earlier,mixed6_10,Base,Reverse only,2.187499999999999,32.1875,26.25,38.4375,320,40
+label_noise,Six earlier,mixed6_10,Instruct,Both correct,20.0,30.0,24.0625,36.25,320,40
+label_noise,Six earlier,mixed6_10,Instruct,Forward only,6.875000000000001,30.0,24.0625,36.25,320,40
+label_noise,Six earlier,mixed6_10,Instruct,Reverse only,3.125,30.0,24.0625,36.25,320,40
+alignment,Random forward,original_positive,Base,Keep label,19.791666666666668,56.25,51.5625,60.416666666666664,192,24
+alignment,Random forward,original_positive,Base,Switch label,36.458333333333336,56.25,51.5625,60.416666666666664,192,24
+alignment,Random forward,original_positive,Instruct,Keep label,15.104166666666666,53.645833333333336,50.520833333333336,56.25,192,24
+alignment,Random forward,original_positive,Instruct,Switch label,38.541666666666664,53.645833333333336,50.520833333333336,56.25,192,24
+alignment,Shared forward,aligned_positive,Base,Keep label,36.458333333333336,80.72916666666666,73.95833333333334,86.97916666666666,192,24
+alignment,Shared forward,aligned_positive,Base,Switch label,44.270833333333336,80.72916666666666,73.95833333333334,86.97916666666666,192,24
+alignment,Shared forward,aligned_positive,Instruct,Keep label,33.854166666666664,81.77083333333334,75.0,88.02083333333334,192,24
+alignment,Shared forward,aligned_positive,Instruct,Switch label,47.916666666666664,81.77083333333334,75.0,88.02083333333334,192,24
+alignment,Random reverse,original_negative,Base,Keep label,15.625,49.47916666666667,46.35416666666667,52.604166666666664,192,24
+alignment,Random reverse,original_negative,Base,Switch label,33.854166666666664,49.47916666666667,46.35416666666667,52.604166666666664,192,24
+alignment,Random reverse,original_negative,Instruct,Keep label,12.5,48.4375,44.27083333333333,52.083333333333336,192,24
+alignment,Random reverse,original_negative,Instruct,Switch label,35.9375,48.4375,44.27083333333333,52.083333333333336,192,24
+alignment,Shared reverse,aligned_negative,Base,Keep label,19.791666666666668,55.208333333333336,51.041666666666664,59.375,192,24
+alignment,Shared reverse,aligned_negative,Base,Switch label,35.416666666666664,55.208333333333336,51.041666666666664,59.375,192,24
+alignment,Shared reverse,aligned_negative,Instruct,Keep label,14.0625,51.041666666666664,47.39583333333333,54.6875,192,24
+alignment,Shared reverse,aligned_negative,Instruct,Switch label,36.979166666666664,51.041666666666664,47.39583333333333,54.6875,192,24
+chat,1,clean_1,A/B,Forward,22.5,49.6875,47.8125,51.5625,320,40
+chat,1,clean_1,A/B,Reverse,27.1875,49.6875,47.8125,51.5625,320,40
+chat,1,clean_1,Reply,Forward,17.5,32.5,28.4375,36.5625,320,40
+chat,1,clean_1,Reply,Reverse,15.0,32.5,28.4375,36.5625,320,40
+chat,5,clean_5,A/B,Forward,42.8125,79.375,75.625,82.8125,320,40
+chat,5,clean_5,A/B,Reverse,36.5625,79.375,75.625,82.8125,320,40
+chat,5,clean_5,Reply,Forward,38.125,77.5,72.1875,82.5,320,40
+chat,5,clean_5,Reply,Reverse,39.375,77.5,72.1875,82.5,320,40
+chat,10,clean_10,A/B,Forward,47.1875,87.5,84.0625,90.9375,320,40
+chat,10,clean_10,A/B,Reverse,40.3125,87.5,84.0625,90.9375,320,40
+chat,10,clean_10,Reply,Forward,41.5625,81.5625,76.25,86.5625,320,40
+chat,10,clean_10,Reply,Reverse,40.0,81.5625,76.25,86.5625,320,40
+chat,20,clean_20,A/B,Forward,46.875,86.25,82.5,89.6875,320,40
+chat,20,clean_20,A/B,Reverse,39.375,86.25,82.5,89.6875,320,40
+chat,20,clean_20,Reply,Forward,44.6875,88.75,84.6875,92.5,320,40
+chat,20,clean_20,Reply,Reverse,44.0625,88.75,84.6875,92.5,320,40

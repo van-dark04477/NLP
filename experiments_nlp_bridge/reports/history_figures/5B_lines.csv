@@ -1,0 +1,65 @@
+control,condition,model,measure,unit,estimate,lower95,upper95,decisions,matched_pairs,blocks
+fixed,clean_1,Base,Accuracy,%,49.375,47.8125,50.9375,320,160,40
+fixed,clean_1,Base,Both correct,%,1.875,0.0,3.75,320,160,40
+fixed,clean_1,Base,Forward only,pp,24.0625,22.8125,25.3125,320,160,40
+fixed,clean_1,Base,Reverse only,pp,23.4375,21.875,25.0,320,160,40
+fixed,clean_5,Base,Accuracy,%,83.75,79.6875,87.8125,320,160,40
+fixed,clean_5,Base,Both correct,%,67.5,59.375,75.625,320,160,40
+fixed,clean_5,Base,Forward only,pp,10.9375,8.4375,13.4375,320,160,40
+fixed,clean_5,Base,Reverse only,pp,5.3125,3.125,7.5,320,160,40
+fixed,clean_10,Base,Accuracy,%,96.875,94.0625,99.375,320,160,40
+fixed,clean_10,Base,Both correct,%,93.75,88.125,98.75,320,160,40
+fixed,clean_10,Base,Forward only,pp,2.1875,0.625,4.0625,320,160,40
+fixed,clean_10,Base,Reverse only,pp,0.9375,0.0,1.875,320,160,40
+fixed,clean_20,Base,Accuracy,%,99.375,98.4375,100.0,320,160,40
+fixed,clean_20,Base,Both correct,%,98.75,96.875,100.0,320,160,40
+fixed,clean_20,Base,Forward only,pp,0.0,0.0,0.0,320,160,40
+fixed,clean_20,Base,Reverse only,pp,0.625,0.0,1.5625,320,160,40
+fixed,clean_1,Instruct,Accuracy,%,53.75,50.9375,56.56250000000001,320,160,40
+fixed,clean_1,Instruct,Both correct,%,19.375,14.374999999999998,23.75,320,160,40
+fixed,clean_1,Instruct,Forward only,pp,22.5,20.0,25.0,320,160,40
+fixed,clean_1,Instruct,Reverse only,pp,11.875,9.375,14.374999999999998,320,160,40
+fixed,clean_5,Instruct,Accuracy,%,89.375,85.3125,93.125,320,160,40
+fixed,clean_5,Instruct,Both correct,%,78.75,70.625,86.25,320,160,40
+fixed,clean_5,Instruct,Forward only,pp,6.5625,4.0625,9.0625,320,160,40
+fixed,clean_5,Instruct,Reverse only,pp,4.0625,2.1875,5.9375,320,160,40
+fixed,clean_10,Instruct,Accuracy,%,99.375,98.4375,100.0,320,160,40
+fixed,clean_10,Instruct,Both correct,%,98.75,96.875,100.0,320,160,40
+fixed,clean_10,Instruct,Forward only,pp,0.625,0.0,1.5625,320,160,40
+fixed,clean_10,Instruct,Reverse only,pp,0.0,0.0,0.0,320,160,40
+fixed,clean_20,Instruct,Accuracy,%,99.0625,97.8125,100.0,320,160,40
+fixed,clean_20,Instruct,Both correct,%,98.125,95.625,100.0,320,160,40
+fixed,clean_20,Instruct,Forward only,pp,0.3125,0.0,0.9375,320,160,40
+fixed,clean_20,Instruct,Reverse only,pp,0.625,0.0,1.5625,320,160,40
+noise,clean_10,Base,Accuracy,%,96.875,94.0625,99.375,320,160,40
+noise,clean_10,Base,Both correct,%,95.625,91.875,98.75,320,160,40
+noise,clean_10,Base,Forward only,pp,1.25,0.3125,2.1875,320,160,40
+noise,clean_10,Base,Reverse only,pp,0.0,0.0,0.0,320,160,40
+noise,last_wrong_10,Base,Accuracy,%,94.0625,91.25,96.875,320,160,40
+noise,last_wrong_10,Base,Both correct,%,90.625,86.25,95.0,320,160,40
+noise,last_wrong_10,Base,Forward only,pp,1.875,0.625,3.125,320,160,40
+noise,last_wrong_10,Base,Reverse only,pp,1.5625,0.625,2.8125,320,160,40
+noise,mixed4_10,Base,Accuracy,%,59.68750000000001,54.0625,65.3125,320,160,40
+noise,mixed4_10,Base,Both correct,%,46.875,40.625,53.125,320,160,40
+noise,mixed4_10,Base,Forward only,pp,11.5625,9.0625,14.0625,320,160,40
+noise,mixed4_10,Base,Reverse only,pp,1.25,0.3125,2.1875,320,160,40
+noise,mixed6_10,Base,Accuracy,%,32.1875,26.25,38.4375,320,160,40
+noise,mixed6_10,Base,Both correct,%,20.0,13.125,27.500000000000004,320,160,40
+noise,mixed6_10,Base,Forward only,pp,10.0,7.187499999999999,12.812499999999998,320,160,40
+noise,mixed6_10,Base,Reverse only,pp,2.1875,0.9375,3.4375000000000004,320,160,40
+noise,clean_10,Instruct,Accuracy,%,99.375,98.4375,100.0,320,160,40
+noise,clean_10,Instruct,Both correct,%,98.75,96.875,100.0,320,160,40
+noise,clean_10,Instruct,Forward only,pp,0.625,0.0,1.5625,320,160,40
+noise,clean_10,Instruct,Reverse only,pp,0.0,0.0,0.0,320,160,40
+noise,last_wrong_10,Instruct,Accuracy,%,97.1875,95.0,99.0625,320,160,40
+noise,last_wrong_10,Instruct,Both correct,%,96.25,93.75,98.75,320,160,40
+noise,last_wrong_10,Instruct,Forward only,pp,0.3125,0.0,0.9375,320,160,40
+noise,last_wrong_10,Instruct,Reverse only,pp,0.625,0.0,1.5625,320,160,40
+noise,mixed4_10,Instruct,Accuracy,%,62.18749999999999,55.93749999999999,68.125,320,160,40
+noise,mixed4_10,Instruct,Both correct,%,53.75,46.875,60.62499999999999,320,160,40
+noise,mixed4_10,Instruct,Forward only,pp,5.625,3.125,8.125,320,160,40
+noise,mixed4_10,Instruct,Reverse only,pp,2.8125,1.5625,4.375,320,160,40
+noise,mixed6_10,Instruct,Accuracy,%,30.0,24.0625,36.25,320,160,40
+noise,mixed6_10,Instruct,Both correct,%,20.0,13.750000000000002,26.25,320,160,40
+noise,mixed6_10,Instruct,Forward only,pp,6.875000000000001,4.6875,9.0625,320,160,40
+noise,mixed6_10,Instruct,Reverse only,pp,3.125,1.875,4.6875,320,160,40

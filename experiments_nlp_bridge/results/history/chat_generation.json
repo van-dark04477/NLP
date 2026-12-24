@@ -1,0 +1,38 @@
+{
+  "single_1": {
+    "n": 320,
+    "parsed": 196,
+    "correct": 104,
+    "truncated": 16
+  },
+  "single_5": {
+    "n": 320,
+    "parsed": 265,
+    "correct": 248,
+    "truncated": 5
+  },
+  "single_10": {
+    "n": 320,
+    "parsed": 283,
+    "correct": 261,
+    "truncated": 2
+  },
+  "single_20": {
+    "n": 320,
+    "parsed": 298,
+    "correct": 284,
+    "truncated": 6
+  },
+  "pair_5": {
+    "n": 384,
+    "parsed": 354,
+    "correct": 183,
+    "truncated": 10
+  },
+  "pair_10": {
+    "n": 384,
+    "parsed": 373,
+    "correct": 181,
+    "truncated": 21
+  }
+}

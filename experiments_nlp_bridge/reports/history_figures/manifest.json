@@ -1,0 +1,42 @@
+{
+  "python": "3.12.10",
+  "matplotlib": "3.11.0",
+  "numpy": "2.4.3",
+  "dpi": 384,
+  "panel_pixels": [
+    1872,
+    1557
+  ],
+  "order": [
+    "single",
+    "paired",
+    "fixed_letters",
+    "label_noise",
+    "alignment",
+    "chat"
+  ],
+  "source_sha256": {
+    "data/history.jsonl": "f7de0b0dbea522eefddd73d97480ca5db4cf8445611ac874c46770268950d79a",
+    "data/history_alignment.jsonl": "364ca0e5bf42bf510c7017a5881cd8b32199329a5919f06e1894e09f989daf25",
+    "results/history/alignment.json": "2633158c171a782099250df64c8925bf217517d0400b188ad56ee5a8b88f6e43",
+    "results/history/analysis.json": "3a70f4a86abac3c86687138a2077db62943ed5006106bfee845ad461a676fab7",
+    "results/history/base.jsonl": "fefff83c6f8db3d3cdcf304fa0bed22bf64b0ff00adef651446864d7a288260c",
+    "results/history/base_aligned.jsonl": "04c9669ebeb2d8b01738ac7ff95fffd9b2692d2ac46b22e69129d1e864d96ffc",
+    "results/history/base_aligned_run.json": "1eba9d6f5344ee815744c094503c6ade22ce20465c3e224288c7a452bf419bce",
+    "results/history/chat_generation.json": "16b07bbb0cf35336f118c0ec4b0d4574d497b630cd9739604c86e7092471bd87",
+    "results/history/chat_replies.jsonl": "b4149654b51cc7de3271643b1a527bf23a461bf218856d81f5376b0358228712",
+    "results/history/chat_replies_run.json": "3c3c3afc8ef8660d312bba78809fa7ad335ffacdd464a00dc923ee7b3da6a2fe",
+    "results/history/instruct.jsonl": "f02d8bbe194c3c79cc63374e106e2f45f5d4a8f66aa16c58f0e091f73038faee",
+    "results/history/instruct_aligned.jsonl": "ab7fb41cf2f706ee050cdd29788acc0af6543f9c739422494092e88b597bf182",
+    "results/history/instruct_aligned_run.json": "37b8177da9e2e080d42104db51dfb2a055b3b6d04e6631247d43b4bd08f17b8e",
+    "results/history/instruct_chat.jsonl": "e2f857a5009efb9e8a607f5d86f9790f182394d6ea7e37a3c314acb8bd4801a3",
+    "src/figure_style.py": "7a32109930eaf547bfe4ae288e69cb3d901ba1dcacf33ea213577e50d9c07638",
+    "src/history_analysis.py": "04234c4f869cbbd7a2458e896fbc04b6208a08b190bf98a0aa87b471ac8eb94a",
+    "src/history_chat.py": "3b9c234402588326fa58ad2b0ec5b68bfa76566fcc250df828b1f39ff21a0b2e",
+    "src/history_plot.py": "5825ced81fa9c8d50fd0b9e752bdf134bb6d002f783c217b06773f08dcb52a73"
+  },
+  "intervals": "Total accuracy, 95% percentile bootstrap stratified by domain, resampling material blocks.",
+  "draws": 10000,
+  "seed": 251205,
+  "parts": "Add contribution_pp once per component. Total and intervals repeat per bar."
+}

@@ -1,0 +1,13 @@
+{
+  "dataset_sha256": "f7de0b0dbea522eefddd73d97480ca5db4cf8445611ac874c46770268950d79a",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "pytorch": "2.7.1+cu128",
+  "transformers": "4.57.3",
+  "batch": 24,
+  "n": 2048,
+  "max_new_tokens": 40,
+  "do_sample": false,
+  "penalty": 1.0,
+  "code_sha256": "3b9c234402588326fa58ad2b0ec5b68bfa76566fcc250df828b1f39ff21a0b2e",
+  "output_sha256": "b4149654b51cc7de3271643b1a527bf23a461bf218856d81f5376b0358228712"
+}

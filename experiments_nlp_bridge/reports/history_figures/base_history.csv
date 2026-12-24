@@ -1,0 +1,60 @@
+﻿model,control,series,history,changed_positions,scoring,estimate_pct,lower95_pct,upper95_pct,numerator,denominator,unit,blocks,source
+Qwen2.5-1.5B Base,fixed_letters,0,1,0,original mapping,49.375,47.8125,50.9375,158,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_letters,0,5,0,original mapping,83.75,79.6875,87.8125,268,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_letters,0,10,0,original mapping,96.875,94.0625,99.375,310,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_letters,0,20,0,original mapping,99.375,98.4375,100.0,318,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_letters,100,1,1,original mapping,50.625,49.0625,52.1875,162,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_letters,100,5,5,original mapping,16.25,12.1875,20.3125,52,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_letters,100,10,10,original mapping,3.125,0.625,5.9375,10,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_letters,100,20,20,original mapping,0.625,0.0,1.5625,2,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_letters,20,5,1,original mapping,77.8125,73.125,82.5,249,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_letters,20,10,2,original mapping,88.125,83.4375,92.5,282,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_letters,20,20,4,original mapping,93.125,89.6875,96.25,298,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_letters,40,5,2,original mapping,62.5,57.8125,67.1875,200,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_letters,40,10,4,original mapping,64.375,58.4375,70.625,206,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_letters,40,20,8,original mapping,70.3125,65.3125,75.625,225,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_letters,60,5,3,original mapping,46.5625,43.4375,49.6875,149,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_letters,60,10,6,original mapping,29.375,24.0625,34.6875,94,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_letters,60,20,12,original mapping,30.0,24.6875,35.3125,96,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_reviews,0,1,0,original mapping,49.375,47.8125,50.9375,158,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_reviews,0,5,0,original mapping,83.75,79.6875,87.8125,268,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_reviews,0,10,0,original mapping,96.875,94.0625,99.375,310,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_reviews,0,20,0,original mapping,99.375,98.4375,100.0,318,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_reviews,100,1,1,original mapping,50.625,49.0625,52.1875,162,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_reviews,100,5,5,original mapping,16.25,12.1875,20.3125,52,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_reviews,100,10,10,original mapping,3.125,0.625,5.9375,10,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_reviews,100,20,20,original mapping,0.625,0.0,1.5625,2,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_reviews,40,5,2,original mapping,56.5625,51.25,61.875,181,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_reviews,40,10,4,original mapping,59.6875,54.0625,65.3125,191,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_reviews,40,20,8,original mapping,73.75,70.0,77.5,236,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_reviews,60,5,3,original mapping,43.4375,39.0625,47.8125,139,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_reviews,60,10,6,original mapping,32.1875,26.25,38.4375,103,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_reviews,60,20,12,original mapping,30.0,23.75,36.5625,96,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_reviews,last,1,1,original mapping,50.625,49.0625,52.1875,162,320,decisions,40,regraded opposite prompts
+Qwen2.5-1.5B Base,fixed_reviews,last,5,1,original mapping,69.6875,64.6875,74.6875,223,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,fixed_reviews,last,10,1,original mapping,94.0625,91.25,96.875,301,320,decisions,40,original
+Qwen2.5-1.5B Base,fixed_reviews,last,20,1,original mapping,99.0625,97.8125,100.0,317,320,decisions,40,base_sweep
+Qwen2.5-1.5B Base,paired,both,1,,own mapping,1.875,0.0,3.75,3,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,both,5,,own mapping,67.5,59.375,75.625,108,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,both,10,,own mapping,93.75,88.125,98.75,150,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,both,20,,own mapping,98.75,96.875,100.0,158,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,forward,1,,own mapping,50.0,46.875,53.125,80,160,decisions,40,original
+Qwen2.5-1.5B Base,paired,forward,5,,own mapping,89.375,85.0,93.75,143,160,decisions,40,original
+Qwen2.5-1.5B Base,paired,forward,10,,own mapping,98.125,96.25,100.0,157,160,decisions,40,original
+Qwen2.5-1.5B Base,paired,forward,20,,own mapping,98.75,96.875,100.0,158,160,decisions,40,original
+Qwen2.5-1.5B Base,paired,forward_only,1,,own mapping,48.125,45.625,50.625,77,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,forward_only,5,,own mapping,21.875,16.875,26.875,35,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,forward_only,10,,own mapping,4.375,1.25,8.125,7,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,forward_only,20,,own mapping,0.0,0.0,0.0,0,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,neither,1,,own mapping,3.125,1.25,5.625,5,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,neither,5,,own mapping,0.0,0.0,0.0,0,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,neither,10,,own mapping,0.0,0.0,0.0,0,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,neither,20,,own mapping,0.0,0.0,0.0,0,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,reverse,1,,own mapping,48.75,46.875,50.625,78,160,decisions,40,original
+Qwen2.5-1.5B Base,paired,reverse,5,,own mapping,78.125,73.125,83.125,125,160,decisions,40,original
+Qwen2.5-1.5B Base,paired,reverse,10,,own mapping,95.625,91.875,98.75,153,160,decisions,40,original
+Qwen2.5-1.5B Base,paired,reverse,20,,own mapping,100.0,100.0,100.0,160,160,decisions,40,original
+Qwen2.5-1.5B Base,paired,reverse_only,1,,own mapping,46.875,43.75,50.0,75,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,reverse_only,5,,own mapping,10.625,6.25,15.0,17,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,reverse_only,10,,own mapping,1.875,0.0,3.75,3,160,pairs,40,original
+Qwen2.5-1.5B Base,paired,reverse_only,20,,own mapping,1.25,0.0,3.125,2,160,pairs,40,original

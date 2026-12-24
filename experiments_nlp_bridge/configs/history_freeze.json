@@ -1,0 +1,34 @@
+{
+  "seed": 251205,
+  "rows": 4480,
+  "unique": 3952,
+  "counts": {
+    "single/clean/0": 320,
+    "single/clean/1": 320,
+    "single/clean/5": 320,
+    "single/clean/10": 320,
+    "single/clean/20": 320,
+    "single/mixed4/10": 320,
+    "single/mixed6/10": 320,
+    "single/last_wrong/10": 320,
+    "pair/clean/0": 384,
+    "pair/clean/1": 384,
+    "pair/clean/5": 384,
+    "pair/clean/10": 384,
+    "pair/preface/5": 384
+  },
+  "sha256": {
+    "data/history.jsonl": "f7de0b0dbea522eefddd73d97480ca5db4cf8445611ac874c46770268950d79a",
+    "data/groups.json": "7af985b608ffef047e713bd34334130f4c7c29f628ac68b795bcaacdb6ccc5a8",
+    "data/eval.jsonl": "a8e449b5ae98b83d5fbdc37a7deb099d2cfe773c0c6b2a9c8410080b5aef7b18",
+    "data/reviews.json": "80e268bca54af18af19bb13ec890223c607858960b274cf68476e3a6f6ef113f",
+    "data/history_extra.json": "51284601b2b01347b9296b83e635fa7b29a4f6f0b1b1fb2071e0440a9d27f0ef",
+    "src/history_design.py": "29b9ec7a2c32428295ec6f785ef15dea8174c31f5debc0c82b6f741fc3153e5c",
+    "src/history_pairs.py": "3ff60a6796214fa6647d5ae87260d01a4f4b400f059bf87fd14a3ea79120410d",
+    "src/history_run.py": "440af213e100c9ded1d87ada74105584018ddbfa05fd564cb4082882d3e6f83c",
+    "src/run.py": "b8fd53f109bbfec5730584c83b946e48452da2c02bb5bc1d4258e166f7aee332",
+    "configs/history_protocol.md": "6cd7c51c497b0f99f8e6a70dc8f3ad5704a70f0e10c905b3cf6b98c87a24ccf0",
+    "configs/base_model.json": "5b47c32a23bcd76408428c8d688a620402c7920895912582e260182fc8c97a0a",
+    "configs/instruct_model.json": "901d5fd873d8319d8e128140a400f1b1c8b70a34cc6dc3efaf25bd24d2e82d19"
+  }
+}
