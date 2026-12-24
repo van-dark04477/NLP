@@ -1,0 +1,31 @@
+{
+  "model_key": "Qwen3-1.7B",
+  "stage": "dev",
+  "score_sha256": "69b6cbd6b6441c58563964460b07359169b1f7e975c1fa082738ae40ce56bcc0",
+  "by_task": {
+    "gate1": {
+      "correct": 46,
+      "total": 64,
+      "acc": 0.71875,
+      "ties": 0,
+      "pred_A_rate": 0.5,
+      "mean_abs_g": 9.19921875
+    },
+    "gate2": {
+      "correct": 68,
+      "total": 128,
+      "acc": 0.53125,
+      "ties": 1,
+      "pred_A_rate": 0.4140625,
+      "mean_abs_g": 3.4267578125
+    },
+    "dev_stage3": {
+      "correct": 15,
+      "total": 16,
+      "acc": 0.9375,
+      "ties": 0,
+      "pred_A_rate": 0.5625,
+      "mean_abs_g": 9.5625
+    }
+  }
+}

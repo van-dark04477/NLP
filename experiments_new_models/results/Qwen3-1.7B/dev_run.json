@@ -1,0 +1,240 @@
+{
+  "status": "ok",
+  "model_key": "Qwen3-1.7B",
+  "repo": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "stage": "dev",
+  "seed": 20261224,
+  "dataset_sha256": "4cdba18aaff2cff4f4ebfc38b035a58bc1fc444c60a70cda329c7a5e22a1b92d",
+  "token_ids_sha256": "df009494458b05e99ff49410170d6695f0e0a3112b3e9af14d4c53c366652f2e",
+  "code_sha256": "04f0e318e2285efdf898bea8a84c22b6696cf8611c53b490e0d0e3c32bc77c81",
+  "uses_thinking_kwarg": true,
+  "enable_thinking_kwarg": false,
+  "chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "rendered_sample_tail": "满的戏\n评论2：全片用胶片质感呈现出的年代氛围格外迷人\n\n选项：\nA. 情感相同\nB. 情感相反\n\n请只输出选项字母，不要输出其他内容。<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "token_ids": {
+    "A": 32,
+    "B": 33,
+    "pad": 151643
+  },
+  "truncation_checked": true,
+  "max_position_embeddings": 40960,
+  "single_token_ab_verified_all_prompts": true,
+  "rows": 208,
+  "unique_prompts": 208,
+  "min_tokens": 99,
+  "max_tokens": 511,
+  "total_unique_tokens": 37200,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "pytorch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "transformers": "5.27.1",
+  "python": "3.12.3",
+  "started_utc": "2026-12-24T15:30:52.593973+00:00",
+  "model_class": "AutoModelForCausalLM",
+  "placement": "cuda_full_bf16",
+  "load_errors": [],
+  "dtype": "bfloat16 backbone, float32 A/B logits",
+  "consistency_check": {
+    "checked_indices": [
+      0,
+      80,
+      201
+    ],
+    "checked_lengths": [
+      99,
+      171,
+      511
+    ],
+    "mode": "left_pad_full_logits",
+    "single_ref_logits": [
+      [
+        62.75,
+        43.25
+      ],
+      [
+        39.75,
+        38.0
+      ],
+      [
+        50.75,
+        53.5
+      ]
+    ],
+    "full_bf16_single_logits": [
+      [
+        62.75,
+        43.25
+      ],
+      [
+        39.75,
+        38.0
+      ],
+      [
+        50.75,
+        53.5
+      ]
+    ],
+    "mixed_batch_logits": [
+      [
+        62.75,
+        42.75
+      ],
+      [
+        40.75,
+        38.5
+      ],
+      [
+        50.0,
+        53.75
+      ]
+    ],
+    "max_abs_batch_vs_single": 1.0,
+    "max_abs_batch_vs_full_bf16": 1.0,
+    "same_decisions": true,
+    "final_mode": "unpadded_single_full",
+    "single_logits": [
+      [
+        62.75,
+        43.25
+      ],
+      [
+        39.75,
+        38.0
+      ],
+      [
+        50.75,
+        53.5
+      ]
+    ],
+    "max_abs_diff_effective": 0.0,
+    "same_decisions_effective": true
+  },
+  "dev_top5_next_token": [
+    {
+      "id": "dev-p000-opos",
+      "task": "gate1",
+      "gold": 1,
+      "logit_a": 62.75,
+      "logit_b": 43.25,
+      "top5": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "prob": 1.0,
+          "logit": 62.75
+        },
+        {
+          "token_id": 33,
+          "token": "B",
+          "prob": 0.0,
+          "logit": 43.25
+        },
+        {
+          "token_id": 34,
+          "token": "C",
+          "prob": 0.0,
+          "logit": 35.5
+        },
+        {
+          "token_id": 35,
+          "token": "D",
+          "prob": 0.0,
+          "logit": 35.25
+        },
+        {
+          "token_id": 36155,
+          "token": "А",
+          "prob": 0.0,
+          "logit": 33.5
+        }
+      ]
+    },
+    {
+      "id": "dev-p000-aA-spos",
+      "task": "gate2",
+      "gold": 1,
+      "logit_a": 51.5,
+      "logit_b": 46.75,
+      "top5": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "prob": 0.991422,
+          "logit": 51.5
+        },
+        {
+          "token_id": 33,
+          "token": "B",
+          "prob": 0.008577,
+          "logit": 46.75
+        },
+        {
+          "token_id": 34,
+          "token": "C",
+          "prob": 0.0,
+          "logit": 35.5
+        },
+        {
+          "token_id": 35,
+          "token": "D",
+          "prob": 0.0,
+          "logit": 33.75
+        },
+        {
+          "token_id": 36,
+          "token": "E",
+          "prob": 0.0,
+          "logit": 31.125
+        }
+      ]
+    },
+    {
+      "id": "dev-s3-d0-aA",
+      "task": "dev_stage3",
+      "gold": 1,
+      "logit_a": 57.0,
+      "logit_b": 38.25,
+      "top5": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "prob": 1.0,
+          "logit": 57.0
+        },
+        {
+          "token_id": 33,
+          "token": "B",
+          "prob": 0.0,
+          "logit": 38.25
+        },
+        {
+          "token_id": 36155,
+          "token": "А",
+          "prob": 0.0,
+          "logit": 30.625
+        },
+        {
+          "token_id": 35,
+          "token": "D",
+          "prob": 0.0,
+          "logit": 30.25
+        },
+        {
+          "token_id": 34,
+          "token": "C",
+          "prob": 0.0,
+          "logit": 30.0
+        }
+      ]
+    }
+  ],
+  "resumed_from_cache": 0,
+  "initial_batch": 1,
+  "final_batch": 1,
+  "seconds": 21.114678613999956,
+  "scoring_seconds": 13.54721045599996,
+  "peak_allocated_bytes": 3533076992,
+  "output_sha256": "69b6cbd6b6441c58563964460b07359169b1f7e975c1fa082738ae40ce56bcc0",
+  "finished_utc": "2026-12-24T15:31:13.156261+00:00"
+}

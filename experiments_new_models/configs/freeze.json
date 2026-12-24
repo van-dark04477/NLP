@@ -1,0 +1,59 @@
+{
+  "seed": 2026122499,
+  "total_unique_reviews": 1664,
+  "domains": [
+    "电影",
+    "餐饮",
+    "酒店",
+    "物流",
+    "课程",
+    "游戏",
+    "家电",
+    "出行"
+  ],
+  "splits": {
+    "dev": {
+      "pairs": 32,
+      "reviews": 64,
+      "prompts": 208,
+      "unique_prompts": 208
+    },
+    "gate1": {
+      "pairs": 128,
+      "reviews": 256,
+      "prompts": 256,
+      "unique_prompts": 256
+    },
+    "gate2": {
+      "pairs": 128,
+      "reviews": 256,
+      "prompts": 512,
+      "unique_prompts": 512
+    },
+    "stage3": {
+      "groups": 64,
+      "reviews": 1088,
+      "prompts": 6272,
+      "unique_prompts": 6016,
+      "by_condition": {
+        "unanimous": 512,
+        "conflict": 5120,
+        "masked": 512,
+        "nohist": 128
+      }
+    }
+  },
+  "sha256": {
+    "data/reviews_corpus.json": "c1079eeaa86db6e786454e445078d3516d2938af94a7d90cfaeb3dbbf6fc6834",
+    "data/dev_pairs.json": "f33b46e990a8c2940571252f4bf3ab2393ec1cbfdff84610aa5bd1f7013715a3",
+    "data/gate1_pairs.json": "eea096b2f8526008128c7ff9adb582a014d9c36d3eabc47efd509ad951db2bf1",
+    "data/gate2_pairs.json": "4b77fdd48185f943002aef576be867838c35983e23e6dd5c108becf436c73788",
+    "data/stage3_groups.json": "0b8c9a599faa6620395c8cf93a1cb8b16dd297fb6e019de5422301ced8896bc9",
+    "data/dev.jsonl": "4cdba18aaff2cff4f4ebfc38b035a58bc1fc444c60a70cda329c7a5e22a1b92d",
+    "data/gate1.jsonl": "1af9bdf692d8aae90e46a868263c942995a0ca6732c966322e43a038b7b1167d",
+    "data/gate2.jsonl": "8cb87da8ff493613d8e4533fb691ff286ff4f9307bed55768c3a1c24eaa5edd2",
+    "data/stage3.jsonl": "1f39bfb78b3a770cccaff2ed87ae5f08f724af104650df0ab756c779752938ff",
+    "configs/protocol.md": "34a7c4ac75db8d63b9260ab802a4c0ccc94692501455aa6de7b2efbc302e40c3",
+    "src/design.py": "b0b7d33ac959143b18e1b4ceb40528e5a668c39fd06253964b76733fb8f5396e"
+  }
+}

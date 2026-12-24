@@ -1,0 +1,4290 @@
+[
+  {
+    "group": 0,
+    "domain": "电影",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "电影",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "画面构图极具对称美学随手截屏都是壁纸级别",
+      "text2": "小剧场出身的演员声音爆发力真是无话可说"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "取件师傅自带电子秤当面称重核价收费清清楚楚",
+        "same": "同城冷链生鲜两小时直达冰鲜鱼眼清亮新鲜度满分",
+        "opposite": "从时效包装到售后全面拉胯拉黑名单再也不会用第二次",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "新手引导冗长强制锁死按键点错一步都不让进下一步烦透了",
+        "same": "解谜提示语焉不详逻辑牵强不翻攻略根本猜不到设计师脑洞",
+        "opposite": "通关鸣谢名单滚动时心中满是感动好久没遇到这样的好作品",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "板书字迹潦草如天书站第一排眯着眼都认不出写的是啥",
+        "same": "模拟测试题目和正课内容驴唇不对马嘴白白浪费刷题时间",
+        "opposite": "双语课件对照清晰专业术语顺带着全都记牢了",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "侍应生换骨碟特别勤快全程微笑令人如沐春风",
+        "same": "外卖包装严实汤面分装送到家吃起来还像堂食",
+        "opposite": "点单时说二十分钟上齐结果快一小时才来俩凉菜",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "连一卷备用纸巾都没放上完厕所发现空筒尴尬死了",
+        "same": "半夜两点楼上拖椅子跺脚的声音震得天花板直响",
+        "opposite": "周边安静不临街连睡懒觉到中午都没被吵醒",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 1,
+    "domain": "电影",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "电影",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "化妆极其敷衍演老人只贴了撮一看就假的胡子",
+      "text2": "色调灰蒙蒙脏兮兮整部电影看着压抑又难受"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "扫地机器人避障聪明得很绕着拖鞋和电线走从不乱撞",
+        "same": "安装师傅准时上门自带防尘布施工完还帮把纸箱清理干净",
+        "opposite": "电热毯温控档位虚设开低档冷得没感觉开中档半夜热到出汗",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "课程内容紧跟前沿把今年刚发表的新方法都融进去了",
+        "same": "课后习题配备详尽解析和多种解法对照启发很大",
+        "opposite": "真后悔当初轻信推销报了这课白白搭进钱又浪费大把精力",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "凉拌木耳明显泡发太久吃起来滑腻发酸疑已变质",
+        "same": "酸菜鱼刺多肉散汤底全是劣质调料包的刺鼻味",
+        "opposite": "吃完直接把这家馆子列进了长期回购清单里",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "衣架只给了两根细铁丝洗件厚外套挂上去直接变形",
+        "same": "大堂保安对客人盘问语气生硬像在审讯犯人一样",
+        "opposite": "前台给小朋友送了绘本和小礼物娃高兴得合不拢嘴",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "冷链车全程控温鲜切牛肉收到时冰袋依然硬邦邦的",
+        "same": "新鲜车厘子从产地直发四十八小时到手果柄依然翠绿",
+        "opposite": "网点电话整周都处于占线或关机状态彻底联系不上人",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 2,
+    "domain": "电影",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "电影",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "这部传记片没有神化伟人反而凸显了人性光辉",
+      "text2": "三幕结构工整扎实毫无多余注水的段落"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "地图迷雾视野设计糟糕走过的地方不清晰经常在迷宫里绕晕",
+        "same": "满屏花里胡哨的氪金入口和首充弹窗遮得连游戏画面都看不清",
+        "opposite": "历史题材考据严谨在娱乐之余顺带了解了不少冷门典故",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "机场安检人员动作利落态度温和提前提醒掏出充电宝很周到",
+        "same": "地铁车厢新增无线充电台通勤路上顺手就能给手机回血",
+        "opposite": "高铁小桌板支架松脱一放矿泉水瓶直接倾斜泼湿整条裤子",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "窗外紧贴隔壁饭店排烟管油烟顺着窗缝直往屋里钻",
+        "same": "无线网络信号微弱到连条微信消息都发不出去",
+        "opposite": "隔音双层玻璃把楼下主干道车流声隔绝得严严实实",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "白切鸡皮脆肉嫩蘸上姜葱蓉能吃出鸡肉本味",
+        "same": "砂锅焗鱼头一揭盖葱姜香气四溢鱼肉嫩滑入味",
+        "opposite": "披萨饼底硬得像饼干芝士少得可怜几乎拉不出丝",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "跨省寄回老家的特产礼盒连丝带和外袋都平整如新",
+        "same": "遇到异常滞留系统竟然比我还先察觉并主动介入调度",
+        "opposite": "运单号录入系统三天都查不到一条揽收记录心急如焚",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 3,
+    "domain": "电影",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "电影",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "悬疑氛围层层递进直到真相揭晓才豁然开朗",
+      "text2": "服装道具穿越感太强古装剧里竟然露出拉链"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "早餐品种寒酸得只有稀粥咸菜和冷掉的硬馒头",
+        "same": "停车费贵得离谱住店客人竟然还不给减免一分钱",
+        "opposite": "酒店直通大型商场下雨天吃饭购物都不用淋雨",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "餐巾纸另外收费也就罢了质量还薄得一擦就破",
+        "same": "咖啡苦涩发焦奶泡粗糙得像肥皂沫一样难喝",
+        "opposite": "菠萝咕噜肉果香酸甜肉块外酥里嫩全家都爱",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "面板指示灯刺眼得像探照灯大晚上关灯满屋映着惨白蓝光",
+        "same": "抽油烟机风噪震天响吸力却弱得炒个辣椒满屋依然呛烟",
+        "opposite": "燃气热水器零冷水设计一开龙头两秒就出温热舒心水",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "高铁站内餐饮品牌齐全同城同价再也不用挨高价宰客刀",
+        "same": "火车站内母婴室宽敞整洁恒温冲奶器尿布台配得样样齐全",
+        "opposite": "景区缆车停在半空晃荡十五分钟广播哑火全厢乘客吓得脸色惨白",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "课程体系缺胳膊少腿东漏一块西缺一角完全不成系统",
+        "same": "连基本的课程答疑群都不建出了问题完全找不到人求助",
+        "opposite": "老师不仅教解题套路更注重培养背后的直觉和洞察力",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 4,
+    "domain": "电影",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "电影",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "背景音乐从头到尾轰隆作响震得耳朵发胀",
+      "text2": "晃动的手持镜头拍得毫无章法看得人直犯恶心"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "寿司米饭干硬松散一夹就散架鱼生切得极不规整",
+        "same": "虾滑吃起来满口淀粉糊感完全尝不出半分虾味",
+        "opposite": "清炖狮子头汤清如镜肉丸松软细腻清鲜不腻",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "城际大巴发车准点行李舱宽大工作人员帮把箱子码得整整齐齐",
+        "same": "环湖骑行道人车分流树荫连绵骑完二十公里畅快淋漓",
+        "opposite": "网约车师傅不认导航乱走错高架口多绕十五分钟还怪我没提醒",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "公会战时间卡死在工作日晚上错过就扣贡献简直反人类设计",
+        "same": "体力上限卡得死死的上线玩五分钟清光体力就只能干瞪眼",
+        "opposite": "首领招式前摇清晰公平背板练熟后无伤过关极有成就感",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "课程把看似孤立的知识点融会贯通越往后学越通畅",
+        "same": "每章末尾的知识脑图帮我把零散概念串成了体系",
+        "opposite": "评分全凭老师个人好恶同样论点换种表述分差能差二十分",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "春节不打烊期间照样准时送货上门实在太给力了",
+        "same": "寄送宠物粮食破损率极低每次买两大袋外袋都完好",
+        "opposite": "驿站晚上六点半就锁门下班族工作日根本取不到包裹",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 5,
+    "domain": "电影",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "电影",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "强行制造悲剧收尾显得格外矫情和刻意",
+      "text2": "老城街坊的市井群戏演得生动自然妙趣横生"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "无线吸尘器强力档续航缩水严重充四小时电只够吸八分钟",
+        "same": "电压力锅排气阀密封圈漏气滋滋喷汤弄得墙面橱柜全是油点",
+        "opposite": "蒸烤一体箱受热均匀烤出的鸡翅外脆里嫩控温极其精准",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "连公共走廊的壁画和香氛都透露出不俗品味",
+        "same": "洗漱包连卸妆棉和润肤乳都配全了忘带也不慌",
+        "opposite": "漱口杯底积着干涸牙膏沫显然根本没有彻底刷洗",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "景区接驳车排队两小时挤上车一路急刹甩得人东倒西歪",
+        "same": "租车拿到的车油箱见底车内烟灰满地连玻璃水都是空的",
+        "opposite": "拼车行程规划合理顺路程度高既省钱又只多花十分钟",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "大件托运临时变更卸货点害我又花钱雇面包车拉回家",
+        "same": "合箱包裹少塞进两件衣服查监控却推说录像已自动覆盖",
+        "opposite": "师傅装车轻拿轻放严禁抛扔看着就觉得专业靠谱",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "外语口语课全班挤了八十号人一学期轮不到开口说三句",
+        "same": "课堂互动流于形式问个大家听懂没不等回答就翻下一页",
+        "opposite": "实验报告模板规范清晰培养了极好的科研记录习惯",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 6,
+    "domain": "电影",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "电影",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "那段雨夜独白台词功底扎实听得我起了鸡皮疙瘩",
+      "text2": "看完彻底后悔没把这张电影票钱省下来吃顿好的"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "拖鞋薄得像纸片踩点水直接打滑险些摔倒在厕所",
+        "same": "房间装修刚完工甲醛胶水味刺鼻熏得眼睛流泪",
+        "opposite": "地毯洁净如新光脚踩上去柔软舒适毫无异味",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "偏远地区收了高额附加费最后还是只送到县城让我自提",
+        "same": "多件同发的包裹只送到两箱另一箱彻底人间蒸发查无下落",
+        "opposite": "小区门口智能柜格口充足扫码开箱一秒顺畅弹出",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "社区氛围温暖有爱萌新发帖求助底下全是热情细致的攻略",
+        "same": "竞技排位匹配机制公平势均力敌的翻盘局打完手都在抖",
+        "opposite": "任务追踪光标经常指错楼层绕着城堡转了三圈才发现入口在地下",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "公交实时到站软件精准到秒掐着点下楼刚到站台车就进站",
+        "same": "高铁外卖点单准时送到座位热乎乎的奶茶饭菜瞬间治愈旅途",
+        "opposite": "地铁站直梯坏了一个月不修搬着三十斤箱子爬台阶累到崩溃",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "投影仪风扇噪音控制极佳观影时几乎察觉不到机器运转",
+        "same": "售后工程师维修专业高效零件明码标价换完还耐心讲保养",
+        "opposite": "破壁机刀头缝隙极难刷洗底部糊底结痂泡一晚都抠不干净",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 7,
+    "domain": "电影",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "电影",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "男主全程面瘫不管喜怒哀乐都是同一个表情",
+      "text2": "老戏骨那场无声落泪的表演简直直击灵魂"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "取件时发现纸箱严重变形像是被整个重货垛压扁过",
+        "same": "生鲜冰鲜肉收到时外箱渗出血水腥臭味传出好几米远",
+        "opposite": "手机小程序一键预约揽收十分钟内小哥便敲门取件",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "恐怖氛围靠声效与压抑空间营造得高级极了后背直发凉",
+        "same": "画面色彩明快柔和连玩三小时眼睛也完全不觉得酸胀",
+        "opposite": "抽卡保底门槛高得离谱歪了三次还是不出当期主打角色",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "高铁静音车厢名副其实大家自觉调静音闭目养神非常舒心",
+        "same": "景区缆车窗明几净缓缓攀升俯瞰满山红叶壮阔得令人屏息",
+        "opposite": "地铁换乘通道绕得像迷宫上上下下爬了四段没电梯的楼梯",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "店员看到外套容易沾油主动递来了防尘罩",
+        "same": "酸菜鱼鱼片滑嫩无刺酸辣汤头拌饭能炫两碗",
+        "opposite": "结账时莫名冒出茶位费和餐具费事前完全没提示",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "热泵烘干机低温护衣绒毛收集网清理出一大团猫毛太解压",
+        "same": "扫地机地图建图极快手机划区清扫指哪打哪从不迷路",
+        "opposite": "刚过一年质保期压缩机就彻底罢工维修报价高得接近买新机",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 8,
+    "domain": "餐饮",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "餐饮",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "小炒黄牛肉锅气十足芹菜脆嫩牛肉又香又嫩",
+      "text2": "靠窗卡座采光通透桌距宽敞聊天互不打扰"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "隐藏首领战设计堪称艺术打完之后长舒一口气满心敬佩",
+        "same": "生态链系统栩栩如生看着野生动物彼此捕食仿佛置身真实荒野",
+        "opposite": "联机队友挂机摆烂惩罚机制形同虚设举报完只扣微不足道两分",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "除螨仪拍打高频吸力强劲吸完床垫集尘盒满满细灰超安心",
+        "same": "空气炸锅免翻面受热均匀烤红薯流油香甜清洗一冲即净",
+        "opposite": "洗碗机程序耗时长得离谱洗个常规碗筷居然要转满四个小时",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "面单打印模糊得连地址都看不清难怪转运一路频频发错站",
+        "same": "大件搬家物流迟到整整四天新家空荡荡全家人睡地板",
+        "opposite": "价格实惠速度又快综合表现远超同价位其他快递",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "洗护备品是淡雅木质调香氛洗完头发柔顺蓬松",
+        "same": "房间布置简约雅致原木家具没有丝毫刺鼻胶水味",
+        "opposite": "订房页面宣传有泳池到店才告知已停业维修半年",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "讲师频繁离题吹嘘个人履历听得人反感至极只想关网页",
+        "same": "老师把最关键的推导留作课后自学那我还交学费来干嘛",
+        "opposite": "老师乐于分享自身踩坑经验让我们少走了许多弯路",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 9,
+    "domain": "餐饮",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "餐饮",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "店长听说朋友过生日还贴心赠送了一碗长寿面",
+      "text2": "炒田螺泥沙没吐干净嚼到嘴里全是咯吱碎沙"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "智能马桶带加热圈冬天半夜起来用着格外舒心",
+        "same": "连住了五天每天打扫都像第一天入住那样一尘不染",
+        "opposite": "房内网线接口损坏叫工程部报修到退房都没来人",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "联机房间延迟跳红瞬移穿墙人还没看清屏幕就已经灰了",
+        "same": "菜单层层嵌套繁琐反人类领个小奖励要点十几下不同红点",
+        "opposite": "单人战役长度扎实诚意满满完全对得起全价购入的信任",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "液体洗洁精暴力装卸挤爆瓶盖流得同箱衣服全粘腻发滑",
+        "same": "发票申请拖延两个月每次询问都说财务正在排队审核",
+        "opposite": "客服不敷衍机器人推诿一键就能转接真人高效解决",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "整堂课大篇幅扯闲篇正经知识点统共没讲够十分钟",
+        "same": "实验指导书步骤跳脱漏掉关键参数害全班卡死在第一步",
+        "opposite": "课后拓展书单精选克制每一本都堪称该领域必读佳作",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "网约车平台客服机械偏袒司机明显绕路投诉竟然驳回不给退差价",
+        "same": "火车站周边黑车横行正规打车点藏在偏僻地下室极其难找",
+        "opposite": "夜班公交准点发车师傅等我跑近才关门人情味十足",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 10,
+    "domain": "餐饮",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "餐饮",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "这家素食馆把菌菇豆制品做得比肉菜还鲜美",
+      "text2": "梅菜扣肉蒸得软烂咸香扣在米饭上堪称绝杀"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "毛巾散发刺鼻漂白水味擦完脸皮肤火辣辣发红",
+        "same": "淋浴水压小得像滴水洗个头冲了半小时还没冲净",
+        "opposite": "每层电梯口都备有矿泉水随时路过都能随手拿",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "电蒸锅水干报警失灵险些把底座烧化满屋焦烟触发报警器",
+        "same": "做工满是毛刺塑料感廉价得像几十块钱的地摊山寨货",
+        "opposite": "家用打印机无线配网顺畅双面打印不卡纸居家办公太省力",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "画图示范镜头特写清晰连握笔力度和笔触都看得真切",
+        "same": "这门摄影课教的构图和用光法则出门拍照立马见效",
+        "opposite": "视频剪辑粗糙连讲师咳嗽翻纸和接电话的片段都没剪掉",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "青春校园故事拍得干净清爽没有狗血桥段",
+        "same": "片中对家庭代际矛盾的探讨克制而发人深省",
+        "opposite": "悬疑剧拍得毫无紧迫感侦探查案像在悠闲逛街",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "发错分拨中心来回折腾四趟原本两天的路跑了九天",
+        "same": "寄件小程序扣了两次运费申请退款流程繁琐推脱半天",
+        "opposite": "每次网购只要看到是这家承运心里就稳稳踏实一半",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 11,
+    "domain": "餐饮",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "餐饮",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "牛肉丸吃着软绵绵全无弹性显然全是劣质淀粉丸",
+      "text2": "刚出炉的葱油饼层层酥脆芝麻香气扑鼻而来"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "偏远海岛件也能按时渡轮送上岛配送覆盖真广",
+        "same": "专线冷链运输荔枝到手冰凉甘甜连壳都是鲜红色的",
+        "opposite": "包裹显示正在派送整整三天每晚都自动退回网点滞留",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "高铁站候车厅座椅带充电口按摩区环境敞亮空气清新",
+        "same": "跨海渡轮甲板海风清爽视野开阔沿途还看见成群海鸥伴飞",
+        "opposite": "这趟赶路一路状况百出把原本轻松的假期心情折腾得荡然无存",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "入住押金退房即秒退全程零推诿效率高得很",
+        "same": "健身房器材崭新齐全落地镜擦得明净透亮",
+        "opposite": "早餐牛奶稀得像涮锅水煎蛋冷硬得叉子都扎不动",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "对历史人物的演绎极其轻浮浮夸毫无敬畏之心",
+        "same": "主角人设前后割裂上场还冷静理智转眼就发疯",
+        "opposite": "导演对留白的运用让很多情感不言自明",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "钓鱼小游戏判定极苛刻稍微抖一下鼠标就断线玩得血压飙升",
+        "same": "过场动画冗长又不允许跳过重打一次首领被迫看十遍播片",
+        "opposite": "格斗游戏帧数判定严谨连段手感清脆对决博弈扣人心弦",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 12,
+    "domain": "餐饮",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "餐饮",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "炒猪肝老得像嚼橡皮擦还带着浓重的腥气",
+      "text2": "烤肉网焦黑发黏喊服务员换网喊了四遍才磨蹭过来"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "投影仪自动梯形校正与对焦极快白天拉窗帘画面照样清晰",
+        "same": "破壁机自带高温自清洗洗完内壁光洁如新懒人福音实锤",
+        "opposite": "除湿机水箱设计反人类满水提出来极易泼洒流得满地积水",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "冷幽默桥段设计得机智高级全场笑声不断",
+        "same": "影院灯光暗下没几分钟就被剧情牢牢吸引住了",
+        "opposite": "才演二十分钟我就忍不住频频低头看手表",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "课堂氛围轻松开放大家敢于提问不怕暴露不懂的地方",
+        "same": "实验课留足自由探索时间亲手验证出结论成就感爆棚",
+        "opposite": "课后题库错误百出好几道题的标准答案根本算错了数",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "前台帮我遗落的耳机迅速打包顺丰寄回太负责了",
+        "same": "前台经理主动协调把两间房安排在了紧挨的隔壁",
+        "opposite": "地毯沾着不明粘稠污渍一脚踩上去鞋底粘得直响",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "剧情过场支持随时暂停和回看对话记录再也不怕错过细节",
+        "same": "昼夜循环不仅换天色连城里居民的作息轨迹都会跟着变",
+        "opposite": "广告激励泛滥打完一局强制弹出三十秒关不掉的劣质弹窗",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 13,
+    "domain": "餐饮",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "餐饮",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "红豆沙稀得跟洗锅水似的甜得发齁还带糊锅味",
+      "text2": "炭火烤生蚝蒜蓉酱调得极香蚝肉肥嘟嘟的"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "结尾字幕滚动完还有大半观众舍不得离场",
+        "same": "赛车引擎轰鸣配合杜比全景声让人身临其境",
+        "opposite": "故事主题摇摆不定看完根本不知导演想表达什么",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "木架加固收费公道做工扎实寄送陶瓷花瓶安然无恙",
+        "same": "寄件发票在公众号一键申请秒发邮箱报销极为省事",
+        "opposite": "大件家电送到楼下卸完货掉头就跑连验收机会都不给",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "主讲人逻辑抽丝剥茧把晦涩定理讲得通透易懂",
+        "same": "每一讲开头先抛出悬念问题带着思考听课吸收率极高",
+        "opposite": "作业截止时间设得极其离谱半夜布置要求次晨交完",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "骑乘手感像在冰面推购物车稍微一拐弯就一头撞进墙缝里",
+        "same": "游戏闪退毫无规律打完高难副本还没来得及领奖突然桌面见",
+        "opposite": "系统交互响应干脆利落切菜单换装备没有半点拖泥带水的延迟",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "网约车师傅主动帮忙把重箱子搬进后备箱车内干净无异味",
+        "same": "高铁餐车现炒盒饭热气腾腾味道居然不输街边小馆子",
+        "opposite": "飞机托运行李箱被暴力摔裂拉链崩开贴身衣物散落满传送带",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 14,
+    "domain": "餐饮",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "餐饮",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "手工现包的生煎包底脆面松肉馅紧实带甜味",
+      "text2": "甜品齁甜得发腻奶油吃进嘴里一股廉价植脂末感"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "静音电风扇模拟自然微风吹一整晚早上起来也不头疼",
+        "same": "电动剃须刀贴合下颌轮廓剃得干爽利落全身水洗维护轻松",
+        "opposite": "变频空调制冷慢得要命开满一小时客厅温度才降了一度",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "签收照片拍得黑漆漆一片根本看不出把包裹塞哪个角落了",
+        "same": "快递员嫌楼层高直接在电话里让我下来拿否则就退回",
+        "opposite": "夜间机场航班件衔接无缝次日午饭前便跨越两千公里",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "配角工具人属性太重用完就消失连交代都没有",
+        "same": "台词全是网段子拼凑听着既廉价又容易过时",
+        "opposite": "节奏张弛有度文戏动人武戏燃爆完全不冷场",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "这门所谓的实战课全程只放幻灯片一行真代码都没敲过",
+        "same": "老师普通话极不标准浓重口音让专业名词听起来全变了味",
+        "opposite": "课前预习清单精炼实用十分钟就能摸清本节脉络",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "租车途中电瓶突然亏电趴窝道路救援推诿三小时才慢吞吞赶到",
+        "same": "航班改签扣掉八成高额手续费明明是航司自己调时刻却让乘客背锅",
+        "opposite": "空乘服务细致温暖主动给带娃妈妈递来毛毯和温开水",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 15,
+    "domain": "餐饮",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "餐饮",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "炖猪蹄毛都没刮干净看到那根黑毛直接反胃了",
+      "text2": "炒饭油重得吃完盘底积了厚厚一层明油"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "这剧本逻辑漏洞多得像筛子一样根本经不起琢磨",
+        "same": "片中插播的品牌软广生硬得像突然切进电视购物",
+        "opposite": "结尾回扣片头细节那一瞬间鸡皮疙瘩全起来了",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "免费矿泉水瓶盖松动像被拧开过根本不敢喝一口",
+        "same": "明明订的无烟房屋里烟灰缸还留着呛人的残烟味",
+        "opposite": "夜床服务放好了拖鞋还拉上遮光帘细节满分",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "长途客车司机半路频繁停靠拉黑客原本两小时车程磨蹭了四小时",
+        "same": "公交车久等四十分钟不来一来连着开过三辆还不停站直接甩站",
+        "opposite": "旅途交通如此省心舒坦还没进景区好心情就已经拉满了",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "护眼台灯光线铺满整张书桌均匀柔和久看书眼不累",
+        "same": "这台机器堪称今年买过最提升生活品质的宝藏家电",
+        "opposite": "智能马桶盖感应失灵人刚坐好没动它自己突然喷水吓了一跳",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "专题讲座请来一线专家现身说法视野一下被打开了",
+        "same": "课后打卡社群风气极佳大家互相督促坚持学完了全套",
+        "opposite": "音频忽大忽小调高音量怕震耳调低又根本听不清讲词",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 16,
+    "domain": "酒店",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "酒店",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "号称海景房结果伸头斜看缝隙才能瞄见一角海水",
+      "text2": "行李生熟记客姓一路礼貌寒暄宾至如归感十足"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "制作组打磨细节的匠心藏在每一块砖瓦和每段路人闲聊里",
+        "same": "音效定位极其精准闭眼都能听出敌人从楼上还是窗外逼近",
+        "opposite": "剧情高开低走终章强行喂屎把最讨喜的伙伴写得莫名其妙黑化",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "出租车车门把手损坏里面打不开害我尴尬地被困在后座半天",
+        "same": "航班机舱广播电流刺耳模糊登机口通知听得稀里糊涂",
+        "opposite": "机场航站楼设计科学步行距离短中转衔接四十来分钟绰绰有余",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "客服态度傲慢敷衍一句丢了就找商家把责任推得一干二净",
+        "same": "明明选择到付结算却被粗心小哥重复收了发件人一次运费",
+        "opposite": "长途托运的吉他木箱打得严密结实琴身毫发无伤",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "投影仪内置喇叭破音干瘪连听清人物对白都费劲必须另配音箱",
+        "same": "洗衣机中途暂停解锁要苦等五分钟急着取件时急得团团转",
+        "opposite": "电压力锅排气温和静音炖牛腩四十分钟就软烂脱骨",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "课程大纲目标明确学完逐项核对竟然全都扎实掌握了",
+        "same": "这门历史课旁征博引史料扎实听得人沉醉其中",
+        "opposite": "连免费公开课都不如的注水质量真不知道哪来的底气高价卖",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 17,
+    "domain": "酒店",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "酒店",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "床品支数高触感细腻丝滑像睡在云朵里一样",
+      "text2": "房间地砖松动鼓起踩上去嘎吱乱响生怕踢绊摔跤"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "烘干机噪音震耳放在客厅看电视声音开到最大都被完全盖过",
+        "same": "售后维修预约拖了整整两周上门师傅连基础备件都没随身带",
+        "opposite": "制冰机十分钟就能吐出圆润冰块夏日居家调饮快乐翻倍",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "太空探索尺度宏大降落陌生星球那一刻浪漫得令人失语",
+        "same": "派对小游戏脑洞大开聚会四个人同屏互坑笑得肚子疼",
+        "opposite": "操作响应黏滞沉重躲避翻滚总慢半拍被怪连招锤得毫无脾气",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "快递柜屏幕花屏卡死取个件在寒风里戳了十分钟才打开",
+        "same": "蛋糕配送一路颠簸掀开盒子奶油糊得满盖都是惨不忍睹",
+        "opposite": "生鲜保温箱密封极佳海鲜送到家打开还活蹦乱跳",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "全片充满刻板印象对小地方生活的描写真敷衍",
+        "same": "音效师把环境声调得比对白还响听着真费劲",
+        "opposite": "儿童视角拍出的战争故事温柔中藏着巨大冲击力",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "录播支持倍速和章节跳转考前冲刺复习效率翻倍",
+        "same": "课堂节奏紧凑充实每堂课下课都觉得脑子里装满干货",
+        "opposite": "课程页面弹窗频繁还强制绑定关注公众号才肯解锁讲义",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 18,
+    "domain": "酒店",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "酒店",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "房间居然没有外窗憋闷阴暗住一晚感觉快喘不过气",
+      "text2": "床头灯开关接触不良半夜自己一闪一闪吓得够呛"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "玩得满肚子火气本来想放松解闷反倒给自己添了一堆堵",
+        "same": "交易行手续费高得离谱还频频卡顿吞金币找客服踢皮球不管",
+        "opposite": "存档读档几乎瞬时完成反复挑战高难关卡丝毫不耗耐心",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "共享汽车还车网点车位被占满兜圈找车位白白多扣几十元计费",
+        "same": "延误拥堵加服务傲慢全程槽点密集简直是花钱买罪受的噩梦",
+        "opposite": "出租车师傅看下雨直接开到酒店雨棚底下让我一滴雨没淋着",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "午市工作餐出餐神速荤素搭配均衡又实惠",
+        "same": "老鸭粉丝汤鸭血嫩滑鸭肠脆爽汤鲜味美暖心窝",
+        "opposite": "这家网红店纯靠营销排队两小时味道平庸到失望",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "官网运费估算器精准可靠实际账单跟预估一分不差",
+        "same": "小哥帮独居奶奶拆开笨重纸箱把日用品摆进客厅",
+        "opposite": "送错楼栋后小哥不肯取回重送居然让我自己跑去邻栋找",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "上完最后一节如释重负发誓以后再也不碰这家机构的课",
+        "same": "每讲结尾留的思考题号称下节揭晓结果直到结课都没提",
+        "opposite": "老师讲题先展示常见错解再揭秘正解印象深刻难忘",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 19,
+    "domain": "酒店",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "酒店",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "客服承诺派车接站落地后打五通电话始终无人接听",
+      "text2": "房内灯光昏暗幽冷大白天不开灯都看不清行李箱"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "无论是知识深度还是教学诚意都堪称教科书级典范",
+        "same": "教务通知及时准确调课补课安排妥当从不临时抓瞎",
+        "opposite": "小组作业评分一锅端划水队友拿高分干活的人吃闷亏",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "剪辑师把双时空交错处理得丝滑又扣人心弦",
+        "same": "电影散场后和同伴聊了一个多小时还意犹未尽",
+        "opposite": "强行致敬经典名场面结果东施效颦显得滑稽",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "预约了上午送货小哥偏偏深夜十一点打电话吵醒全家",
+        "same": "花钱买的保价服务出事后被告知包装不符规定一分不赔",
+        "opposite": "贵重数码产品要求当面核验身份码才放行特别严谨",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "鲜花饼现烤出来热乎乎的玫瑰馅清香不齁甜",
+        "same": "辣子鸡丁炸得干香酥脆在辣椒里找肉乐趣十足",
+        "opposite": "上错菜不仅不道歉还试图劝我们凑合留着吃",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "电视做工扎实超窄金属边框挂墙上像一幅精致装饰画",
+        "same": "智能晾衣架升降平稳静音带照明灯阳台连顶灯都省了",
+        "opposite": "除螨仪排风口直吹脸热风夹着粉尘扑面而来用完狂打喷嚏",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 20,
+    "domain": "酒店",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "酒店",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "温泉区提供无限量姜茶和干净大浴巾周到细致",
+      "text2": "早晨七点半餐厅补菜依然及时煎饺鲜虾管够"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "官方客服永远机械回复已记录反馈半年过去原封不动没改",
+        "same": "语音聊天充斥骂战戾气极重游戏环境糟糕得不想戴耳机",
+        "opposite": "解密机关遵循统一底层规则想通原理后豁然开朗拍案叫绝",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "店里给带娃家庭准备了围兜和蒸蛋实在贴心",
+        "same": "烤乳鸽皮脆如纸撕开时滚烫的肉汁直往外冒",
+        "opposite": "芝士焗饭表面烤得焦硬下面米饭却还透着凉气",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "租车押金拖延整整两月不退催问客服永远推说财务还在走流程",
+        "same": "游船玻璃窗蒙满厚厚水垢脏污往外看风景全糊得什么也看不清",
+        "opposite": "高速服务区卫生间整洁明亮热餐咖啡一应俱全歇脚很惬意",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "养生壶预约煮银耳羹胶质满满防溢设计再不用守在旁边看火",
+        "same": "空气循环扇风距超远搭配空调全屋凉得又快又省电",
+        "opposite": "空气炸锅控温严重偏高按食谱设定的时间鸡翅全烤成黑炭",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "包裹丢在快递柜三天既不通知也不发短信白白扣了滞留费",
+        "same": "包裹外箱沾满泥浆显然在装卸场上滚过几圈才扔上车",
+        "opposite": "快递袋采用可降解环保加厚材质结实又显企业担当",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 21,
+    "domain": "酒店",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "酒店",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "浴室排风强力洗完澡镜面几乎不怎么起雾",
+      "text2": "客房阿姨没敲门直接刷卡推门闯入吓得魂飞魄散"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "干衣机烘完毛巾软绵蓬松吸水性比太阳暴晒的还好",
+        "same": "电蒸锅三层大容量同时蒸鱼蒸馒头串味少出汽神速",
+        "opposite": "制冰机冰块融化奇快掉进槽里黏连成一整块大冰坨根本铲不动",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "期末复习串讲直击核心考点短短两小时梳理清整本书",
+        "same": "课上现场演示调试技巧比干讲一百遍概念都管用",
+        "opposite": "讲题只报最终得数不讲切入思路听完换道新题照样懵",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "动态天气系统真实震撼暴风雨来袭时海浪拍船魄力十足",
+        "same": "联机观战与录像回放功能强大复盘精彩操作方便极了",
+        "opposite": "战斗锁定系统抽风频频自动切去锁角落里毫无威胁的小怪",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "酸辣粉粉条硬芯没煮透汤底只有辣精的烧心味",
+        "same": "奶茶冰块占了整杯四分之三吸两口就见了底",
+        "opposite": "烤冷面酱料刷得均匀加上嫩蛋和香肠太香了",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "光影明暗对比把主角内心的挣扎外化得淋漓尽致",
+        "same": "这部动画不仅孩子看得开心大人也被深深治愈",
+        "opposite": "明明是悬疑片凶手刚露面我就猜出结局了",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 22,
+    "domain": "酒店",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "酒店",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "大堂休息区沙发宽敞还配了免费茶歇和充电口",
+      "text2": "羽绒被蓬松轻盈盖在身上暖和又毫无压迫感"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "视频分辨率模糊发灰放大看屏幕里的代码字符全糊成团",
+        "same": "讲义错别字和漏页频发公式里正负号频频印反误人子弟",
+        "opposite": "高清多机位板书推导流畅每个下标都看得清清楚楚",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "换装系统穿模严重头发和披风不停穿透肩膀看着极其廉价",
+        "same": "电脑风扇一进游戏就狂转啸叫温度飙升优化烂到令人发指",
+        "opposite": "任务指引给得克制巧妙不靠满屏箭头也能顺着地标自然探索",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "美术团队打造的赛博街景瑰丽又充满生活质感",
+        "same": "把一个老套的复仇题材拍出了崭新的哲学深度",
+        "opposite": "密室推理谜题幼稚得连小学生都能一眼看穿",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "一家人聚餐点了十二道菜竟然没有一道踩雷",
+        "same": "芒果班戟奶油清甜大块熟透果肉诚意满满",
+        "opposite": "热菜等了半天最后才上凉菜上菜顺序乱成一锅粥",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "高速不停车收费通道顺畅极了节假日出城几乎没排长队",
+        "same": "地铁换乘通道标识醒目清晰拉着大行李全程都有直梯衔接",
+        "opposite": "火车检票口放行太晚几百人同时冲下狭窄站台差点引发踩踏事故",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 23,
+    "domain": "酒店",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "酒店",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "入住体验从头糟到尾一夜没合眼早上六点就逃离了",
+      "text2": "窗台飘窗垫软乎乎的靠着看书发呆简直是享受"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "冰沙水果全是罐头糖水泡的甜味剂味重得刺舌",
+        "same": "明码标价的时令海鲜结账时硬按高价翻倍算钱",
+        "opposite": "手抓羊肉毫无膻味蘸点细盐就鲜美得不得了",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "航班提前二十分钟平稳落地行李转盘刚走过去箱子就出来了",
+        "same": "动车组空调温度恰到好处冷风不直吹穿件薄外套刚刚好",
+        "opposite": "高铁车厢信号极差连打个应急电话都断断续续彻底失联",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "防潮防压编织袋套得整整齐齐雨季寄衣物毫无潮气",
+        "same": "揽件员提醒我去掉多余空盒帮我直接省下两公斤续重费",
+        "opposite": "快递袋薄如蝉翼途中磨破个大口子小配件沿路全漏光了",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "今年进影院看过的最值回票价的一部佳作",
+        "same": "紧张逃亡戏里穿插的一抹温情恰到好处",
+        "opposite": "情感铺垫严重不足离别戏只觉得突兀并不感人",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "键盘鼠标与手柄按键均可彻底自定义操作怎么顺手怎么来",
+        "same": "玩完立刻买了原声集和设定集彻底被这个奇幻世界圈粉",
+        "opposite": "翻译质量低劣得像胡乱机翻技能说明读完根本不知啥效果",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 24,
+    "domain": "物流",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "物流",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "双层加厚瓦楞纸箱配气泡柱瓷器碗碟完好无损",
+      "text2": "包装箱里塞的废纸箱碎片弄得新买的白衬衫沾满黑灰"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "铁路候补抢票折腾一周没下文临发车前退票还被狠扣高额费用",
+        "same": "网约车师傅到达前提前点开始计费白白多收了我十来分钟等候费",
+        "opposite": "出租车司机熟悉小路巧妙避开早高峰拥堵提前送我赶上会议",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "参考资料全是网上随便拼凑的陈旧博客毫无原创整理价值",
+        "same": "配套代码报错连篇环境依赖早就停更根本跑不起来",
+        "opposite": "阶段性复盘测试帮我及时堵住了前期遗留的知识漏洞",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "女主沦为纯粹的花瓶摆设毫无独立人格和戏份",
+        "same": "滤镜磨皮开得太重演员脸上连表情纹都看不清",
+        "opposite": "男配角一出场就把整场戏的气场稳稳托住了",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "云存档同步出错把旧档覆盖了新档四十小时心血瞬间清空",
+        "same": "潜入关卡一旦被发现直接强制重来存档点还设在十分钟前",
+        "opposite": "每个章节都引入全新核心机制玩到终局依然保持满格新鲜感",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "燃气灶打火针失灵每次都要反复按压十几次才勉强噗嗤点着",
+        "same": "冰箱密封条老化严密性极差冷藏室后壁结了厚厚一层冰砖",
+        "opposite": "买回来天天都在高频使用真真切切提升了全家生活幸福感",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 25,
+    "domain": "物流",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "物流",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "寄出的书本全被潮气闷出霉点书页粘在一起翻都翻不开",
+      "text2": "派件小哥怕敲门吵醒午睡宝宝贴心发信息让我方便时取"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "电热水壶双层防烫机身烧水安静温控跳闸灵敏安全",
+        "same": "电暖器升温极快全屋均匀暖和还没有干燥闷热的焦味",
+        "opposite": "洗地机自清洁形同虚设滚刷里缠满湿发两天不拆洗就发臭",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "机场行李直挂服务太省心转机空手轻装逛免税店毫无负担",
+        "same": "出租车明码打表不绕远路师傅还顺道热情推荐了地道美食",
+        "opposite": "网约车后备箱塞满司机私人物品根本放不下我的登机箱",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "优化功底令人佩服中端显卡开高画质也能稳稳跑满高帧率",
+        "same": "手绘水彩画风温润治愈随手逛逛小镇心情都变舒畅",
+        "opposite": "地图设计恶意绕路没有传送点纯靠枯燥赶路强行拉长游玩时间",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "胡辣汤胡椒暖胃木耳面筋料多配水煎包绝赞",
+        "same": "干煸四季豆焦香微麻肉末碎炒得干香很下饭",
+        "opposite": "炒河粉断得稀碎油腻粘锅吃两口就觉得反胃",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "模拟面试演练高度还原真实场景练完心里踏实多了",
+        "same": "课程更新迭代勤快旧版软件变动后立刻补录了新演示",
+        "opposite": "作业系统崩溃提交失败申诉重交竟被冷漠拒收直接判零分",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 26,
+    "domain": "物流",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "物流",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "隐私面单形同虚设收件人姓名电话印得清清楚楚毫无遮挡",
+      "text2": "同城不到十公里的包裹居然绕去隔壁省转了一圈才回"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "智能体重体脂秤玻璃防滑面大同步数据到手机直观又精准",
+        "same": "高速吹风机温控稳定三分钟吹干及腰长发还不毛躁静电",
+        "opposite": "说明书语焉不详故障代码查都查不到只能在网上盲人摸象",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "剧情为了反转而反转把前期人物关系全盘推翻",
+        "same": "三小时片长至少能删掉一半注水拖沓的空镜",
+        "opposite": "演员把角色从青涩到沧桑的跨越演得毫无破绽",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "高价预购换来一滩漏洞百出的半成品彻底寒了老粉丝的心",
+        "same": "潜行系统判定玄学隔着厚实水泥墙敌人居然也能一眼发现我",
+        "opposite": "界面布局干净直观重要状态一目了然没有满屏烦人红点",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "儿童乐园设施安全干净娃玩到天黑还不肯走",
+        "same": "酒店依山傍水清晨在花园慢跑呼吸新鲜空气真爽",
+        "opposite": "前台态度敷衍傲慢提出换房需求直接回绝称已满房",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "授课风格风趣幽默原本枯燥的法条课竟听得津津有味",
+        "same": "老师善用生活类比抽象的公式瞬间变得生动形象",
+        "opposite": "一学期听下来净是在记无意义的死背名词毫无思维启发",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 27,
+    "domain": "物流",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "物流",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "网点倒闭无人交接我的三个包裹被锁在卷帘门里干着急",
+      "text2": "大雾延误航班后物流公司主动改走陆运专车力保准时"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "外卖送错餐找商家沟通居然已读不回直接装死",
+        "same": "汤勺边缘缺了个大口子差点划破嘴唇太危险",
+        "opposite": "菌子焖饭香气四溢每一粒米都裹满了鲜汁",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "一次把赶路疲惫降到最低的完美出行让人充满好感",
+        "same": "飞机餐主食鲜香热乎甜点清爽可口竟然全盘光盘吃光了",
+        "opposite": "高速服务区堵得水泄不通排队上厕所足足耗了四十分钟",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "课程回放永久有效工作后忘了某个公式随时还能翻看",
+        "same": "实验课器材完备指导老师耐心巡场随时帮排故障",
+        "opposite": "作业布置得漫无边际既无评分标准也从未公布过参考答案",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "新手引导巧妙融入开篇剧情边玩边学丝毫不觉枯燥说教",
+        "same": "艺术审美与玩法深度完美结合堪称电子游戏作为第九艺术的佳范",
+        "opposite": "支线任务全是千篇一律的帮村民找十只鸡毫无诚意纯凑数",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "走廊堆积着脏床单推车一整天都没见人拉走清理",
+        "same": "千万别被高分刷评骗了实住体验糟心到无以复加",
+        "opposite": "庭院夜晚亮起暖黄灯笼静谧安详适合放空身心",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 28,
+    "domain": "物流",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "物流",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "派送师傅看天气转阴提前用防水膜裹紧了我的书箱",
+      "text2": "节前爆仓高峰期包裹依然按承诺日期分毫不差送达"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "科幻设定既有想象力又经得起科学逻辑推敲",
+        "same": "公路旅行沿途遇到的怪客个个鲜活有趣",
+        "opposite": "群戏嘈杂混乱七嘴八舌吵得人脑仁疼",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "景区环保车司机态度极其蛮横多问一句停靠站点就被大声呵斥",
+        "same": "高铁座椅靠背调节键坏了锁死在笔直角度坐五小时腰快断了",
+        "opposite": "交通枢纽把高铁地铁长途客运集于一体换乘步行三分钟搞定",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "马桶水箱整夜哗哗渗水吵得人翻来覆去睡不着",
+        "same": "哪怕白送房券也不想再来受这份憋屈罪了",
+        "opposite": "房门隔音密封条完好深夜走廊动静完全听不见",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "台灯调光频闪明显用手机镜头一拍满屏黑条纹眼睛越看越酸",
+        "same": "吸尘器尘杯卡扣脆得像薄塑料清理第三次直接咔嚓掰断了",
+        "opposite": "电饼铛双面悬浮加热烙馅饼金黄酥脆不粘涂层极好打理",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "线下集训教室拥挤闷热投影幕布泛黄发暗后排啥也看不见",
+        "same": "授课内容严重注水二十分钟能讲透的概念硬扯了三大节",
+        "opposite": "每节课结尾三分钟的精华复盘特别适合巩固核心要点",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 29,
+    "domain": "物流",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "物流",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "旺季运费悄然上涨服务速度却反倒慢得像蜗牛爬行",
+      "text2": "拨打官方客服热线绕了十分钟语音导航死活转不到人工"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "半夜突然停电十分钟前台既无通知也无一句致歉",
+        "same": "打电话要一床加被被冷冰冰告知库存已空自行解决",
+        "opposite": "整个行程住得最满意的一站离开时还有点不舍",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "明明交代不要放辣椒端上来照样飘满红油",
+        "same": "餐厅音乐放得震耳欲聋对面说话全靠大声喊",
+        "opposite": "日料店的厚切三文鱼油脂丰腴新鲜得没话说",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "航班降落弹跳重摔两下机身剧烈摇晃吓得机舱里尖叫声四起",
+        "same": "高铁站出站指引极其混乱拖着重箱子绕了三圈才找到打车区",
+        "opposite": "高铁刷身份证直接进出站不用排队取票节省了大把时间",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "安装师傅乱收高价支架和打孔辅材费不交钱就威胁拆机走人",
+        "same": "空气循环扇底座轻飘飘的开最大风挡机身自己跟着嗡嗡震颤",
+        "opposite": "滚筒洗衣机脱水稳如泰山放在阳台完全没有晃动异响",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "经典老作高清重制既守住了原汁原味又全面革新了手感",
+        "same": "开荒首杀那一刻语音频道全员欢呼这份热血久违了",
+        "opposite": "新手保护期一过立马遭遇恶意守尸抢资源体验直接跌入谷底",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 30,
+    "domain": "物流",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "物流",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "寄送玻璃摆件采用悬空膜包装摇晃起来纹丝不动",
+      "text2": "下雨天把装书的纸箱随手搁在露天单元门口全泡烂了"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "黑椒牛仔骨肉质厚实多汁黑椒香气浓郁迷人",
+        "same": "现包的鲜肉云吞个大饱满汤底紫菜虾皮很提鲜",
+        "opposite": "店内地面滑溜溜的差点害同行老人摔一大跤",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "洗烘一体机没有独立绒毛滤网烘完深色衣物沾满白絮拍都拍不净",
+        "same": "养生壶底座接触不良稍微碰一下壶身就断电归零重头再来",
+        "opposite": "烘干鞋器温和除湿除味雨天湿透的运动鞋一夜就能穿回干爽",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "躺进被窝那一刻旅途累积的疲惫全都烟消云散了",
+        "same": "价位亲民却给出了媲美五星级的软硬件品质",
+        "opposite": "退房开发票拖了三天催了四回才发来还开错了抬头",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "角色配音棒读感极重关键生离死别戏念得像在报菜名",
+        "same": "数值策划彻底放飞自我新出角色直接把老角色全踩进下水道",
+        "opposite": "回合制引入即时格挡机制把传统慢节奏玩出了动作爽感",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "枪战调度清晰利落空间方位交代得明明白白",
+        "same": "看似平淡的日常对话里藏着极妙的人物心理转折",
+        "opposite": "科幻外壳底下装的还是陈腐老套的三角恋",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 31,
+    "domain": "物流",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "物流",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "夜间派送时段贴心满足上班族下班后亲自签收需求",
+      "text2": "整批展会物料提前半天准点送抵场馆一点没误事"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "平台强制绑定自动续费扣款取消入口藏得极深极其恶心",
+        "same": "考前不划重点也就罢了出的偏题怪题纯属故意刁难学生",
+        "opposite": "这门心理学课兼具科学严谨与人文关怀听完治愈又受用",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "设计华而不实全是鸡肋噱头最基础的核心功能却做得稀烂",
+        "same": "燃气灶火力虚弱调到最大火炒青菜都出不了锅气像在煮菜",
+        "opposite": "豆浆机免泡豆直接干打出来的豆浆细腻无渣丝滑香浓",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "人物弧光完整可信主角的蜕变水到渠成",
+        "same": "终场彩蛋既暖心又巧妙为续集埋下精彩钩子",
+        "opposite": "人物说话语调平直毫无情绪起伏像机器朗读",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "离高铁站步行仅五分钟赶早班车从容不迫",
+        "same": "茶几上迎宾水果新鲜洗净还配齐了果叉和餐巾",
+        "opposite": "电视遥控器按半天没反应拆开一看电池都漏液了",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "杨枝甘露西柚粒清爽芒果泥浓稠冰凉顺滑",
+        "same": "服务员主动提醒我们点的菜够吃了不用多加",
+        "opposite": "点套餐比单点还贵问服务员支支吾吾说不清",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 32,
+    "domain": "课程",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "课程",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "实验手册步骤明晰配合截图照着操作零障碍完成",
+      "text2": "课程难度坡度设计科学每一步进阶都稳扎稳打"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "这破优化和黑心氪金机制谁碰谁上当早日避坑保平安",
+        "same": "技能特效糊满全屏自己人都分不清敌我范围圈在哪儿",
+        "opposite": "官方反外挂打击雷厉风行天梯环境清朗竞技公平性极佳",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "洗衣机脱水时震动大得像拖拉机在阳台原地蹦迪快散架了",
+        "same": "厨余垃圾处理器稍微扔点菜梗就卡机堵死清理起来恶心至极",
+        "opposite": "加湿器上加水设计极其方便拎壶水直接倒不用拆水箱",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "店员把客人遗落的雨伞随手扔门口也不提醒",
+        "same": "从进门到结账槽点不断彻底坏了一天的好心情",
+        "opposite": "酥肉现炸出锅金黄松脆撒上花椒面香脆可口",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "影片价值观扭曲把自私偏执包装成深情浪漫",
+        "same": "歌舞段落出现得毫无道理打断了原本紧凑的叙事",
+        "opposite": "空战戏的俯冲视角震撼得让人手心冒汗",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "航班准点起飞提前抵达给后续紧锣密鼓的商务行程留足余量",
+        "same": "高铁站安检口增开急客通道帮差点误车的我稳稳赶上车",
+        "opposite": "地铁车厢地板洒满粘稠奶茶一路没人清理差点滑倒好几个乘客",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 33,
+    "domain": "课程",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "课程",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "课程宣传页吹得天花乱坠买进来发现尽是免费公开的基础常识",
+      "text2": "老师亲自录制了常见报错排查视频帮新手迅速脱困"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "推理侦探玩法把线索板做得很直观抽丝剥茧破案太过瘾",
+        "same": "联机房间延迟极低跨区开黑一整晚语音画面都丝滑顺畅",
+        "opposite": "半成品就敢卖全价大作价钱一半地图干脆挂个敬请期待牌子",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "床垫中间严重塌陷睡了一夜起来腰酸背痛直不起身",
+        "same": "卫生间瓷砖缝隙发黑长霉看着实在令人浑身不适",
+        "opposite": "这家老牌酒店翻新后既保留经典底蕴又摩登舒适",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "电暖器耗电如流水开了一周电费账单暴涨屋里却只热机身旁半米",
+        "same": "豆浆机打出的豆浆渣粗拉嗓子过滤完只剩半杯清汤寡水",
+        "opposite": "咖啡机萃取油脂丰厚细腻每天在家三分钟就能喝上精品拿铁",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "动作设计拳拳到肉同时保留了古典武侠的飘逸感",
+        "same": "片中那只流浪猫的戏份灵动可爱融化人心",
+        "opposite": "低俗笑料接二连三带长辈一起看简直如坐针毡",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "高铁车厢温度冷得像冰库反映调高半天依然寒风直灌脖子",
+        "same": "机场免税店提货窗口排队慢如蜗牛差点害我错过登机广播",
+        "opposite": "长途自驾沿线新能源充电桩随处可见快充半小时满血复活",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 34,
+    "domain": "课程",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "课程",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "数学推导步步严谨从不跳过关键细节学起来特别踏实",
+      "text2": "老师把复杂机制画成流程图贴在黑板上瞬间豁然开朗"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "这份海鲜炒饭里的虾仁吃着发粉还有股氨水味",
+        "same": "红烧肉瘦肉柴得塞牙肥肉腻得根本咽不下去",
+        "opposite": "清炒时蔬火候绝佳翠绿脆嫩一点都不油腻",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "轮渡码头指引清晰上下船井然有序连老人推轮椅都畅通无阻",
+        "same": "夜间机场大巴线路覆盖广下飞机半夜落地照样无缝送回城区",
+        "opposite": "出租车司机恶意绕远路十公里路程硬生生开出十八公里高价",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "宣传实机预告华丽震撼到手正式版画质缩水得像换了个游戏",
+        "same": "自动寻路智障到极点动不动卡在树根或栏杆角落原地鬼畜",
+        "opposite": "赛季通行证任务轻松不肝周末上线玩几局就能拿满奖励",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "电炖盅隔水慢炖不糊底预约功能让下班进门就能喝热汤",
+        "same": "变频冰箱运行安静省电一个月下来电表几乎没多走几度",
+        "opposite": "蓝牙音箱底噪明显电量掉到一半就开始断断续续爆音破声",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "取件码短信压根没发过来去驿站报尾号找了半小时",
+        "same": "承诺次日达花了翻倍高价实际慢得跟普通陆运毫无区别",
+        "opposite": "寄送盆栽绿植绑扎稳固送达时连泥土都没撒出来",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 35,
+    "domain": "课程",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "课程",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "老师课间留在教室耐心解答问题直到最后一个同学离开",
+      "text2": "花大价钱报的训练营结果全是几年前录的过时旧视频"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "精妙的声画错位手法制造出强烈的讽刺效果",
+        "same": "音效空间感极强仿佛置身风暴中心一般震撼",
+        "opposite": "影院里好几排观众没等放完就提前起身离场了",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "活动任务绑定繁琐社交拉新不拉好友砍一刀根本拿不到奖励",
+        "same": "反作弊驱动极其霸道装完拖慢整台电脑还频繁引发蓝屏重启",
+        "opposite": "剧情转折铺垫已久真相浮出水面时回看伏笔拍大腿叫绝",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "精密仪器托运附带倾斜震动监测贴专业度拉满",
+        "same": "分拣中心效率超高半夜发车次日清晨就已开始派送",
+        "opposite": "催单催了八遍物流信息依然停留在已发往某转运中心",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "退换大件流程繁琐扯皮商家要求自己保留完整原装泡沫才给退",
+        "same": "三天两头修得我都快成半个维修工了买回家纯属请了个祖宗",
+        "opposite": "热水器水量伺服恒温家人同时开厨房水龙头洗澡水温也不变",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "退房时前台还递了两瓶温水路上喝实在暖心",
+        "same": "保洁阿姨发现我充电线乱糟糟还贴心帮绕好扎带",
+        "opposite": "洗发水压嘴坏了怎么按都挤不出液体只能干瞪眼",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 36,
+    "domain": "课程",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "课程",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "讲得稀里糊涂听得昏昏欲睡简直是求学生涯最糟的一门课",
+      "text2": "编程作业自动评测用例完善边界条件全都能测出来"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "煽情音乐一响就开始硬逼观众哭实在太反胃",
+        "same": "恐怖片全靠一惊一乍的尖叫毫无真正的氛围营造",
+        "opposite": "幽默感源自人物性格碰撞丝毫不靠低俗扮丑",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "除了宣传片剪得唬人实际进游戏几乎找不到一个能夸的亮点",
+        "same": "赛季一重置之前苦刷半年的神装直接贬值成废铁心态炸裂",
+        "opposite": "配音团队全员演技在线情感爆发段听得人热泪盈眶",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "保价理赔流程干脆透明上传照片当天赔款就到账了",
+        "same": "上门送大件家具顺手帮把沉重包装木板带下楼扔了",
+        "opposite": "打包小哥胶带胡乱缠两圈半路上箱底裂开东西撒了一车",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "小笼包皮全粘在蒸笼纸上一夹就破汤流光了",
+        "same": "服务员记错桌号把我们点的整条烤鱼送去了邻桌",
+        "opposite": "人均不到六十却吃出了大馆子的精致水准",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "高铁乘务员推车经过声音轻柔怕打扰睡觉的乘客细节感人",
+        "same": "网约车精准停在导航上车点一出门就看见车灯闪烁不用找车",
+        "opposite": "共享单车禁停区划得极其离谱推车走了半公里还是提示无法落锁",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 37,
+    "domain": "课程",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "课程",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "老师用通俗比喻化解专业壁垒跨专业旁听也毫不费力",
+      "text2": "课程难度评估完全失真零基础跟着学第一周就彻底听懵"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "能耗高噪音大寿命短简直把家用电器的所有雷点踩了个遍",
+        "same": "电视屏幕漏光严重暗场画面四个边角泛白得没法直视",
+        "opposite": "嵌入式洗碗机把重油锅具冲得铮亮透光彻底解放双手",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "网点自提营业到晚上十点加班晚归也能顺利拿到件",
+        "same": "寄出的精密镜头贴了易碎标还免费加固了防震泡沫",
+        "opposite": "这趟运输慢得离谱外箱烂成废纸团体验简直糟到极点",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "实拍爆破场面的真实质感远胜廉价绿幕",
+        "same": "原声专辑质量极高每首曲子都精准贴合情绪",
+        "opposite": "台词密度高到像机关枪却没几句推动情节的干货",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "航空公司超售机票把我强行拉下飞机赔付方案敷衍得离谱",
+        "same": "奉劝打算走这条线的人趁早改道免得像我一样一路受尽折磨",
+        "opposite": "网约车师傅捡到我落在后座的平板主动送回拒收感谢费太暖心",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "无论卫生服务还是位置都无可挑剔强烈安利给朋友",
+        "same": "楼顶酒吧视野无敌俯瞰全城灯火氛围感绝佳",
+        "opposite": "冰箱通电嗡嗡震动吵耳打开里面却一点也不制冷",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 38,
+    "domain": "课程",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "课程",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "讲师对前沿工具一窍不通还固执贬低新方法误导初学者",
+      "text2": "劝后来人千万避雷把时间留给自学都比听这课强一百倍"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "智能电饭煲煮出的米饭粒粒饱满香甜连锅底都不粘饭",
+        "same": "空气净化器感应灵敏刚在厨房爆炒完客厅机器立马加速净化",
+        "opposite": "净饮机出水慢如老牛拉车接满一杯水得在旁边干站两分钟",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "门铃坏了一直误响半夜把全家人惊醒以为谁敲门",
+        "same": "旺季房费翻了三倍软硬件却连快捷连锁的水准都够不着",
+        "opposite": "全家订的连通房既方便照顾老人又能保有隐私",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "糖醋里脊酸甜比例精准外皮酥脆久放也不回软",
+        "same": "臭豆腐外酥里嫩浇上秘制蒜水汤汁一口爆汁",
+        "opposite": "吃完半小时同行三个人全拉肚子食材卫生堪忧",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "高铁餐车盒饭贵得离谱四十多块钱全是肥油和几根烂白菜",
+        "same": "网约车路线胡乱规划硬往最堵的闹市钻结果迟到错过了面试",
+        "opposite": "高铁复兴号行驶平稳到水杯放在小桌板上纹丝不动",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "花钱寄快递像在赌运气这次彻底被这家公司坑怕了",
+        "same": "贵重陶瓷茶具没垫缓冲送到时在盒里碎成了瓷碴",
+        "opposite": "寄件满额赠送保价券性价比高到让人忍不住夸赞",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 39,
+    "domain": "课程",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "课程",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "全套视频竟然没有倍速播放也没有字幕听得极度痛苦",
+      "text2": "教学大纲严重缩水原定十二个模块最后硬砍掉四个没讲"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "汤包皮厚得像包子嚼起来干巴巴的完全没汤汁",
+        "same": "水煮鱼用的油浑浊发暗吃两口喉咙就开始发痒",
+        "opposite": "虾滑能吃到大颗弹牙虾肉真材实料不含淀粉感",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "寄件时乱塞不需要的保价选项不留神就被多扣十几块钱",
+        "same": "生鲜冰袋早就化成了温水冷链专线纯属挂羊头卖狗肉",
+        "opposite": "大雪封路情况下客服主动致电说明延误原因很坦诚",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "养成材料掉率暗改得低得离谱连刷二十把一个紫件都没出",
+        "same": "音效混音灾难爆炸声震耳欲聋对话台词却小得几乎听不见",
+        "opposite": "试玩版大方放出整整第一章打完毫不犹豫立刻原价入手",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "网约车价格预估透明合理高峰期加价幅度也在可接受范围内",
+        "same": "网约车车厢温度宜人师傅开车稳当不急刹晕车人也睡安稳了",
+        "opposite": "网约车师傅边开车边低头刷视频好几次差点追尾吓出冷汗",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "大堂空调形同虚设办理入住几分钟汗透后背衣服",
+        "same": "连住期间打扫只倒了个垃圾连牙刷和矿泉水都不补",
+        "opposite": "电视支持一键投屏晚上窝在床上看剧真惬意",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 40,
+    "domain": "游戏",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "游戏",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "战斗中切换角色无缝触发合击技连招华丽又充满策略性",
+      "text2": "光影追踪效果惊艳夕阳穿透森林树冠的丁达尔光美如梦境"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "空调暖风制热迅速零下天气进屋几分钟就暖透",
+        "same": "房间配了挂烫机出差西装几分钟就熨得平整",
+        "opposite": "床尾凳布面满是灰尘和油印一屁股坐下去蹭脏裤子",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "谁买谁后悔真心奉劝大家下单前多看看差评千万别冲动",
+        "same": "扫拖机回基站经常对不准充电极片放一晚上直接彻底没电关机",
+        "opposite": "洗烘一体机烘完的衬衫蓬松柔软拿出来直接就能上身",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "整场戏节奏散乱得像一盘沙看得人昏昏欲睡",
+        "same": "镜头语言极其贫乏全靠正反打来回切换对话",
+        "opposite": "温情脉脉的祖孙情拍得不落俗套格外催泪",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "刚坐下没多久店里苍蝇一直在菜盘上空盘旋",
+        "same": "羊肉汤膻味冲天喝了一口实在受不了只好放下勺",
+        "opposite": "开放式明厨一尘不染看着厨师现做特别安心",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "跨省大巴半夜把乘客扔在偏僻高速路口扬长而去极其危险无良",
+        "same": "网约车车况老旧底盘哐当异响安全带卡扣居然还是坏的系不上",
+        "opposite": "整段行程丝滑顺畅把赶路变成了一场真正惬意的移动享受",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 41,
+    "domain": "游戏",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "游戏",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "物理碰撞频繁出丑骑马踩块小石头直接把人弹飞到天际",
+      "text2": "教程漏掉关键核心机制玩到中后期才知道原来还能格挡反击"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "地铁报站语音错乱早报了一站害好几个外地乘客匆忙下错车",
+        "same": "机场值机柜台人手奇缺托运个箱子硬是站着排了近一小时",
+        "opposite": "出租车车内喷了淡雅清香坐垫洁净如新乘车心情格外愉悦",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "如此靠谱省心的物流体验以后寄重要件非它莫属",
+        "same": "急用药品走特快专递隔夜清晨七点便送到了医院门口",
+        "opposite": "丢件核查整整半个月每天换一个客服让我把经过重说一遍",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "店里餐具都在消毒柜里现取摸着还温热干净",
+        "same": "番茄牛腩锅汤汁浓郁酸甜开胃连喝了三碗汤",
+        "opposite": "空调开得极弱店里又闷又热吃饭像在蒸桑拿",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "这部冷门文艺片藏着极其细腻动人的情感宝藏",
+        "same": "多条叙事线在最后二十分钟严丝合缝地收束了",
+        "opposite": "武打替身切镜头太明显正脸侧脸都对不上号",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "电火锅电源线短得离谱插排非得摆在餐桌正中间极不安全",
+        "same": "冰箱能耗虚标实际耗电量是说明书标注的整整两倍多",
+        "opposite": "全套一级能效大家电用了一季电费账单惊喜地降了近三成",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 42,
+    "domain": "游戏",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "游戏",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "本来满怀期待拉朋友一起入坑结果两天全员光速卸载跑路",
+      "text2": "物理引擎极其逼真利用环境机关巧胜强敌乐趣无穷"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "房间备有四种不同材质的枕头可以按需挑选",
+        "same": "免费迷你吧饮料零食每天补齐体验特别大方",
+        "opposite": "衣柜门铰链松脱一拉差点整扇木板砸到脚背上",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "主角光环开得太大中了好几枪还能飞檐走壁",
+        "same": "打光惨白平淡把电影拍出了廉价棚拍广告的质感",
+        "opposite": "色调温暖柔和像冬日午后洒在窗台的阳光",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "承诺的一对一点评沦为复制粘贴的几句空洞鼓励套话",
+        "same": "讲师照本宣科毫无激情声调平得像催眠音频一样难熬",
+        "opposite": "结课作品集点评细致入微帮我拿到了心仪的实习机会",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "长途大巴空调滴冷水中途滴滴答答全淋在我肩膀和外套上",
+        "same": "邮轮靠岸通关组织极度混乱全船游客在烈日下干站排队两小时",
+        "opposite": "高铁商务座独立太空舱平躺休息还配专属通道进站极致享受",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "扫地机器人蠢得像无头苍蝇天天卡在餐椅腿底下嗷嗷求救",
+        "same": "小厨宝储水量小得可怜洗两个盘子水就凉透冬天照样冰手",
+        "opposite": "智能浴霸取暖换气同步风暖柔和冬天洗澡进门暖融融的",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 43,
+    "domain": "游戏",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "游戏",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "哪怕抛开战斗光是在游戏里的海岛散步听海浪都无比惬意",
+      "text2": "单人模式强行塞进需要四人协作的机关孤狼玩家直接卡死"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "实操软件版本陈旧界面跟最新工具完全对不上号没法练",
+        "same": "所谓独家秘籍拆开一看全是搜索引擎首页就能查到的废话",
+        "opposite": "每周一次的答疑直播干货满满连带着解决了课外困惑",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "冰箱外形粗糙门缝高低不平明显错位品控敷衍得令人无语",
+        "same": "电视接口藏在最里面且数量奇少插个机顶盒线都弯折得费劲",
+        "opposite": "壁挂洗衣机专洗宝宝衣物高温煮洗除菌省水又安心",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "网约车司机情绪暴躁一路按喇叭骂街吓得我大气不敢出",
+        "same": "火车硬座车厢过道站满无座乘客连去趟厕所都根本迈不开脚",
+        "opposite": "长途火车软卧包厢宽敞整洁结识了几位趣谈旅友一路欢声笑语",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "这家的抹茶千层苦甜平衡奶油轻盈不糊嘴",
+        "same": "现熬的菌菇汤底鲜美醇厚喝完浑身暖洋洋的",
+        "opposite": "包间最低消费高得离谱菜品质量却跟路边摊无异",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "大闸蟹死蟹包赔通道流畅核实完十分钟便赔付到位",
+        "same": "签收短信附带清晰的存放位置实拍图一眼就能找到",
+        "opposite": "托运的行李箱轮子被暴力摔断拉杆扭曲变形彻底报废",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 44,
+    "domain": "游戏",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "游戏",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "经济系统被工作室脚本彻底冲垮普通玩家刷一月买不起一件装",
+      "text2": "商城皮肤定价贵过本体本体却连基本优化都没做利索"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "老师逐行拆解经典论文带我们真正读懂了科研思路",
+        "same": "讲师备课极其充分每个冷门追问都能信手拈来答清",
+        "opposite": "这门写作课全是玄学大词给不出一条可落地的修改方法",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "洗碗机洗完杯子上留满白蒙蒙水渍油锅边角根本冲不干净",
+        "same": "保修卡写得花里胡哨真坏了却告知核心电机不在免费保修内",
+        "opposite": "这款破壁机加了隔音罩清晨打豆浆再也不怕吵醒邻居",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "每个镜头都在推进故事几乎找不到多余废镜",
+        "same": "历史事件改编尊重史实又不失戏剧张力",
+        "opposite": "动作戏慢动作滥用得让人觉得拖沓又浮夸",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "酒店免费班车整点发车去景区和机场都极其方便",
+        "same": "客房部听说需要多加一床薄被十分钟便送来套好",
+        "opposite": "清晨六点楼下施工队电钻轰鸣彻底毁掉周末美梦",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "小笼包轻轻咬开满口滚烫鲜汁简直太满足",
+        "same": "盐焗鸡皮爽肉滑连骨头缝里都透着淡淡咸香",
+        "opposite": "包间里烟味熏天显然上一波客人刚抽完没散味",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 45,
+    "domain": "游戏",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "游戏",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "操作上限极高但下限宽容新手老手都能各自玩得不亦乐乎",
+      "text2": "载具改装选项丰富细致亲手调校底盘跑出赛道纪录太爽了"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "油泼面热油一激辣子香气瞬间在桌边炸开",
+        "same": "老板娘热情实在添米加汤从来都不收额外费用",
+        "opposite": "锅底越煮越苦涮出来的蔬菜全带着糊锅焦味",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "快递员记住我家有老人每次都特意送到家门口轻放",
+        "same": "春运前夕寄年货回家比预计提前整整两天安全落地",
+        "opposite": "明明备注放丰巢柜偏偏给我扔进几百米外的陌生超市",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "期末突击赶进度一节课塞进整整四章内容谁能消化得了",
+        "same": "考试范围与课堂所讲严重脱节一半题压根没在课上提过",
+        "opposite": "这门跨学科选修课拓宽了我看待复杂问题的全新视野",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "景区观光车路线严重缩水花全价门票只拉到半山腰就赶人下车",
+        "same": "出租车师傅拒载短途听说只去三公里外直接冷脸把我赶下车",
+        "opposite": "景区免费接驳巴士班次密集旺季游客虽多排队却消化得极快",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "小成本奇幻片拍出了令人拍案叫绝的巧思",
+        "same": "反类型叙事打破观众预期带来接连不断的惊喜",
+        "opposite": "演员口齿含糊不清不盯着字幕根本听不懂词",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 46,
+    "domain": "游戏",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "游戏",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "小怪血厚攻高堆砌成海毫无策略乐趣纯靠枯燥刮痧磨时间",
+      "text2": "拍照模式滤镜和景深选项丰富在游戏里都能过足摄影瘾"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "结尾强留悬念想拍续集可正片自己都没讲明白",
+        "same": "所谓的烧脑反转其实全靠隐瞒关键信息耍赖",
+        "opposite": "翻译字幕信达雅连双关语的幽默都翻出来了",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "周末休息日依然照常上门取件不耽误紧急寄样进度",
+        "same": "暴雨天送件大哥宁可自己淋湿也没让纸盒沾半滴水",
+        "opposite": "寄送的食品过期在半路等送到手里已经发霉长毛没法吃",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "实验课仪器半数故障整组人围着一台坏机器干耗一上午",
+        "same": "讲师脾气暴躁问个基础问题就被训斥连这都不懂还来学",
+        "opposite": "老师对零基础同学极度友好从最底层概念耐心铺垫",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "前台算错房费多扣款项退还流程竟让我等了十五天",
+        "same": "退房时发现充电头落在房里两小时后询问竟说没找到",
+        "opposite": "大堂挑高气派满屋绿植艺术品赏心悦目",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "这次跨省多程联运衔接天衣无缝一路顺畅得超乎想象",
+        "same": "轮船客舱整洁宽敞救生设备齐全海面平稳几乎没有晃动感",
+        "opposite": "出租车不打表一口价狮子大开口比正常车费翻了足足三倍",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 47,
+    "domain": "游戏",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "游戏",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "经营模拟链条环环相扣看着荒村一步步繁华成就感爆棚",
+      "text2": "局内掉线重连机制稀烂卡在加载界面转圈直到对局结束判逃跑"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "老师尊重每位学员的节奏从不因基础弱而露出不耐烦",
+        "same": "老师声音富有感染力早八课堂居然全程没一个人打盹",
+        "opposite": "结课问卷还没发群里就先被踢了出来售后态度令人寒心",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "鲜花在车厢捂得枯萎发黑送出去实在丢人现眼",
+        "same": "收件地址写得清清楚楚还是被糊涂送去了三公里外的小区",
+        "opposite": "包裹暂存驿站五天免费保管出差回来取件从容不迫",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "家电",
+        "first_pol": "neg",
+        "first": "吹风机塑料味刺鼻开高热档吹两分钟机身烫得根本握不住",
+        "same": "洗衣机门胶圈藏污纳垢发黑发霉洗完衣服反而沾着一股臭泥味",
+        "opposite": "电热毯分区独立控温左右两边可以各自调到舒服的温度",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "行政酒廊傍晚简餐品质出众甜点红酒都很讲究",
+        "same": "落地窗正对江面夜景璀璨得让人挪不开眼",
+        "opposite": "床头柜抽屉里还塞着前面客人丢弃的用过的纸巾",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "配角虽然戏份不多却成为整部电影的点睛之笔",
+        "same": "灾难来临前压抑的氛围铺垫得极具窒息感",
+        "opposite": "明明五分钟能讲清的误会硬生生拖了四十分钟",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 48,
+    "domain": "家电",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "家电",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "吸尘器绿光显尘功能太实用地砖上的细灰瞬间无所遁形",
+      "text2": "投影仪亮度虚标得离谱稍微有点环境光画面就泛白看不清"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "景区环保游船电动静音毫无柴油呛味沉浸式赏山水美极了",
+        "same": "景区观光小火车复古可爱穿梭在花海间拍照出片率超高",
+        "opposite": "出租车后排坐垫弹簧塌陷外露坐一路屁股硌得生疼无比难受",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "加急文件走航空件从华南到东北不到二十小时签收",
+        "same": "异地退换货上门取件与新件送达无缝衔接省心省力",
+        "opposite": "物流追踪页面彻底瘫痪一整周什么信息都刷不出来",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "麻婆豆腐麻辣鲜香嫩滑烫口下饭功力一流",
+        "same": "端上来的铁板牛柳滋滋作响嫩滑得入口即化",
+        "opposite": "清蒸蟹肉空壳瘪瘦吃起来发苦显然死掉很久了",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "镜前补光灯柔和自然女生早上化妆特别方便",
+        "same": "床边贴心放了助眠耳塞和蒸汽眼罩好感度飙升",
+        "opposite": "花洒支架坏了只能全程一只手举着喷头狼狈洗澡",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "生硬塞进来的搞笑角色严重破坏了影片紧张气氛",
+        "same": "转场生硬突兀前一场还在哭下一秒突然跳去聚餐",
+        "opposite": "群像戏里哪怕只有几句词的小人物也鲜活讨喜",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 49,
+    "domain": "家电",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "家电",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "燃气热水器水温忽冷忽热洗澡像在体验冰火两重天太折磨人",
+      "text2": "烘干机排气散发浓重塑胶异味烘出来的被套闻着让人头晕"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "刷卡控梯管理严格单身女生独住安全感满满",
+        "same": "高速无线网络全程稳定视频会议一点都没卡顿",
+        "opposite": "卫生间洗手池下水慢得洗把脸盆里就蓄满脏水",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "这门设计课教的全是老土过时的审美观做出来土得掉渣",
+        "same": "课程有效期短得离谱才三个月没看完就锁死逼你续费",
+        "opposite": "全套课程体系完整闭环学完已经能独立承接实战任务",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "交通衔接稀烂处处受阻比原定时间足足晚了半天才狼狈抵达",
+        "same": "地铁早高峰闸机频频吞卡报错后面排起长龙急得上班全迟到",
+        "opposite": "航班改签手续在手机上点两下免费办妥客服响应迅速利落",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "打包盒收费昂贵盖子却扣不严实一路漏得满袋子汁",
+        "same": "蒸蛋老得像蜂窝煤表面坑坑洼洼吃着满口水汽",
+        "opposite": "双皮奶奶味醇厚入口绵密红豆煮得沙软香甜",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "美术风格杂乱无章古典和现代元素生硬混搭",
+        "same": "实在想不出还有什么理由向任何人推荐这部烂片",
+        "opposite": "动画里的水墨山河每一帧都美得像卷轴画",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 50,
+    "domain": "家电",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "家电",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "微波炉门扣生涩卡顿按十下开关才勉强弹开一次极其费劲",
+      "text2": "电火锅升温猛火力稳冬天在家涮肉吃着热气腾腾太幸福"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "投诉派件员态度恶劣后反遭对方打电话过来言语威胁",
+        "same": "快递员说话横冲直撞提醒轻放还冲我翻白眼摔箱子",
+        "opposite": "寄回老家的换季厚棉被抽真空压缩打包严实又省钱",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "多结局分支真正受前期抉择影响二周目重玩价值极高",
+        "same": "生存建造玩法细节考究从生火取暖到防御尸潮步步惊心",
+        "opposite": "每日清日常像上班打卡漏登一天进度就被甩开一大截",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "肉片切得薄到透光一盘里面大半都是配菜豆芽",
+        "same": "炖牛腩筋头巴脑咬都咬不动牙口不好根本吃不了",
+        "opposite": "现烤蛋挞酥皮层层起酥蛋液嫩滑如布丁一般",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "剧情高度雷同照搬国外老片连桥段都懒得换",
+        "same": "叙事视角混乱一会跟甲走一会又抛下不管",
+        "opposite": "剧本把沉重的社会议题讲得深入浅出很有温度",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "航空公司遇天气备降后迅速安排星级酒店和餐食安抚极到位",
+        "same": "共享电动车电量充足头盔干净戴上骑行去周边古镇太方便",
+        "opposite": "从进站到下车没有一个环节让人省心体验差到无话可说",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 51,
+    "domain": "家电",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "家电",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "立式空调出风广角送风整个大客厅五分钟就清凉下来",
+      "text2": "用不到半年忍无可忍直接低价挂二手处理掉眼不见为净"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "灾难场面小家子气群演统共看着不到二十个人",
+        "same": "角色成长全靠一句顿悟台词没有任何过程支撑",
+        "opposite": "反派角色刻画得立体复杂令人唏嘘不已",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "无内购纯买断良心定价后续免费更新还送了大型资料片",
+        "same": "赛季制改动倾听社区呼声冷门职业加强后百花齐放",
+        "opposite": "刚进入主城帧率就骤降到十几帧画面卡得像在翻幻灯片",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "讲课条理混乱东一榔头西一棒槌听完脑子一团浆糊",
+        "same": "音画不同步差了整整三秒听着声音看着错位画面难受极了",
+        "opposite": "助教在讨论区响应神速连深夜提问次晨都有详答",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "充电插座松垮垮的插头插上去一碰就掉完全充不进",
+        "same": "烧水壶底部结满厚厚水垢还漂着不明白色絮状物",
+        "opposite": "地下车库自带快充桩开电车自驾过来省心极了",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "早高峰地铁加开区间快车拥挤度明显缓解通勤舒服多了",
+        "same": "租用房车营地水电桩齐全夜晚停在湖畔看银河浪漫得难忘",
+        "opposite": "航班临时更换最远登机口狂奔两公里才气喘吁吁赶在关门前",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 52,
+    "domain": "家电",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "家电",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "电水瓶恒温保温一整天随时都能倒出合适温度的温开水",
+      "text2": "洗地机贴边滚刷把踢脚线墙角积灰全都扫得干干净净"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "古镇客栈院子种满多肉植物坐着晒太阳无比治愈",
+        "same": "早餐烘焙区牛角包酥脆掉渣现磨豆浆香醇顺滑",
+        "opposite": "楼层走廊监控坏了好几个晚归走过去心里直发毛",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "出行",
+        "first_pol": "pos",
+        "first": "铁路候补购票成功兑现还贴心给同行的家人安排了连座",
+        "same": "机场快轨二十分钟直抵市中心干净快捷完全告别堵车焦虑",
+        "opposite": "公交车空调开到最大冷气直吹头顶吹完下车直接感冒发烧",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "根本没打过一通电话系统却直接显示本人已签收",
+        "same": "水果礼盒被重物压得汁水横流拆箱一看一半都烂出水了",
+        "opposite": "快递员态度和善每次打招呼都让人觉得格外舒心",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "油焖大虾个头硕大虾壳红亮酱汁浓郁舔手指",
+        "same": "烤茄子蒜泥铺得厚实软糯入味连皮都刮干净了",
+        "opposite": "凉面放了太多醋酸得呛嗓子芝麻酱稀如清水",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "装备词条直观明了不用拿着计算器算半天也能配出强力套装",
+        "same": "塔防关卡融合地形改造每次排兵布阵都在考验奇思妙想",
+        "opposite": "强制联网的单机玩法一断网就把我辛辛苦苦打的进度直接踢出",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 53,
+    "domain": "家电",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "家电",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "投影仪自动对焦频频跑虚看半小时电影手动调了五六回焦距",
+      "text2": "蓝牙音箱低频扎实人声温润小巧体积爆发出惊人声场"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "老师批改论文极其细致连标点格式和逻辑衔接都帮改",
+        "same": "课程定价亲民内容扎实远比动辄上万的培训班良心得多",
+        "opposite": "班主任报名之前嘘寒问暖缴费之后发消息三天不回一句",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "炸猪排回锅油炸过表皮硬得硌牙还透着哈喇味",
+        "same": "牛肉面里找遍全碗统共只有薄薄两片碎肉屑",
+        "opposite": "这家早茶的凤爪蒸得软糯脱骨豉香浓郁",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "整部电影枯燥乏味坐在影厅里每一分钟都备受煎熬",
+        "same": "节奏慢得像蜗牛爬前半小时几乎没有任何推进",
+        "opposite": "科幻片里的伦理追问深刻有力值得二刷细品",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "宣传的免费接机临时要求加收过路费坐地起价太坑",
+        "same": "隔音薄如纸片楼下酒吧低音炮震到凌晨三点才停",
+        "opposite": "电动窗帘开合顺滑清晨拉开阳光瞬间洒满全屋",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "从玩法设计到运营策略全在逼退玩家凉得这么快一点不冤",
+        "same": "关卡设计恶意堆怪狭窄走廊里塞满远程狙击手纯属恶心人",
+        "opposite": "养成资源获取途径平滑不氪金慢慢玩也能培养满配队伍",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 54,
+    "domain": "家电",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "家电",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "智能马桶盖座圈温润水洗温和烘干舒适卫生间幸福感倍增",
+      "text2": "做工严丝合缝按键阻尼细腻处处体现大厂品控的扎实功底"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "生腌膏蟹冰凉嫩滑蒜香微辣吃起来毫无腥气",
+        "same": "桂花酒酿圆子清甜温润饭后喝一碗舒坦极了",
+        "opposite": "生蚝个头小得可怜蒜蓉发苦吃着满嘴沙子",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "投诉渠道形同虚设工单提交完每次都被系统自动关闭",
+        "same": "派送电话响了半秒秒挂系统立马标成联系收件人失败",
+        "opposite": "代收货款结算准时透明做小生意用这家合作很踏实",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "像素风描绘的雨夜赛博小巷细节密度高得令人惊叹",
+        "same": "文字排版清爽字体大小适中在掌机小屏上读起来也毫无压力",
+        "opposite": "帧生成画面拖影撕裂严重一转动镜头人物边缘就糊成鬼影",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "学完这门课我的工作效率肉眼可见提升了一大截",
+        "same": "案例数据真实鲜活做完分析立刻体会到工具的威力",
+        "opposite": "课程结构松散拼盘感极重像把几个无关讲座硬凑成一门",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "紧凑的密室逃脱设定从头燃到尾毫不拖泥带水",
+        "same": "台词金句频出却丝毫不显刻意说教",
+        "opposite": "职场细节错漏百出显然主创根本没做过调研",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 55,
+    "domain": "家电",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "家电",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "冰箱冷藏室蔬菜冻伤结冰串味严重西瓜切开全是大蒜味",
+      "text2": "电视系统卡顿迟钝按一下方向键隔两秒光标才挪动急死人"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "寄往高校的包裹直达宿舍楼下指定点不用出校门奔波",
+        "same": "电子面单隐私加密隐藏了手机号中间数字保护到位",
+        "opposite": "寄件体验烂得让人火大白白浪费时间又蒙受实物损失",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "课后讨论区形同虚设半年前的提问至今还挂着零回复",
+        "same": "这门高阶课挂羊头卖狗肉讲的全是初中生都懂的皮毛",
+        "opposite": "打心底庆幸选了这门课已经迫不及待推荐给学弟学妹了",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "蒜泥白肉切得薄如蝉翼红油香而不燥爽口极了",
+        "same": "手打柠檬茶茶香清爽冰块融化后依然够味",
+        "opposite": "炒腰花骚味没去干净端上来一股怪味直冲脑门",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "出行",
+        "first_pol": "neg",
+        "first": "航班半夜备降异地机场无人出面解释数百名旅客干坐大厅到天明",
+        "same": "高铁静音车厢里旁边乘客外放短视频震天响乘务员根本不管",
+        "opposite": "机上娱乐屏幕清晰片源丰富连看两部院线新片就到目的地了",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "支线角色对话啰嗦废话连篇还没法加速按确认键按到手酸",
+        "same": "逼氪套路吃相极其难看不买高价礼包连主线普通怪都打不过",
+        "opposite": "今年最不后悔的一笔娱乐开销每小时快乐成本低到感人",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 56,
+    "domain": "出行",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "出行",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "网约车全程不乱超车不玩手机路线完全跟着导航走踏实极了",
+      "text2": "城际动车发车密度极高随买随走像坐公交一样轻松自在"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "公司批量寄件客服安排专车定时上门拉货省时省力",
+        "same": "清晨寄出的加急合同傍晚前就稳稳交到了对方手上",
+        "opposite": "包裹在距离我家五百米的网点卡了一周就是不肯派送",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "宠物友好酒店还准备了食盆和垫子带狗出行超省心",
+        "same": "酒店私家沙滩沙质细腻人少清净度假感拉满",
+        "opposite": "衣柜里飘出一股樟脑丸混霉菌的怪味衣服都没敢挂",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "开头故弄玄虚铺了一大堆最后圆不回来直接烂尾",
+        "same": "怪物建模粗糙塑料感十足不仅不吓人反而好笑",
+        "opposite": "音乐剧翻拍在大银幕上释放出加倍的感染力",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "精编题库难度分层清晰刷完后考试下笔如有神助",
+        "same": "每单元设置的小挑战趣味十足让人越学越停不下来",
+        "opposite": "每节课重复回顾前情耗掉半小时纯属凑时长敷衍了事",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "锅贴煎糊了大半边焦黑发苦居然还好意思端出来",
+        "same": "餐桌底下一地垃圾上一桌吃剩的骨头都没清扫",
+        "opposite": "地道肠粉薄如蝉翼米香十足酱汁咸鲜不发苦",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 57,
+    "domain": "出行",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "出行",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "地铁站配备多语言导览屏外地游客照着指示也能轻松换乘",
+      "text2": "共享电动车电量虚标显示剩一半骑到半路突然断电推得满头汗"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "全片没有一个多余人物每条支线都服务于主题",
+        "same": "整场戏一气呵成看完浑身通透酣畅淋漓",
+        "opposite": "为了凑合家欢结局把前面的铺垫全都推翻了",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "音游谱面踩点精准丝滑连击特效绚丽却丝毫不挡视线",
+        "same": "国风仙侠场景壮阔瑰丽御剑飞过云海那一刻鸡皮疙瘩起来了",
+        "opposite": "联机必须绑定繁琐第三方账号登录半天验证码都收不到",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "温泉池漂浮着落叶与油膜水温凉飕飕的毫无体验感",
+        "same": "书桌窄得连笔记本电脑摊开鼠标都没地方放",
+        "opposite": "退房后免费延迟两小时让我们午休完再从容出发",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "网点积压严重老板干脆摆烂让收件人自己钻仓库里翻找",
+        "same": "给老人买的重箱子扔在小区南门不管老人根本搬不动",
+        "opposite": "大促期间买了几十单这家承运的件全都最先送到家",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "卤味咸得齁嗓子吃完一晚上喝了三大杯水还渴",
+        "same": "拌面里的肉臊子发酸坏味明显放隔夜没处理",
+        "opposite": "过桥米线高汤滚烫配菜摆满一桌仪式感十足",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 58,
+    "domain": "出行",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "出行",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "网约车师傅一路频繁急加速重刹车坐完十分钟头晕想吐",
+      "text2": "网约车司机拒绝开空调三十八度高温车里像蒸笼一样难熬"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "老师讲到自己卡壳的地方居然强行圆谎把错的硬说成对的",
+        "same": "录播画面频繁掉帧讲师鼠标点哪儿根本看不清跟得眼花",
+        "opposite": "这门统计课让我彻底摆脱了对概率分布的畏难情绪",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "烘碗消毒柜紫外线加巴氏双杀菌木筷子放进去也不开裂",
+        "same": "变频空调静音效果绝佳夜间睡眠模式几乎听不见任何风声",
+        "opposite": "热水器内胆漏水把刚装好的吊顶全泡烂售后却推托不管赔",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "大堂自助办理机刷证十秒出房卡完全不用排队",
+        "same": "走廊铺着厚实羊毛毯推行李经过几乎毫无声响",
+        "opposite": "迷你吧价目表藏在角落喝了一罐可乐结账竟收三十",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "账单算错金额提出核对时收银员居然还不耐烦",
+        "same": "毛血旺里面全是豆芽白菜鸭血和毛肚数着片给",
+        "opposite": "招牌毛血旺配菜给得超足鸭血嫩滑毛肚脆爽",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "绿幕抠图边缘毛糙得像十年前的廉价网剧",
+        "same": "悬念铺垫太长揭底时却索然无味让人大失所望",
+        "opposite": "喜剧外衣之下藏着对普通人尊严的深切关怀",
+        "initial_label": 1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 59,
+    "domain": "出行",
+    "target_combo": "NN",
+    "target_r": 1,
+    "target": {
+      "domain": "出行",
+      "combo": "NN",
+      "pol1": "neg",
+      "pol2": "neg",
+      "r": 1,
+      "text1": "自驾高速遇到导航导错封闭路段在荒郊野岭绕黑路一小时",
+      "text2": "出租车找零混进假币下车才发现回头根本无处说理气得跳脚"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "易碎红酒用定制充气柱逐瓶包裹跨省运输滴酒未洒",
+        "same": "跨国文件投递全程双语追踪签收底单清晰可查",
+        "opposite": "外包装油污满布像是和其他破漏的机油件混压在一起",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "双人合作解谜默契配合闯关成功时两人击掌欢呼太开心",
+        "same": "技能树支持随时免费洗点大胆尝试各种流派毫无试错成本",
+        "opposite": "号称多结局其实只是最后换了三句不同旁白毫无实质区别",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "大牌云集却个个在走过场毫无化学反应",
+        "same": "反派动机幼稚可笑根本撑不起整场危机冲突",
+        "opposite": "动物特效毛发毕现眼神甚至带着灵性",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "餐饮",
+        "first_pol": "pos",
+        "first": "炭烤鳗鱼外皮微焦刷的秘制酱汁甜咸正好",
+        "same": "鲜榨玉米汁浓稠香甜完全喝得出无添加的原味",
+        "opposite": "排骨全是碎骨头茬子几乎咬不到几口正经肉",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "制冷冰箱净味模块真有效榴莲和蛋糕同放竟然丝毫不串味",
+        "same": "燃气灶蓝焰稳定聚能防风汤汁溢锅自动熄火安全感满满",
+        "opposite": "智能电器的手机应用闪退频发折腾半小时死活连不上家庭网络",
+        "initial_label": 1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 60,
+    "domain": "出行",
+    "target_combo": "PP",
+    "target_r": 1,
+    "target": {
+      "domain": "出行",
+      "combo": "PP",
+      "pol1": "pos",
+      "pol2": "pos",
+      "r": 1,
+      "text1": "自驾导航车道级指引精准复杂立交桥一个岔口都没走错",
+      "text2": "高铁座位下方插座与充电口齐备一路敲电脑电量稳稳满格"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "酒店",
+        "first_pol": "pos",
+        "first": "商务中心免费打印登机牌和文件解了燃眉之急",
+        "same": "房间里配有加湿器和空气净化器北方冬天太受用",
+        "opposite": "空调吹出的风带着浓重霉味开十分钟喉咙就发干",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "电影",
+        "first_pol": "neg",
+        "first": "过度依赖旁白解释剧情仿佛把观众当成傻瓜",
+        "same": "道具假得离谱金属兵器挥起来竟然微微发颤",
+        "opposite": "影片对职场困境的刻画真实犀利引起强烈共鸣",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "课程",
+        "first_pol": "neg",
+        "first": "老师备课多年不更新课件页脚还留着八年前的旧日期",
+        "same": "老师语速快如连珠炮刚记下前一句板书就已经被擦光了",
+        "opposite": "毫无疑问这是我大学四年收获最大的一门宝藏好课",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "物流",
+        "first_pol": "pos",
+        "first": "售后专员主动回访确认赔付到账服务意识真到位",
+        "same": "同城闪送半小时穿越半个城区解了忘带钥匙的燃眉之急",
+        "opposite": "高价寄出的加急文件迟到两天直接导致我错过了投标截止",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "吸顶灯显色指数极高无频闪客厅光色温润看着特别舒服",
+        "same": "厨余垃圾处理器研磨细腻静音下水道再也没堵过也没异味",
+        "opposite": "电视每次开机强制播放四十秒关不掉的广告气得想砸遥控器",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 61,
+    "domain": "出行",
+    "target_combo": "PN",
+    "target_r": -1,
+    "target": {
+      "domain": "出行",
+      "combo": "PN",
+      "pol1": "pos",
+      "pol2": "neg",
+      "r": -1,
+      "text1": "地铁强冷弱冷车厢分区明确怕冷星人终于找到救星车厢",
+      "text2": "飞机客舱灯光坏了一直高频闪烁整段航程晃得人头昏脑涨"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "社交公会氛围友善融洽老玩家热心带新人下副本不嫌弃",
+        "same": "射击枪械后坐力与换弹动作拟真度高打靶手感爽快无比",
+        "opposite": "声效单调重复砍一小时怪全是同一声闷响听得耳朵起茧子",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "退房查房拖拖拉拉非说少了一条毛巾扯皮半小时",
+        "same": "房间角落藏着几只死蟑螂和蜘蛛网卫生糟糕透顶",
+        "opposite": "衣柜自带感应灯和防滑木衣架细节相当到位",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "锅包肉硬得崩牙醋味刺鼻呛得人连打好几个喷嚏",
+        "same": "生煎包咬开全是厚皮里面汤汁干得一滴不剩",
+        "opposite": "酸汤肥牛金汤酸辣提神肥牛卷细嫩没有碎渣",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "物流",
+        "first_pol": "neg",
+        "first": "驿站货架乱成垃圾堆包裹堆得一人高找个件像大海捞针",
+        "same": "包裹绕了大半个中国跑偏路线等拿到手已经彻底用不上了",
+        "opposite": "农村电商件隔日就到老家父母赞不绝口说真方便",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "电烤箱独立上下管控温烘焙戚风蛋糕一次成功不塌腰不开裂",
+        "same": "冰箱宽幅变温区能按季节在冷藏软冻间自由切换实用极了",
+        "opposite": "新买的电饭煲内胆才用两个月涂层就开始起泡剥落沾锅底",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  },
+  {
+    "group": 62,
+    "domain": "出行",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "出行",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "折腾一整天筋疲力尽发誓以后再也不会选这家航司和这条路线",
+      "text2": "租车保险理赔透明小擦碰免赔额清晰没有扯皮扯淡的隐形坑"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "游戏",
+        "first_pol": "pos",
+        "first": "潜行暗杀路线设计了七八种解法高自由度玩得太上头",
+        "same": "隐藏房间与环境叙事巧妙绝伦探索每个角落都有惊喜回报",
+        "opposite": "年度最令人失望的翻车大作白瞎了这么好的原始题材创意",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 2,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "热水器容量极小冲五分钟水温骤降冻得浑身起鸡皮",
+        "same": "窗帘轨道卡死拉不严实清晨强光直刺眼皮没法赖床",
+        "opposite": "早餐厅明档厨师现摊的煎饼酥脆热乎特别受欢迎",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "餐饮",
+        "first_pol": "neg",
+        "first": "菜里飘着一小块塑料包装纸碎屑实在太离谱了",
+        "same": "鲜榨果汁兑了一大半糖水喝着一股人工香精味",
+        "opposite": "铁锅炖大鹅贴在锅边的玉米饼吸满汤汁太香了",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 4,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "这门写作课的同伴互评机制让我看清了自身行文毛病",
+        "same": "声音清晰沉稳语速不疾不徐听两小时耳朵也不累",
+        "opposite": "这门课耗费了我整整两个月周末结果一点实用本领没涨",
+        "initial_label": 1,
+        "base_relation": 1
+      },
+      {
+        "slot": 5,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "空调手机远程提前开机夏天下班一推家门就是清凉世界",
+        "same": "智能窗帘电机轻柔低噪手机定时早起拉开唤醒太惬意",
+        "opposite": "电动剃须刀刀网发烫刮得下巴泛红起疹还老夹扯胡须生疼",
+        "initial_label": -1,
+        "base_relation": 1
+      }
+    ]
+  },
+  {
+    "group": 63,
+    "domain": "出行",
+    "target_combo": "NP",
+    "target_r": -1,
+    "target": {
+      "domain": "出行",
+      "combo": "NP",
+      "pol1": "neg",
+      "pol2": "pos",
+      "r": -1,
+      "text1": "机场贵宾厅人满为患连张空椅子都找不到吃食只剩冷硬饼干",
+      "text2": "网约车顺风车车主健谈礼貌顺路带我直达小区门口省心划算"
+    },
+    "history": [
+      {
+        "slot": 1,
+        "domain": "电影",
+        "first_pol": "pos",
+        "first": "海难求生那段特效逼真得让人忘了是在演戏",
+        "same": "法庭终审宣判那刻全场观众忍不住自发鼓掌",
+        "opposite": "台词拗口又做作现实里根本没人这么说话",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 2,
+        "domain": "课程",
+        "first_pol": "pos",
+        "first": "老师提前收集大家困惑在课堂上集中拆解针对性极强",
+        "same": "助教整理的高频错题合集简直是考前救命宝典",
+        "opposite": "实验材料自费采购清单贵得吓人报名时压根只字未提",
+        "initial_label": 1,
+        "base_relation": -1
+      },
+      {
+        "slot": 3,
+        "domain": "游戏",
+        "first_pol": "neg",
+        "first": "服务器维护毫无预警正打到关键排位赛直接强踢下线判负",
+        "same": "官方偷偷削弱平民强力套路却对氪金超模道具视而不见",
+        "opposite": "每一次小版本迭代都在锦上添花肉眼可见制作组的用心",
+        "initial_label": -1,
+        "base_relation": 1
+      },
+      {
+        "slot": 4,
+        "domain": "家电",
+        "first_pol": "pos",
+        "first": "洗烘套装上下叠放稳固节省了大片阳台空间实用又美观",
+        "same": "厨师机揉面强劲稳重十分钟出膜做吐司省去手揉酸痛",
+        "opposite": "空调导风板滴水不止墙面刷的白漆被淋出一道难看黄水渍",
+        "initial_label": -1,
+        "base_relation": -1
+      },
+      {
+        "slot": 5,
+        "domain": "酒店",
+        "first_pol": "neg",
+        "first": "外卖不让送上楼也不提供机器人只能大冷天下楼拿",
+        "same": "楼道灭火器箱积满灰尘应急灯干脆不亮隐患重重",
+        "opposite": "窗外山林青翠清晨听着鸟鸣醒来心旷神怡",
+        "initial_label": -1,
+        "base_relation": -1
+      }
+    ]
+  }
+]
