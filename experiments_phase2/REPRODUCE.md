@@ -61,7 +61,7 @@ python experiments_phase2/test_paths.py
 
 本机推理环境为 Python 3.9.13、PyTorch 2.8.0.dev20250318+cu128、NumPy 1.23.5 和 SciPy 1.9.3。模型脚本自动定位 [第一阶段源码](../experiments_phase1/src/)。请使用项目自有可信权重，加载前会校验文件摘要。
 
-本仓库沿用原有二进制忽略规则，未提交 `last.pt`。主实验需要 `experiments_phase1/artifacts/cont-{137,419,827}-B/last.pt`，补充实验还需要相应的 `alt` 三个文件。权重记录见 [主实验配置](protocol.json) 及[第一阶段清单](../experiments_phase1/analysis/phase1_final_manifest.json)。重新训练得到的文件可能具有不同摘要，不能直接当作这六份冻结权重。没有权重时可复核已发表的逐组统计和小模型测试，无法从头复算这批前向输出。
+按[仓库首页的下载与恢复步骤](../README.md#checkpoints)从 GitHub Releases 获取 `last.pt`。主实验和角度复核需要 `phase1-cont.zip`，历史隔离实验还需 `phase1-alt.zip`。检查点恢复在 `experiments_phase1/artifacts/<模型族>-<种子>-B/last.pt`。权重摘要见[主实验配置](protocol.json)和[第一阶段清单](../experiments_phase1/analysis/phase1_final_manifest.json)。只复核逐组统计和小模型测试时无需下载权重。
 
 下列命令把复跑结果放在本地忽略目录 `work`，以保留已提交的数据。仅有 CPU 时可为推理脚本指定 `--device cpu`。
 

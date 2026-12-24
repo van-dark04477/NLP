@@ -2,6 +2,8 @@
 
 **多任务上下文中的学习规则识别、迁移与泛化归因**
 
+[下载阶段 I 冻结权重](#checkpoints) · [阶段 II 实验报告](experiments_phase2/README.md)
+
 ## 阶段 II · 历史证据在何时整合？
 
 在冻结的数值 Transformer 上，先禁止 8 个历史任务互相读取，再让新目标读取全部任务。主模型在训练区中心附近仍保留相对零预测 **90.5%** 的收益，但 MSE 从 0.5370 升至 0.5809。在配对旋转到的留出角度上，MSE 反而从 0.6594 降至 0.6319。另一批样本的单位半径探针显示，平均绝对角误差从 28.55° 降至 21.53°。改用四个缺口的训练布局后，隔离在该窗口使误差上升。
@@ -86,7 +88,7 @@ NLP/
     └── artifacts/                           # 各训练条件的 progress.json、telemetry_*.json 与 MT 诊断 JSON
 ```
 
-> **关于大文件与版权排除说明**：为保持公开仓库轻量（约 5 MB）与版权合规，`.gitignore` 排除了本地约 1.2 GB 的二进制权重（`*.pt`）、中间预测缓存分片（`*.npz`）、本地临时缓存（`cache/`）以及 `ICL/` 中的第三方已发表论文 PDF；全部原始统计 JSON、训练轨迹、超参配置与 18 组锁定模型的 SHA-256 指纹（[phase1_final_manifest.json](experiments_phase1/analysis/phase1_final_manifest.json)）均已完整纳入仓库，可在单张 8 GB 显卡上约 **1.7 小时**内从零复现。
+> 模型检查点单独通过 [GitHub Releases](https://github.com/van-dark04477/NLP/releases) 分发，见[下载与恢复](#checkpoints)。Git 历史保留统计结果、配置和 [18 份原始权重的 SHA-256 清单](experiments_phase1/analysis/phase1_final_manifest.json)。模型二进制、中间预测缓存和第三方论文 PDF 不随源码分发。
 
 ---
 
@@ -117,6 +119,43 @@ NLP/
 ### 环境依赖
 - **Python 3.9+**，`numpy`、`scipy`、`matplotlib`、`torch >= 2.6`（实测环境：PyTorch `2.8.0+cu128` + CUDA 12.8，单张 RTX 5060 Laptop 8 GB）。
 - 完整依赖与运行方式参见 [docs/EXPERIMENT_GUIDE.md](docs/EXPERIMENT_GUIDE.md) 与 [experiments_phase1/README.md](experiments_phase1/README.md)。
+
+<a id="checkpoints"></a>
+### 下载与恢复 18 份冻结检查点
+
+只重算统计表和图时，直接使用[阶段 II 复现指南](experiments_phase2/REPRODUCE.md)。要复跑模型前向，请从 [phase1-checkpoints-v1 发布页](https://github.com/van-dark04477/NLP/releases/tag/phase1-checkpoints-v1) 下载 `SHA256SUMS.txt` 和所需 ZIP。每包包含种子 137、419、827 的原始 `last.pt`，保留优化器及随机状态。六包共约 726 MB，解压后约 783 MB。
+
+| 用途 | 下载文件 |
+|---|---|
+| 阶段 II 主实验、角度复核 | `phase1-cont.zip` |
+| 阶段 II 历史隔离及配对旋转 | `phase1-cont.zip` 和 `phase1-alt.zip` |
+| 阶段 I 其他模型 | 按需选择 `phase1-two.zip`、`phase1-bank.zip`、`phase1-fixed.zip` 和 `phase1-mt.zip` |
+
+在仓库根目录运行以下 PowerShell 命令，或手动把附件放入同一目录。下载全套时使用 GitHub CLI。
+
+```powershell
+gh release download phase1-checkpoints-v1 --repo van-dark04477/NLP --pattern 'phase1-*.zip' --pattern 'SHA256SUMS.txt' --dir experiments_phase1/cache/phase1-checkpoints-v1
+```
+
+在干净的仓库副本中执行以下步骤，先校验 ZIP，再将文件恢复到原始路径，最后按训练清单逐一校验。若只下载了部分模型，请把 `$models` 改成相应列表。已有同名文件时请先核对或备份，脚本不会强制覆盖。
+
+```powershell
+$dir = 'experiments_phase1/cache/phase1-checkpoints-v1'
+$models = @('two', 'cont', 'alt', 'bank', 'fixed', 'mt')
+$manifest = Get-Content -Raw -Encoding UTF8 'experiments_phase1/analysis/phase1_final_manifest.json' | ConvertFrom-Json
+foreach ($family in $models) {
+    $name = "phase1-$family.zip"
+    $zip = Join-Path $dir $name
+    $sum = Get-Content "$dir/SHA256SUMS.txt" | Where-Object { $_.EndsWith("  $name") }
+    if (-not $sum -or (Get-FileHash $zip -Algorithm SHA256).Hash -ne ($sum -split '  ')[0]) { throw "Bad ZIP: $name" }
+    Expand-Archive -LiteralPath $zip -DestinationPath . -ErrorAction Stop
+    foreach ($m in $manifest.models | Where-Object { $_.env -eq $family }) {
+        $pt = "experiments_phase1/artifacts/$family-$($m.seed)-B/last.pt"
+        if ((Get-FileHash $pt -Algorithm SHA256).Hash -ne $m.sha256) { throw "Mismatch: $pt" }
+        Write-Output "OK  $pt"
+    }
+}
+```
 
 ### 从零复现核心流水线（约 1.7 GPU 小时）
 
