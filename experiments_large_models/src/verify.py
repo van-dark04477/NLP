@@ -97,6 +97,16 @@ def audit(index, stage):
             assert all(v[0] == detail["by_combo_paired"][c]["pass"] for c, v in counts.items())
             assert (sum(both) >= 116 and min(both) >= 26) == detail["passed"]
             detail["both_one_neither"] = counts
+            orders = defaultdict(Counter)
+            by_pair = defaultdict(dict)
+            for q in actual:
+                if side and q["a"] != side:
+                    continue
+                order = q["s"] if side else q["orientation"]
+                by_pair[q["combo"], q["pair_id"]][order] = baseline.pred_str(q["g"])
+            for (combo, _), answers in by_pair.items():
+                orders[combo][answers[1] + "/" + answers[-1]] += 1
+            detail["paired_predictions"] = dict(orders)
         assert summary["passed"] == all(v["passed"] for _, _, v in views)
     return path, summary, run, lock
 
@@ -138,6 +148,13 @@ def report(summary, run, lock):
             for c, name in zip(baseline.COMBOS, ("正正","负负","正负","负正")):
                 both, one, neither = v["both_one_neither"][c]
                 text.append(f"| {side} | {name}（{c}） | {both} | {one} | {neither} | {'是' if both>=26 else '否'} |")
+        for side, v in views:
+            stuck = {c: (pred["A/A"], pred["B/B"]) for c, pred in v["paired_predictions"].items()}
+            a = sum(x for x,y in stuck.values())
+            b = sum(y for x,y in stuck.values())
+            if a+b:
+                text += ["", f"{side}中，两问的正确答案应互换，模型却连续选 A 的有 {a} 对，连续选 B 的有 {b} 对。"
+                         + "各组连续选同一字母的对数为 " + "、".join(f"{c} {x+y}" for c,(x,y) in stuck.items()) + "。"]
         text += ["", f"按单问统计，答对 {d['single_correct']}/{run['count']}（{d['single_acc']:.2%}），"
                  f"平分 {d['tie_count']} 次，选择 A 的比例为 {d['pred_A_rate']:.2%}。"]
         if stage == "gate2":
@@ -153,7 +170,7 @@ def report(summary, run, lock):
                 if not fail:
                     continue
                 keys = ("ori_pos","ori_neg") if stage=="gate1" else ("pos_rule","neg_rule")
-                rule = "相同选 A、相同选 B" if stage=="gate1" else f"首标签 {fail['side']} 下的正向、反向规则"
+                rule = "“相同选 A”“相同选 B”" if stage=="gate1" else f"首标签 {fail['side']} 下的正向、反向规则"
                 choices = "、".join(f"{fail[k+'_pred']}（g={fail[k+'_g']:.4f}）" for k in keys)
                 gold = "、".join(fail[k+"_gold"] for k in keys)
                 text += ["", f"- `{fail['pair_id']}` {combo} · {fail['domain']}。「{fail['text1']}」「{fail['text2']}」。"
@@ -176,10 +193,11 @@ def report(summary, run, lock):
     mem = run["resources"]
     delta = max(x["abs_gap_difference"] for x in dev["comparisons"])
     agree = sum(x["same_decision"] for x in dev["comparisons"])
+    deployment = "全部计算层卸载到 GPU（参数 999）" if cf["gpu_layers"]==999 else f"GPU 层数参数 {cf['gpu_layers']}"
     text += ["", "## 本机运行记录", "",
              f"- [权重 {spec['file']}](https://huggingface.co/{spec['weights_repo']}/tree/{spec['weights_rev']})，"
              f"[原生模板](https://huggingface.co/{spec['original']}/tree/{spec['revision']})。关闭思考，不采样。",
-             f"- {mem['gpu']}，llama.cpp b13694，GPU 层数参数 {cf['gpu_layers']}，模型含 {dev['layers']} 层。"
+             f"- {mem['gpu']}，llama.cpp b13694，{deployment}，模型含 {dev['layers']} 层。"
              f"CPU 线程 {cf['threads']}，微批量 {cf['ubatch']} 个词元，正式逐条独立评分。",
              f"- 开发集 208 问均已校验模板和分词。A、B 的词元编号为 {spec['a']}、{spec['b']}。"
              f"单条与批量 {dev['comparison_batch']} 的判定一致 {agree}/6，最大分数差变化 {delta:.4f}。",
