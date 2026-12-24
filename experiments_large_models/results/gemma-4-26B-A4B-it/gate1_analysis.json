@@ -1,0 +1,236 @@
+{
+  "model_key": "gemma-4-26B-A4B-it",
+  "stage": "gate1",
+  "score_sha256": "36a7e7120d0192994bf806dc642233b314be2f03b4a6e6cb0f9b710c704abdd9",
+  "pairs_total": 128,
+  "questions_total": 256,
+  "thresholds": {
+    "total_pairs_min": 116,
+    "per_combo_pairs_min": 26
+  },
+  "paired_pass": 126,
+  "paired_acc": 0.984375,
+  "by_combo_paired": {
+    "PP": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    },
+    "NN": {
+      "pass": 30,
+      "total": 32,
+      "acc": 0.9375,
+      "met": true
+    },
+    "PN": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    },
+    "NP": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    }
+  },
+  "by_domain_paired": {
+    "电影": {
+      "pass": 15,
+      "total": 16,
+      "acc": 0.9375
+    },
+    "餐饮": {
+      "pass": 15,
+      "total": 16,
+      "acc": 0.9375
+    },
+    "酒店": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "物流": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "课程": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "游戏": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "家电": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "出行": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    }
+  },
+  "diagnostics": {
+    "single_correct": 252,
+    "single_acc": 0.984375,
+    "by_combo_single": {
+      "PP": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      },
+      "NN": {
+        "correct": 60,
+        "total": 64,
+        "acc": 0.9375
+      },
+      "PN": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      },
+      "NP": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      }
+    },
+    "by_domain_single": {
+      "电影": {
+        "correct": 30,
+        "total": 32,
+        "acc": 0.9375
+      },
+      "餐饮": {
+        "correct": 30,
+        "total": 32,
+        "acc": 0.9375
+      },
+      "酒店": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "物流": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "课程": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "游戏": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "家电": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "出行": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      }
+    },
+    "tie_count": 0,
+    "pred_A_rate": 0.5,
+    "pred_same_rate": 0.484375,
+    "mean_nll": 0.05749157127660061,
+    "mean_abs_g": 9.115338444709778
+  },
+  "passed_total": true,
+  "passed_combos": {
+    "PP": true,
+    "NN": true,
+    "PN": true,
+    "NP": true
+  },
+  "passed": true,
+  "failure_count": 2,
+  "failures": [
+    {
+      "pair_id": "g1-p007",
+      "domain": "电影",
+      "combo": "NN",
+      "r": 1,
+      "text1": "反派临死前废话连篇硬是给主角留足翻盘时间",
+      "text2": "全片色彩饱和度调得刺眼辣眼睛看得视觉疲劳",
+      "ori_pos_g": -4.1433,
+      "ori_pos_pred": "B",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": false,
+      "ori_neg_g": 6.2119,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p020",
+      "domain": "餐饮",
+      "combo": "NN",
+      "r": 1,
+      "text1": "烤羊腿外面烤焦里面切开居然还带着血丝",
+      "text2": "鱼香肉丝甜得像拔丝地瓜满盘全是胡萝卜丝",
+      "ori_pos_g": -1.7717,
+      "ori_pos_pred": "B",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": false,
+      "ori_neg_g": 1.4125,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    }
+  ],
+  "mean_ab_mass": 0.9997349999720511,
+  "lock_sha256": "359d8761d4d9767efb5173db38084337dca21c1665dd15f1bd16bfbefcf3e9dd",
+  "both_one_neither": {
+    "PP": [
+      32,
+      0,
+      0
+    ],
+    "NN": [
+      30,
+      0,
+      2
+    ],
+    "PN": [
+      32,
+      0,
+      0
+    ],
+    "NP": [
+      32,
+      0,
+      0
+    ]
+  },
+  "paired_predictions": {
+    "PP": {
+      "A/B": 32
+    },
+    "NN": {
+      "A/B": 30,
+      "B/A": 2
+    },
+    "PN": {
+      "B/A": 32
+    },
+    "NP": {
+      "B/A": 32
+    }
+  }
+}
