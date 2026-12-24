@@ -1,0 +1,397 @@
+{
+  "model_key": "Qwen3-14B",
+  "stage": "gate1",
+  "score_sha256": "8e9c512ce1fac4e153b5ba4fc31c8905f0d9e149bd6f39f55cf0e15d4b730355",
+  "pairs_total": 128,
+  "questions_total": 256,
+  "thresholds": {
+    "total_pairs_min": 116,
+    "per_combo_pairs_min": 26
+  },
+  "paired_pass": 116,
+  "paired_acc": 0.90625,
+  "by_combo_paired": {
+    "PP": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    },
+    "NN": {
+      "pass": 20,
+      "total": 32,
+      "acc": 0.625,
+      "met": false
+    },
+    "PN": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    },
+    "NP": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    }
+  },
+  "by_domain_paired": {
+    "电影": {
+      "pass": 15,
+      "total": 16,
+      "acc": 0.9375
+    },
+    "餐饮": {
+      "pass": 13,
+      "total": 16,
+      "acc": 0.8125
+    },
+    "酒店": {
+      "pass": 14,
+      "total": 16,
+      "acc": 0.875
+    },
+    "物流": {
+      "pass": 14,
+      "total": 16,
+      "acc": 0.875
+    },
+    "课程": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "游戏": {
+      "pass": 14,
+      "total": 16,
+      "acc": 0.875
+    },
+    "家电": {
+      "pass": 14,
+      "total": 16,
+      "acc": 0.875
+    },
+    "出行": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    }
+  },
+  "diagnostics": {
+    "single_correct": 243,
+    "single_acc": 0.94921875,
+    "by_combo_single": {
+      "PP": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      },
+      "NN": {
+        "correct": 51,
+        "total": 64,
+        "acc": 0.796875
+      },
+      "PN": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      },
+      "NP": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      }
+    },
+    "by_domain_single": {
+      "电影": {
+        "correct": 30,
+        "total": 32,
+        "acc": 0.9375
+      },
+      "餐饮": {
+        "correct": 29,
+        "total": 32,
+        "acc": 0.90625
+      },
+      "酒店": {
+        "correct": 30,
+        "total": 32,
+        "acc": 0.9375
+      },
+      "物流": {
+        "correct": 30,
+        "total": 32,
+        "acc": 0.9375
+      },
+      "课程": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "游戏": {
+        "correct": 30,
+        "total": 32,
+        "acc": 0.9375
+      },
+      "家电": {
+        "correct": 30,
+        "total": 32,
+        "acc": 0.9375
+      },
+      "出行": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      }
+    },
+    "tie_count": 0,
+    "pred_A_rate": 0.54296875,
+    "pred_same_rate": 0.44921875,
+    "mean_nll": 0.32832986151988114,
+    "mean_abs_g": 20.127489916980267
+  },
+  "passed_total": true,
+  "passed_combos": {
+    "PP": true,
+    "NN": false,
+    "PN": true,
+    "NP": true
+  },
+  "passed": false,
+  "failure_count": 12,
+  "failures": [
+    {
+      "pair_id": "g1-p007",
+      "domain": "电影",
+      "combo": "NN",
+      "r": 1,
+      "text1": "反派临死前废话连篇硬是给主角留足翻盘时间",
+      "text2": "全片色彩饱和度调得刺眼辣眼睛看得视觉疲劳",
+      "ori_pos_g": -2.2589,
+      "ori_pos_pred": "B",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": false,
+      "ori_neg_g": 11.3767,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p020",
+      "domain": "餐饮",
+      "combo": "NN",
+      "r": 1,
+      "text1": "烤羊腿外面烤焦里面切开居然还带着血丝",
+      "text2": "鱼香肉丝甜得像拔丝地瓜满盘全是胡萝卜丝",
+      "ori_pos_g": 3.4923,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 11.9632,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p021",
+      "domain": "餐饮",
+      "combo": "NN",
+      "r": 1,
+      "text1": "蒜蓉粉丝扇贝粉丝干结成团扇贝肉小如指甲盖",
+      "text2": "煎饺底油大得拿纸巾吸三次还往下滴油",
+      "ori_pos_g": 12.3374,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 4.8626,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p023",
+      "domain": "餐饮",
+      "combo": "NN",
+      "r": 1,
+      "text1": "炒青菜咸得发苦像是厨师手抖打翻了整罐盐",
+      "text2": "炖鸡汤浮着厚厚一层黄油喝起来寡淡毫无鸡鲜",
+      "ori_pos_g": 13.5173,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 7.7062,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p036",
+      "domain": "酒店",
+      "combo": "NN",
+      "r": 1,
+      "text1": "电梯间闷热无风扇门关得极快夹了我胳膊一下",
+      "text2": "楼下广场舞大音响震天响关紧窗户依然字字入耳",
+      "ori_pos_g": 10.585,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 10.4661,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p037",
+      "domain": "酒店",
+      "combo": "NN",
+      "r": 1,
+      "text1": "浴袍洗得发硬起球领口赫然印着一大块发黄咖啡渍",
+      "text2": "晚上十一点楼道里还有人高声喧哗前台根本不管",
+      "ori_pos_g": 15.6258,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 8.839,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p053",
+      "domain": "物流",
+      "combo": "NN",
+      "r": 1,
+      "text1": "运费算得稀里糊涂取件员张口乱加包装费还不给收据",
+      "text2": "收件人当场要求验货派件员冷脸拒绝称必须先签字再拆",
+      "ori_pos_g": 13.1353,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 6.6115,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p054",
+      "domain": "物流",
+      "combo": "NN",
+      "r": 1,
+      "text1": "易碎玻璃画框外面贴满小心轻放标签照样被踩出大脚印",
+      "text2": "驿站擅自拆开我的外包装袋还狡辩说是搬运不小心撕的",
+      "ori_pos_g": 21.8798,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 3.1927,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p084",
+      "domain": "游戏",
+      "combo": "NN",
+      "r": 1,
+      "text1": "装备强化失败竟然还会倒退等级辛辛苦苦攒半月一夜归零",
+      "text2": "战斗打击感飘得像拿棉花棒抽空气完全感觉不到命中反馈",
+      "ori_pos_g": 12.8651,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 9.8116,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p085",
+      "domain": "游戏",
+      "combo": "NN",
+      "r": 1,
+      "text1": "战令经验给得扣扣搜搜花了钱买通行证还得每天拼命打卡",
+      "text2": "美术风格割裂违和古风世界里硬塞科幻机甲看得人出戏极了",
+      "ori_pos_g": 10.8844,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 0.6194,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p100",
+      "domain": "家电",
+      "combo": "NN",
+      "r": 1,
+      "text1": "浴霸风暖吹出来的风凉飕飕的噪音大得像在浴室开了抽风机",
+      "text2": "空气净化器滤网卖得天价还没用三个月机器就锁死逼你换新",
+      "ori_pos_g": 15.566,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 3.7162,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    },
+    {
+      "pair_id": "g1-p101",
+      "domain": "家电",
+      "combo": "NN",
+      "r": 1,
+      "text1": "新机拆箱侧面就带着一道明显凹痕换货来回折腾半个月",
+      "text2": "智能门锁指纹识别极其挑剔手稍微干燥一点就反复报错锁死",
+      "ori_pos_g": 18.8484,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "A",
+      "ori_pos_ok": true,
+      "ori_neg_g": 1.6344,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "B",
+      "ori_neg_ok": false
+    }
+  ],
+  "mean_ab_mass": 0.9999999979962005,
+  "lock_sha256": "1e168a0df17beee4fa276876ca39b8d6f20c30fe0ea4eb84d22a0b0bae6682f7",
+  "both_one_neither": {
+    "PP": [
+      32,
+      0,
+      0
+    ],
+    "NN": [
+      20,
+      11,
+      1
+    ],
+    "PN": [
+      32,
+      0,
+      0
+    ],
+    "NP": [
+      32,
+      0,
+      0
+    ]
+  },
+  "paired_predictions": {
+    "PP": {
+      "A/B": 32
+    },
+    "NN": {
+      "A/B": 20,
+      "B/A": 1,
+      "A/A": 11
+    },
+    "PN": {
+      "B/A": 32
+    },
+    "NP": {
+      "B/A": 32
+    }
+  }
+}
