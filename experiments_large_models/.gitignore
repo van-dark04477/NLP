@@ -1,0 +1,6 @@
+*.gguf
+*.dll
+*.zip
+*.pending
+*.log
+.venv/
