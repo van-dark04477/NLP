@@ -1,0 +1,31 @@
+{
+  "model_key": "Qwen3.5-2B",
+  "stage": "dev",
+  "score_sha256": "123119fc027aaa99f973cfd2fc15148bcbef24e838639b872f9cc1f60b1fa930",
+  "by_task": {
+    "gate1": {
+      "correct": 36,
+      "total": 64,
+      "acc": 0.5625,
+      "ties": 4,
+      "pred_A_rate": 0.6875,
+      "mean_abs_g": 1.251953125
+    },
+    "gate2": {
+      "correct": 62,
+      "total": 128,
+      "acc": 0.484375,
+      "ties": 4,
+      "pred_A_rate": 0.1796875,
+      "mean_abs_g": 0.787109375
+    },
+    "dev_stage3": {
+      "correct": 9,
+      "total": 16,
+      "acc": 0.5625,
+      "ties": 1,
+      "pred_A_rate": 0.0625,
+      "mean_abs_g": 0.953125
+    }
+  }
+}
