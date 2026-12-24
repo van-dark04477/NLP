@@ -1,0 +1,242 @@
+{
+  "model_key": "Qwen3.8-27B",
+  "stage": "gate1",
+  "score_sha256": "7bb49b7e3eba96aaee2e503dd860056906f1dfb3413d514310d5cf5d23cfada6",
+  "pairs_total": 128,
+  "questions_total": 256,
+  "thresholds": {
+    "total_pairs_min": 116,
+    "per_combo_pairs_min": 26
+  },
+  "paired_pass": 126,
+  "paired_acc": 0.984375,
+  "by_combo_paired": {
+    "PP": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    },
+    "NN": {
+      "pass": 32,
+      "total": 32,
+      "acc": 1.0,
+      "met": true
+    },
+    "PN": {
+      "pass": 31,
+      "total": 32,
+      "acc": 0.96875,
+      "met": true
+    },
+    "NP": {
+      "pass": 31,
+      "total": 32,
+      "acc": 0.96875,
+      "met": true
+    }
+  },
+  "by_domain_paired": {
+    "电影": {
+      "pass": 15,
+      "total": 16,
+      "acc": 0.9375
+    },
+    "餐饮": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "酒店": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "物流": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "课程": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "游戏": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    },
+    "家电": {
+      "pass": 15,
+      "total": 16,
+      "acc": 0.9375
+    },
+    "出行": {
+      "pass": 16,
+      "total": 16,
+      "acc": 1.0
+    }
+  },
+  "diagnostics": {
+    "single_correct": 254,
+    "single_acc": 0.9921875,
+    "by_combo_single": {
+      "PP": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      },
+      "NN": {
+        "correct": 64,
+        "total": 64,
+        "acc": 1.0
+      },
+      "PN": {
+        "correct": 63,
+        "total": 64,
+        "acc": 0.984375
+      },
+      "NP": {
+        "correct": 63,
+        "total": 64,
+        "acc": 0.984375
+      }
+    },
+    "by_domain_single": {
+      "电影": {
+        "correct": 31,
+        "total": 32,
+        "acc": 0.96875
+      },
+      "餐饮": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "酒店": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "物流": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "课程": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "游戏": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      },
+      "家电": {
+        "correct": 31,
+        "total": 32,
+        "acc": 0.96875
+      },
+      "出行": {
+        "correct": 32,
+        "total": 32,
+        "acc": 1.0
+      }
+    },
+    "tie_count": 0,
+    "pred_A_rate": 0.5,
+    "pred_same_rate": 0.5078125,
+    "mean_nll": 0.04693328742638152,
+    "mean_abs_g": 6.129251431673765
+  },
+  "passed_total": true,
+  "passed_combos": {
+    "PP": true,
+    "NN": true,
+    "PN": true,
+    "NP": true
+  },
+  "passed": true,
+  "failure_count": 2,
+  "failures": [
+    {
+      "pair_id": "g1-p009",
+      "domain": "电影",
+      "combo": "PN",
+      "r": -1,
+      "text1": "结尾那个长达三分钟的定格镜头太有冲击力了",
+      "text2": "高潮决战草草收场仿佛剧组突然没钱拍了",
+      "ori_pos_g": 0.2692,
+      "ori_pos_pred": "A",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": false,
+      "ori_neg_g": 0.4632,
+      "ori_neg_pred": "A",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": true
+    },
+    {
+      "pair_id": "g1-p109",
+      "domain": "家电",
+      "combo": "NP",
+      "r": -1,
+      "text1": "电热水壶内壁竟然生出大片锈斑烧出来的水带着一股铁腥味",
+      "text2": "洗衣机中途添衣小窗设计绝妙落下一只袜子随时能塞进去",
+      "ori_pos_g": -2.2373,
+      "ori_pos_pred": "B",
+      "ori_pos_gold": "B",
+      "ori_pos_ok": true,
+      "ori_neg_g": -0.0457,
+      "ori_neg_pred": "B",
+      "ori_neg_gold": "A",
+      "ori_neg_ok": false
+    }
+  ],
+  "mean_ab_mass": 0.9999629091113238,
+  "lock_sha256": "879bdc41e8356781865f60d553e2bb1f8d855631d6404aeeb45fa4a316e521eb",
+  "dev_repeat": {
+    "repetitions": 3,
+    "maximum_range": 0.0,
+    "stable": 6
+  },
+  "both_one_neither": {
+    "PP": [
+      32,
+      0,
+      0
+    ],
+    "NN": [
+      32,
+      0,
+      0
+    ],
+    "PN": [
+      31,
+      1,
+      0
+    ],
+    "NP": [
+      31,
+      1,
+      0
+    ]
+  },
+  "paired_predictions": {
+    "PP": {
+      "A/B": 32
+    },
+    "NN": {
+      "A/B": 32
+    },
+    "PN": {
+      "B/A": 31,
+      "A/A": 1
+    },
+    "NP": {
+      "B/A": 31,
+      "B/B": 1
+    }
+  }
+}
