@@ -81,6 +81,14 @@ def audit(index, stage):
     summary = getattr(baseline, "analyze_"+stage)(key)
     summary["mean_ab_mass"] = statistics.mean(row["p_ab"] for row in actual)
     summary["lock_sha256"] = lock_sha
+    if (path/"dev_repeat.json").exists():
+        repeat = read(path/"dev_repeat.json")
+        assert repeat["lock_sha256"] == lock_sha and repeat["split"] == "dev"
+        assert set(repeat["g"]) == {r["id"] for r in lock["dev"]["comparisons"]}
+        assert all(len(v) == 3 for v in repeat["g"].values())
+        assert repeat["maximum_range"] == max(max(v)-min(v) for v in repeat["g"].values())
+        assert repeat["stable"] == sum(len({baseline.pred_str(z) for z in v})==1 for v in repeat["g"].values())
+        summary["dev_repeat"] = {k: repeat[k] for k in ("repetitions","maximum_range","stable")}
     if stage == "stage3":
         for test in summary["primary_tests"].values():
             test["bonferroni_20_ci"] = test.pop("bonferroni_12_ci")
@@ -209,6 +217,12 @@ def report(summary, run, lock):
              f"[协议](../../configs/protocol.md) · [配置](../../results/{key}/lock.json) · "
              f"[逐题分数](../../results/{key}/{stage}.jsonl) · [独立复算](../../results/{key}/{stage}_analysis.json) · "
              f"[运行记录](../../results/{key}/{stage}_run.json)", ""]
+    if "dev_repeat" in summary:
+        rep = summary["dev_repeat"]
+        note = (f"- 对混批检查中的 6 道开发题，变换题序逐条独立重复 {rep['repetitions']} 次。"
+                f"其中 {rep['stable']}/6 的判定完全一致，分数差 g 的最大极差为 {rep['maximum_range']:.6f}。"
+                f"详见[开发集重复检查](../../results/{key}/dev_repeat.json)。")
+        text.insert(text.index(next(x for x in text if x.startswith("- 正式 "))), note)
     return "\n".join(text)
 
 
