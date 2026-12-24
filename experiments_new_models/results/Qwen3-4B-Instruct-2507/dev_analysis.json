@@ -1,0 +1,31 @@
+{
+  "model_key": "Qwen3-4B-Instruct-2507",
+  "stage": "dev",
+  "score_sha256": "354ffbe9490ef89dc6835bf7976b8a9bca3bd038f4f17f021fac5cc9e44b352a",
+  "by_task": {
+    "gate1": {
+      "correct": 49,
+      "total": 64,
+      "acc": 0.765625,
+      "ties": 0,
+      "pred_A_rate": 0.515625,
+      "mean_abs_g": 26.900372624397278
+    },
+    "gate2": {
+      "correct": 74,
+      "total": 128,
+      "acc": 0.578125,
+      "ties": 0,
+      "pred_A_rate": 0.59375,
+      "mean_abs_g": 13.111545145511627
+    },
+    "dev_stage3": {
+      "correct": 10,
+      "total": 16,
+      "acc": 0.625,
+      "ties": 0,
+      "pred_A_rate": 0.625,
+      "mean_abs_g": 15.646464109420776
+    }
+  }
+}

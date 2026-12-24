@@ -1,0 +1,121 @@
+{
+  "status": "ok",
+  "model_key": "Qwen3-4B-Instruct-2507",
+  "repo": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "stage": "gate1",
+  "seed": 20261224,
+  "dataset_sha256": "1af9bdf692d8aae90e46a868263c942995a0ca6732c966322e43a038b7b1167d",
+  "token_ids_sha256": "62f14e6cefc0cb0017fb687b80d00d49b9ae2a278fa277c80c59f1a40cae02a1",
+  "code_sha256": "24bc02ff5c82e175886bf643f4687eb7e4b8f281f4860c5638d36b2ba138215d",
+  "uses_thinking_kwarg": false,
+  "enable_thinking_kwarg": null,
+  "chat_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+  "rendered_sample_tail": "：悬案推理严密严谨观众跟着线索也能参与破案\n评论2：配乐把大提琴的沉郁感融入画面简直神来之笔\n\n选项：\nA. 情感相同\nB. 情感相反\n\n请只输出选项字母，不要输出其他内容。<|im_end|>\n<|im_start|>assistant\n",
+  "token_ids": {
+    "A": 32,
+    "B": 33,
+    "pad": 151643
+  },
+  "truncation_checked": true,
+  "max_position_embeddings": 262144,
+  "single_token_ab_verified_all_prompts": true,
+  "rows": 256,
+  "unique_prompts": 256,
+  "min_tokens": 94,
+  "max_tokens": 115,
+  "total_unique_tokens": 26794,
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "pytorch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "transformers": "5.27.1",
+  "python": "3.12.3",
+  "started_utc": "2026-12-24T16:51:46.312624+00:00",
+  "model_class": "AutoModelForCausalLM",
+  "placement": "cuda_full_bf16",
+  "load_errors": [],
+  "dtype": "bfloat16 backbone, float32 A/B logits",
+  "consistency_check": {
+    "checked_indices": [
+      20,
+      36,
+      241
+    ],
+    "checked_lengths": [
+      94,
+      105,
+      115
+    ],
+    "mode": "left_pad_full_logits",
+    "single_ref_logits": [
+      [
+        28.125,
+        60.75
+      ],
+      [
+        65.5,
+        34.0
+      ],
+      [
+        62.0,
+        32.0
+      ]
+    ],
+    "full_bf16_single_logits": [
+      [
+        28.125,
+        60.75
+      ],
+      [
+        65.5,
+        34.0
+      ],
+      [
+        62.0,
+        32.0
+      ]
+    ],
+    "mixed_batch_logits": [
+      [
+        28.0,
+        60.75
+      ],
+      [
+        65.0,
+        34.0
+      ],
+      [
+        62.25,
+        31.75
+      ]
+    ],
+    "max_abs_batch_vs_single": 0.5,
+    "max_abs_batch_vs_full_bf16": 0.5,
+    "same_decisions": true,
+    "final_mode": "unpadded_single_full",
+    "single_logits": [
+      [
+        28.125,
+        60.75
+      ],
+      [
+        65.5,
+        34.0
+      ],
+      [
+        62.0,
+        32.0
+      ]
+    ],
+    "max_abs_diff_effective": 0.0,
+    "same_decisions_effective": true
+  },
+  "resumed_from_cache": 0,
+  "initial_batch": 1,
+  "final_batch": 1,
+  "seconds": 42.836554178999904,
+  "scoring_seconds": 32.059505313000045,
+  "peak_allocated_bytes": 8138396672,
+  "output_sha256": "39647f31d7a134da1857c3e05dad939502ea977f0c64dfcbcbec75d234473687",
+  "finished_utc": "2026-12-24T16:52:28.613480+00:00"
+}
