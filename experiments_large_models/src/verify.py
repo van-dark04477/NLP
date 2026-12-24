@@ -116,6 +116,15 @@ def audit(index, stage):
                 orders[combo][answers[1] + "/" + answers[-1]] += 1
             detail["paired_predictions"] = dict(orders)
         assert summary["passed"] == all(v["passed"] for _, _, v in views)
+        if stage == "gate2":
+            cells = {}
+            for rule, relation in ((1,1), (1,-1), (-1,1), (-1,-1)):
+                subset = [q for q in actual if q["s"] == rule and q["r"] == relation]
+                assert len(subset) == 128
+                a,b = [sum(q["g"]*q["gold"] > 0 for q in subset if q["a"]==side) for side in (1,-1)]
+                cells[f"{rule},{relation}"] = dict(A=a, B=b, total=a+b)
+            assert sum(cell["total"] for cell in cells.values()) == summary["diagnostics"]["single_correct"]
+            summary["diagnostics"]["rule_relation"] = cells
     return path, summary, run, lock
 
 
@@ -136,10 +145,13 @@ def report(summary, run, lock):
         failed = []
         for side, v in views:
             if v["paired_pass"] < 116:
-                failed.append(f"{side}总分 {v['paired_pass']} < 116")
+                failed.append(f"{side}总分 {v['paired_pass']} < 116" if stage=="gate1" else f"{side} 侧总分 {v['paired_pass']} < 116")
             for c, x in v["by_combo_paired"].items():
                 if x["pass"] < 26:
-                    failed.append(f"{side} {c} 组 {x['pass']} < 26")
+                    if stage=="gate1":
+                        failed.append(f"{side} {c} 组 {x['pass']} < 26")
+                    elif v["paired_pass"] >= 116:
+                        failed.append(f"{side} 侧 {c} 组 {x['pass']} < 26")
         if failed:
             text += ["", "**淘汰。** " + "，".join(failed) + "。跳过" +
                      ("第二关和第三关。" if stage=="gate1" else "第三关。")]
@@ -161,12 +173,25 @@ def report(summary, run, lock):
             a = sum(x for x,y in stuck.values())
             b = sum(y for x,y in stuck.values())
             if a+b:
-                text += ["", f"{side}中，两问的正确答案应互换，模型却连续选 A 的有 {a} 对，连续选 B 的有 {b} 对。"
+                label = side if stage=="gate1" else side + " 的测试"
+                text += ["", f"{label}中，两问的正确答案应互换，模型却连续选 A 的有 {a} 对，连续选 B 的有 {b} 对。"
                          + "各组连续选同一字母的对数为 " + "、".join(f"{c} {x+y}" for c,(x,y) in stuck.items()) + "。"]
         text += ["", f"按单问统计，答对 {d['single_correct']}/{run['count']}（{d['single_acc']:.2%}），"
                  f"平分 {d['tie_count']} 次，选择 A 的比例为 {d['pred_A_rate']:.2%}。"]
         if stage == "gate2":
             text += ["", f"要求沿用标签时答对 {d['keep_correct']}/{d['keep_total']}，要求翻转时答对 {d['flip_correct']}/{d['flip_total']}。"]
+            cells = d["rule_relation"]
+            text += ["", "## 按规则与情感关系拆分单问", "",
+                     "正向规则要求同情感沿用、异情感翻转。反向规则要求同情感翻转、异情感沿用。下表用于定位错误，不参与准入判定。", "",
+                     "| 规则 | 两句情感 | 要求 | 首标签 A | 首标签 B | 总计 |",
+                     "|---|---|---|---:|---:|---:|"]
+            for rule, name in [(1,"正向"),(-1,"反向")]:
+                for relation, rel in [(1,"相同"),(-1,"相反")]:
+                    cell = cells[f"{rule},{relation}"]
+                    action = "沿用" if rule==relation else "翻转"
+                    text += [f"| {name} | {rel} | {action} | {cell['A']}/64 | {cell['B']}/64 | {cell['total']}/128 |"]
+            pos,neg = [sum(cells[f"{s},{r}"]["total"] for r in (1,-1)) for s in (1,-1)]
+            text += ["", f"正向规则答对 {pos}/256，反向规则答对 {neg}/256。"]
         text += ["", "## 各领域通过对数", "", "| 条件 | " + " | ".join(baseline.DOMAINS) + " |",
                  "|---|"+"---:|"*8]
         for label,v in views:
