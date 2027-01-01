@@ -1,37 +1,30 @@
-# Python & OS caches
+# Runtime and build products
 __pycache__/
 *.py[cod]
-*$py.class
+.venv/
+.venv-*/
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Large binary weights, intermediate tensor shards & temporary files
+build/
+tmp/
+dist/
+downloads/
 *.pt
 *.pth
 *.ckpt
+*.safetensors
 *.npz
 *.npy
 *.tmp
 *.partial
 *.partial.*
 *.pending
-
-# Experiment local caches & vendored runtime deps
+*.zip
 experiments_phase1/cache/
 experiments_phase1/deps/
-
-# Temporary slide/PDF build artifacts (keep only the proposal LaTeX source)
-.chart-data-*/
-tmp/*
-!tmp/pdfs/
-tmp/pdfs/*
-!tmp/pdfs/icl_proposal/
-tmp/pdfs/icl_proposal/*
-!tmp/pdfs/icl_proposal/paper_type/
-tmp/pdfs/icl_proposal/paper_type/*
-!tmp/pdfs/icl_proposal/paper_type/report.tex
-
-# Exclude third-party published paper PDFs from public repository (keep index & notes)
-ICL/**/*.pdf
-ICL/*.pdf
+experiments_phase1/logs/
+experiments_phase1/figures/
+experiments_phase1/reports/
+experiments_phase1/artifacts/*/telemetry_*.json
+experiments_nlp_bridge/reports/

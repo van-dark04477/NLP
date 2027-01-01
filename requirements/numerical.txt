@@ -1,0 +1,6 @@
+# Separate numerical inference environment (CPython 3.9).
+# Original torch build: 2.8.0.dev20250318+cu128. Choose the matching CUDA or CPU wheel.
+# Stable torch 2.8 is a portability option. Check test_paths.py and check_predictions.py.
+numpy==1.23.5
+scipy==1.9.3
+torch>=2.7,<2.9

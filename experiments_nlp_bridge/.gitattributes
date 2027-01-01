@@ -1,0 +1,8 @@
+# The frozen design, code and score manifests use hashes of exact file bytes.
+*.py text eol=lf
+*.md text eol=lf
+*.jsonl text eol=lf
+*.json -text whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol
+*.png binary
+*.pdf binary

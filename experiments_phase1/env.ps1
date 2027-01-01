@@ -1,18 +1,14 @@
-Set-Location -LiteralPath $PSScriptRoot
-$env:PYTHONDONTWRITEBYTECODE="1"
-$env:PYTHONUTF8="1"
-$env:PYTHONIOENCODING="utf-8"
-$env:PYTHONNOUSERSITE="1"
-$env:TEMP="$pwd\cache\tmp"; $env:TMP="$pwd\cache\tmp"
-$env:MPLCONFIGDIR="$pwd\cache\mpl"
-$env:TORCH_HOME="$pwd\cache\torch"
-$env:TORCHINDUCTOR_CACHE_DIR="$pwd\cache\inductor"
-$env:CUDA_CACHE_PATH="$pwd\cache\cuda"
-$env:PIP_CACHE_DIR="$pwd\cache\pip"
-$env:PYTHONPATH="$pwd\deps;$pwd\src"
-$env:OMP_NUM_THREADS="2"; $env:MKL_NUM_THREADS="2"; $env:OPENBLAS_NUM_THREADS="1"
-$cpu="$HOME\anaconda3\python.exe"
-$gpu="D:\RVC\RVC20240604Nvidia50x0\runtime\python.exe"
-if ($env:PHASE1_CPU){$cpu=$env:PHASE1_CPU}
-if ($env:PHASE1_GPU){$gpu=$env:PHASE1_GPU}
-foreach ($folder in 'analysis','logs','cache','cache\tmp','cache\mpl','cache\cuda','figures','artifacts','reports','configs'){New-Item -ItemType Directory -Force -Path $folder | Out-Null}
+# Optional helper for using separate analysis and inference interpreters.
+# Supply absolute interpreter paths in PHASE1_CPU and PHASE1_GPU when needed.
+$cpu = if ($env:PHASE1_CPU) { $env:PHASE1_CPU } else { (Get-Command python -CommandType Application | Select-Object -First 1).Source }
+$gpu = if ($env:PHASE1_GPU) { $env:PHASE1_GPU } else { $cpu }
+$env:PYTHONDONTWRITEBYTECODE = "1"
+$env:PYTHONUTF8 = "1"
+$env:PYTHONIOENCODING = "utf-8"
+$env:MPLCONFIGDIR = Join-Path $PSScriptRoot "cache/mpl"
+$env:OMP_NUM_THREADS = "2"
+$env:MKL_NUM_THREADS = "2"
+$env:OPENBLAS_NUM_THREADS = "1"
+foreach ($folder in "logs","cache/mpl","figures","artifacts","reports") {
+    New-Item -ItemType Directory -Force -Path (Join-Path $PSScriptRoot $folder) | Out-Null
+}

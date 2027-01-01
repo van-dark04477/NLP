@@ -3,6 +3,8 @@ import sys,os,runpy
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 os.chdir(root)
+for folder in ("logs", "figures", "reports", "analysis", "artifacts"):
+    (root / folder).mkdir(exist_ok=True)
 sys.path[:0]=[str(root/'src'),str(root/'deps')]
 for key,sub in dict(MPLCONFIGDIR='mpl',TEMP='tmp',TMP='tmp',CUDA_CACHE_PATH='cuda',TORCH_HOME='torch',TORCHINDUCTOR_CACHE_DIR='inductor').items():
     d=root/'cache'/sub

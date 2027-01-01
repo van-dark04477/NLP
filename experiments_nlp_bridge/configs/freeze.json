@@ -1,0 +1,24 @@
+{
+  "seed": 2026122405,
+  "groups": 24,
+  "used_texts": 432,
+  "held_back": 80,
+  "counts": {
+    "clean": 384,
+    "conflict": 3840,
+    "broken": 384,
+    "masked": 384,
+    "nohist": 96,
+    "explicit": 192,
+    "semantic": 576
+  },
+  "prompts": 5856,
+  "unique_prompts": 5280,
+  "sha256": {
+    "data\\reviews.json": "80e268bca54af18af19bb13ec890223c607858960b274cf68476e3a6f6ef113f",
+    "data\\groups.json": "7af985b608ffef047e713bd34334130f4c7c29f628ac68b795bcaacdb6ccc5a8",
+    "data\\eval.jsonl": "a8e449b5ae98b83d5fbdc37a7deb099d2cfe773c0c6b2a9c8410080b5aef7b18",
+    "src\\design.py": "14346a7ef9b29626b804b9c741c1eff486fd72dd1054eb7e2d8f73e97b32d216",
+    "configs\\protocol.md": "77d8b002a2fd978706fdf7765ea90e5af53ad54de4dc31429a342bef0d3e96c2"
+  }
+}

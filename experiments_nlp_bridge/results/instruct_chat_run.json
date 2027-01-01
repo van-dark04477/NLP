@@ -1,0 +1,78 @@
+{
+  "key": "instruct_chat",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "interface": "native_chat",
+  "dataset_sha256": "a8e449b5ae98b83d5fbdc37a7deb099d2cfe773c0c6b2a9c8410080b5aef7b18",
+  "token_ids_sha256": "8305a82957a1ce52e510cf4df97747ccad79b0c525d738ef2b52280605e22d4a",
+  "code_sha256": "b8fd53f109bbfec5730584c83b946e48452da2c02bb5bc1d4258e166f7aee332",
+  "prompts": 5856,
+  "unique": 5280,
+  "min_tokens": 70,
+  "max_tokens": 259,
+  "total_unique_tokens": 1165288,
+  "token_ids": {
+    "A": 32,
+    "B": 33
+  },
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "pytorch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "transformers": "4.57.3",
+  "python": "3.10.22",
+  "dtype": "bf16 backbone, fp32 final projection",
+  "attention": "sdpa",
+  "batch": 24,
+  "started_utc": "2026-12-23T18:21:49.114167+00:00",
+  "check": {
+    "mixed_logits": [
+      [
+        26.770889282226562,
+        28.95376205444336
+      ],
+      [
+        16.207717895507812,
+        22.037107467651367
+      ],
+      [
+        21.636825561523438,
+        19.476234436035156
+      ]
+    ],
+    "single_logits": [
+      [
+        26.378429412841797,
+        28.662311553955078
+      ],
+      [
+        16.170764923095703,
+        22.005367279052734
+      ],
+      [
+        21.71764373779297,
+        19.61018180847168
+      ]
+    ],
+    "full_bf16_head_logits": [
+      [
+        26.375,
+        28.625
+      ],
+      [
+        16.125,
+        22.0
+      ],
+      [
+        21.75,
+        19.625
+      ]
+    ],
+    "max_abs_batch_vs_single": 0.3924598693847656,
+    "max_abs_single_vs_full": 0.045764923095703125
+  },
+  "resumed": 0,
+  "seconds": 192.93311130300003,
+  "scoring_seconds": 124.48600201900001,
+  "peak_allocated_bytes": 3510348800,
+  "output_sha256": "401eb6236a8ab10c7068e70bca23c9c77adad92738b5c345b178859934c1a96c"
+}
